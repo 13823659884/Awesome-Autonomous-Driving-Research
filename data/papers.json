@@ -2524,5 +2524,397 @@
     ],
     "summary_origin": "reviewed",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Lu_ReAL-AD_Towards_Human-Like_Reasoning_in_End-to-End_Autonomous_Driving_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2612-03708",
+    "title": "DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation",
+    "authors": [
+      "Chen, Tianle",
+      "Tang, Yizao",
+      "Wang, Junhao",
+      "Xu, Suzhe",
+      "Tian, Yiyang",
+      "Dai, Qiyu",
+      "Chu, Mengyu",
+      "Wang, Pengshuai",
+      "Chen, Baoquan",
+      "Chen, Wenzheng"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Simulation",
+      "Multi-View",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。其中，作者通过蒸馏得到可自回归生成的驾驶视频模型。",
+    "arxiv_id": "2612.03708",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03708",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.03708"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.03708"
+  },
+  {
+    "id": "arxiv-2612-02720",
+    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+    "authors": [
+      "Ganai, Milan",
+      "Barkley, Brett",
+      "Luo, Katie",
+      "Anguelov, Dragomir",
+      "Tan, Mingxing",
+      "Nikdel, Payam",
+      "Burns, Kaylee"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "knowledge-driven",
+    "tags": [
+      "VLA",
+      "Planning",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。其中，作者利用训练阶段的特权信息进行自蒸馏。",
+    "arxiv_id": "2612.02720",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02720",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.02720"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.02720"
+  },
+  {
+    "id": "arxiv-2612-01806",
+    "title": "Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs",
+    "authors": [
+      "Hu, Haibo",
+      "Huang, Lianming",
+      "Li, Qiao",
+      "Xue, Chun Jason"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "knowledge-driven",
+    "tags": [
+      "VLA",
+      "Planning",
+      "End-to-End"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。其中，作者用投机解码加速候选轨迹生成。",
+    "arxiv_id": "2612.01806",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01806",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.01806"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.01806"
+  },
+  {
+    "id": "arxiv-2611-40897",
+    "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
+    "authors": [
+      "Fu, Pinhan",
+      "Guo, Xianda",
+      "Zhou, Qian",
+      "Luo, Ruijie",
+      "Liang, Jian",
+      "Peng, Yanlun",
+      "Ye, Mang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "knowledge-driven",
+    "tags": [
+      "VLA",
+      "Planning",
+      "VLM",
+      "Benchmark"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2611.40897",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40897",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2611.40897"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2611.40897",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/GWM-Drive-Research/GWMDriveVLA"
+      ],
+      "possible_project_links": []
+    }
+  },
+  {
+    "id": "arxiv-2603-25740",
+    "title": "Drive My Way: Preference Alignment of Vision-Language-Action Model for Personalized Driving",
+    "authors": [
+      "Wang, Zehao",
+      "Jiang, Huaide",
+      "Dong, Shuaiwu",
+      "Wang, Yuping",
+      "Qiu, Hang",
+      "Li, Jiachen"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "knowledge-driven",
+    "tags": [
+      "VLA",
+      "Planning",
+      "End-to-End"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2603.25740",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Drive_My_Way_Preference_Alignment_of_Vision-Language-Action_Model_for_Personalized_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Drive_My_Way_Preference_Alignment_of_Vision-Language-Action_Model_for_Personalized_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Drive_My_Way_Preference_Alignment_of_Vision-Language-Action_Model_for_Personalized_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2602-20794",
+    "title": "VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving",
+    "authors": [
+      "Wang, Jie",
+      "Li, Guang",
+      "Huang, Zhijian",
+      "Dang, Chenxu",
+      "Ye, Hangjun",
+      "Han, Yahong",
+      "Chen, Long"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "knowledge-driven",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "Planning",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2602.20794",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGDrive_Empowering_Vision-Language_Models_with_Cross-View_Geometric_Grounding_for_Autonomous_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGDrive_Empowering_Vision-Language_Models_with_Cross-View_Geometric_Grounding_for_Autonomous_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGDrive_Empowering_Vision-Language_Models_with_Cross-View_Geometric_Grounding_for_Autonomous_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-52c10eb0191f",
+    "title": "DriveLaW: Unifying Planning and Video Generation in a Latent Driving World",
+    "authors": [
+      "Xia, Tianze",
+      "Li, Yongkang",
+      "Zhou, Lijun",
+      "Yao, Jingfeng",
+      "Xiong, Kaixin",
+      "Sun, Haiyang",
+      "Wang, Bing",
+      "Ma, Kun",
+      "Chen, Guang",
+      "Ye, Hangjun",
+      "Liu, Wenyu",
+      "Wang, Xinggang"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Planning",
+      "Long Tail",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-7c5e6131885b",
+    "title": "DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving",
+    "authors": [
+      "Lingjun Zhang",
+      "Changjie Wu",
+      "Linzhe Shi",
+      "Jiangyang Li",
+      "Jiaxin Liu",
+      "Lei Yang",
+      "Hang Zhang",
+      "Mu Xu",
+      "Hong Wang"
+    ],
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "End-to-End",
+      "VLM",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-07",
+    "verified_at": "2026-12-07",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v306/zhang26gq.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "Proceedings 元数据",
+        "url": "https://proceedings.mlr.press/v306/zhang26gq.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://proceedings.mlr.press/v306/zhang26gq.html",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/hotdogcheesewhite/DeepSight"
+      ],
+      "possible_project_links": []
+    }
   }
 ]

@@ -1670,6 +1670,2604 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-6a03e84008d3",
+        "title": "Optimization-Based Motion Planning and Control for Autonomous Driving in Dynamic Environments",
+        "authors": [
+          "Bai Li"
+        ],
+        "year": 2026,
+        "venue": "Machines",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/machines14121455",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/machines14121455",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.3390/machines14121455"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/machines14121455"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.3390/machines14121455",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-a6d91be6cf25",
+        "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+        "authors": [
+          "Yuxiang Yang",
+          "Jiaru Zhong",
+          "Huaiyuan Xu",
+          "Junliang Chen",
+          "Yi Wang",
+          "Lap‐Pui Chau"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "knowledge-driven",
+        "tags": [
+          "Reasoning",
+          "Scene Understanding",
+          "VLM",
+          "Multi-View",
+          "Benchmark"
+        ],
+        "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。其中，作者对齐 4D 几何表示与文本语义。",
+        "arxiv_id": "2612.05416",
+        "doi": "10.48550/arxiv.2612.05416",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.05416",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7242542593"
+          },
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.05416"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7242542593",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://metarobo.github.io/UniCORN/"
+        ]
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2612-05416",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8c760c0de2e0",
+        "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+        "authors": [
+          "Jianxun Cui",
+          "Ping Wu",
+          "Tianhao Yang",
+          "Xiaoji Zhou",
+          "Shen Zhang",
+          "Jiabao Zhang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.05187",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.05187",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.05187"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.05187",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-60fcdf597356",
+        "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+        "authors": [
+          "Kensuke Nakamura",
+          "Wenhao Ding",
+          "Ran Tian",
+          "Apoorva Sharma",
+          "Karen Leung",
+          "Boris Ivanovic",
+          "Marco Pavone",
+          "Andrea Bajcsy",
+          "Sushant Veer"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.03058",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.03058",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.03058"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.03058",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-db930cb5f1a6",
+        "title": "VLMSensor: a semantically enhanced reinforcement learning method for autonomous driving with vision-language models",
+        "authors": [
+          "Yang Wang",
+          "Yanan Zhao",
+          "Huachun Tan"
+        ],
+        "year": 2026,
+        "venue": "Sixth International Conference on Intelligent Traffic Systems and Smart City (ITSSC 2026)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1117/12.3136855",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1117/12.3136855",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1117/12.3136855"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1117/12.3136855"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.1117/12.3136855",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-169160f2dfc1",
+        "title": "AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling",
+        "authors": [
+          "Jianqiang Xiao",
+          "Zhengyang Han",
+          "Xiang Deng",
+          "Zhekai Zhang",
+          "Changfeng Sun",
+          "Liqiang Nie"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.01672",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.01672",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.01672"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.01672",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-f3fbff221789",
+        "title": "Hierarchical Neural-Scope Detector for Silent Fault Detection in Vision-Language-Action-Based Autonomous Driving",
+        "authors": [
+          "Yunpeng Xin",
+          "Zhijing Wang",
+          "Qiyuan Song",
+          "Binghan Li",
+          "Jianing Cao",
+          "Qinghong Yu",
+          "Xiaokang Li",
+          "Qixiu Cheng"
+        ],
+        "year": 2026,
+        "venue": "Communications in Transportation Research",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.26599/commtr.2026.9640078",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.26599/commtr.2026.9640078",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.26599/commtr.2026.9640078"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.26599/commtr.2026.9640078"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.26599/commtr.2026.9640078",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-6d67523205f0",
+        "title": "SEAL: Vision-language model-based Safe End-to-End Cooperative Autonomous Driving with Adaptive Long-Tail Modeling",
+        "authors": [
+          "Junwei You",
+          "Pei Li",
+          "Zhuoyu Jiang",
+          "Zilin Huang",
+          "Rui Gan",
+          "Haotian Shi",
+          "Bin Ran"
+        ],
+        "year": 2026,
+        "venue": "Accident Analysis &amp; Prevention",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.aap.2026.108748",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.aap.2026.108748",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.aap.2026.108748"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.aap.2026.108748"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-5f3cbcb90186",
+        "title": "Effects of latent heating in driving intraseasonal cold ocean-warm land circulation during boreal summer",
+        "authors": [
+          "Allen Mewhinney",
+          "Sukyoung Lee"
+        ],
+        "year": 2026,
+        "venue": "Climate Dynamics",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1007/s00382-026-08477-6",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1007/s00382-026-08477-6",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1007/s00382-026-08477-6"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1007/s00382-026-08477-6"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.1007/s00382-026-08477-6",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-7b6880e77777",
+        "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+        "authors": [
+          "Chaokang Jiang",
+          "Yucai Bai",
+          "Peng Zhou",
+          "Frank Zhang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "world-model",
+        "tags": [
+          "Latent Dynamics",
+          "Predictive World Model",
+          "Simulation",
+          "Diffusion"
+        ],
+        "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。其中，作者使用扩散 Transformer。",
+        "arxiv_id": "2611.36334",
+        "doi": "10.48550/arxiv.2611.36334",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.36334",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7241573403"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.36334"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7241573403",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2611-36334",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-91ef6e19d047",
+        "title": "CodeWAM: A Code World Action Model for End-to-End Autonomous Driving",
+        "authors": [
+          "Zhisheng Chen",
+          "Jinpeng Wang",
+          "Beicheng Lou",
+          "Zhengwei Xie",
+          "Hao Wu",
+          "Rui Qian",
+          "Kun Wang",
+          "Vivian Wen Hui Wong"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.32483",
+        "doi": "10.48550/arxiv.2611.32483",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.32483",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239788138"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.32483"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239788138",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-93df3fd87c0c",
+        "title": "MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving",
+        "authors": [
+          "Xinyang Jia",
+          "Yuqi Zhang",
+          "Jiakai Wang",
+          "Yahu Yang",
+          "Guandong Pan",
+          "Chao Tong",
+          "Xianglong Liu"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "world-model",
+        "tags": [
+          "Occupancy",
+          "Predictive World Model"
+        ],
+        "summary_zh": "论文研究驾驶场景的未来空间状态建模，主要方法是基于时变占据的预测或生成模型。其主要工作是把道路环境的空间结构和动态变化纳入统一表示。",
+        "arxiv_id": "2611.32745",
+        "doi": "10.48550/arxiv.2611.32745",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.32745",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239741676"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.32745"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239741676",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://memanchorworld.github.io/"
+        ]
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2611-32745",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-69beffebde3c",
+        "title": "GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving",
+        "authors": [
+          "Jiahui Huang",
+          "Songyan Zhang",
+          "Hanbing Li",
+          "Hanchao Leng",
+          "Kuiyuan Yang",
+          "Guang Chen",
+          "Hangjun Ye",
+          "Chen Lv"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.32510",
+        "doi": "10.48550/arxiv.2611.32510",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.32510",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239800161"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.32510"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239800161",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-c2aff3d298bb",
+        "title": "VLG-Drive: Unifying Vision-Language and Geometric Priors for Autonomous Driving",
+        "authors": [
+          "Junge Zhang",
+          "Jie Zhu",
+          "Yanqi Jia",
+          "Xiangyu Xu",
+          "Zixun Huang",
+          "Wenbin He",
+          "Xin Li",
+          "Jiachen Li",
+          "Liu Ren"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.31952",
+        "doi": "10.48550/arxiv.2611.31952",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.31952",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239771390"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.31952"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239771390",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-c3c4cc6b62e2",
+        "title": "AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving",
+        "authors": [
+          "Qihang Huang",
+          "Collister Chua",
+          "YuJie Yan",
+          "Shiyu Fang",
+          "Zhan Chen",
+          "Haoran Xu",
+          "Zirui Li",
+          "Chen Lv"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.30389",
+        "doi": "10.48550/arxiv.2611.30389",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.30389",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239353283"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.30389"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239353283",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-5d2ebe641c99",
+        "title": "Imagine Smarter, Drive Faster: Efficient World Modeling for Decision-Aware Autonomous Driving",
+        "authors": [
+          "Feiyang Jia",
+          "Lin Liu",
+          "Zhicheng Bao",
+          "Caiyan Jia",
+          "Ziying Song",
+          "Shengkai Zhang",
+          "L. Han",
+          "Yan Zhao",
+          "Xiaoshuai Hao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.28779",
+        "doi": "10.48550/arxiv.2611.28779",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.28779",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239367721"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.28779"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239367721",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/MoyangSensei/FastWorld"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-ece48c22b85a",
+        "title": "FCD-Drive: Fully Convolutional Diffusion Model for End-to-End Autonomous Driving",
+        "authors": [
+          "Weiye Hao",
+          "Yonghua Cai",
+          "Jialong Liu",
+          "Shiqin Yue"
+        ],
+        "year": 2026,
+        "venue": "SAE Technical Paper Series",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.4271/2026-99-2426",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.4271/2026-99-2426",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.4271/2026-99-2426"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.4271/2026-99-2426"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.4271/2026-99-2426",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-d1d6737e8dc9",
+        "title": "Towards safe and comfortable autonomous driving: Risk-aligned smooth reinforcement learning with an adaptively truncated world model",
+        "authors": [
+          "Yukang Shi",
+          "Jian Wu",
+          "Dongjian Song",
+          "Bing Zhu",
+          "Jian Zhao",
+          "Rui He"
+        ],
+        "year": 2026,
+        "venue": "Transportation Research Part C Emerging Technologies",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.trc.2026.106172",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.trc.2026.106172",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7237256426"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.trc.2026.106172"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-d186420c315e",
+        "title": "Generalist Action Critic: Harnessing Frontier Models in Autonomous Driving",
+        "authors": [
+          "Yun Yan",
+          "Shizhi Hu",
+          "Zhichao Li",
+          "Yang Guan",
+          "Shiqi Liu",
+          "Jiaxin Gao",
+          "Xiangteng Zhang",
+          "Wenbo Ding",
+          "Zhao JiuHua",
+          "Hui Guo",
+          "Xintao Yan",
+          "Keqiang Li",
+          "Shengbo Eben Li"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.27804",
+        "doi": "10.48550/arxiv.2611.27804",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.27804",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7238876063"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.27804"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7238876063",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-2604d7fafd3f",
+        "title": "Driving Intelligence: The Amber Book",
+        "authors": [
+          "Gabriel Seiberth",
+          "J. Mark Bishop"
+        ],
+        "year": 2026,
+        "venue": "Routledge eBooks",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1201/9781003642527",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1201/9781003642527",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7237020585"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1201/9781003642527"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7237020585",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8cb384f0fb2f",
+        "title": "Construction of an Autonomous Driving Disengagement Knowledge Graph Based on Multi-Source Texts",
+        "authors": [
+          "Zhima Yixi",
+          "Ling Wang"
+        ],
+        "year": 2026,
+        "venue": "CICTP 2026",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1061/9780784486948.309",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1061/9780784486948.309",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1061/9780784486948.309"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1061/9780784486948.309"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-605246218137",
+        "title": "Predictive estimation of tire-road friction for autonomous driving via vision-dynamics collaborative fusion",
+        "authors": [
+          "Jiahui Liu",
+          "Yang Liu",
+          "Chenglin Liu",
+          "Liang Wang",
+          "Xiaohan Liu"
+        ],
+        "year": 2026,
+        "venue": "Tsinghua Science and Technology",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.26599/tst.2026.9010105",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.26599/tst.2026.9010105",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.26599/tst.2026.9010105"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.26599/tst.2026.9010105"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.26599/tst.2026.9010105",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-06823b6e8737",
+        "title": "Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving",
+        "authors": [
+          "Binay Kumar Singh",
+          "Niels da Vitoria Lobo"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.24840",
+        "doi": "10.48550/arxiv.2611.24840",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.24840",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7236667244"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.24840"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7236667244",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/binayksingh/does-action-matter"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-7e62fe93d808",
+        "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
+        "authors": [
+          "Jia Hu",
+          "Yang Chang",
+          "Panqu Wang",
+          "Zhijun Fu",
+          "Chang Liu",
+          "Changjian Yu",
+          "Jintao Lai"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.22691",
+        "doi": "10.48550/arxiv.2611.22691",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.22691",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7236003542"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.22691"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7236003542",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "cross_category_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-e51f7a6e21d2",
+        "title": "Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving",
+        "authors": [
+          "Guoqing Wang",
+          "Tang Pin",
+          "Xiangxuan Ren",
+          "Chao Ma"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.22880",
+        "doi": "10.48550/arxiv.2611.22880",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.22880",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7236481373"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.22880"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7236481373",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-3f021bfc2da5",
+        "title": "TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation",
+        "authors": [
+          "Tu, Zhi",
+          "Niu, Liangkun",
+          "Zhang, Tianyi"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-d4902793339d",
+        "title": "MeanFuser: Fast One-Step Multi-Modal Trajectory Generation and Adaptive Reconstruction via MeanFlow for End-to-End Autonomous Driving",
+        "authors": [
+          "Wang, Junli",
+          "Zheng, Yinan",
+          "Liu, Xueyi",
+          "Xing, Zebin",
+          "Li, Pengfei",
+          "Ma, Kun",
+          "Ye, Hangjun",
+          "Chen, Guang",
+          "Li, Guang",
+          "Chen, Long",
+          "Xia, Zhongpu",
+          "Zhang, Qichao"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2602.20060",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MeanFuser_Fast_One-Step_Multi-Modal_Trajectory_Generation_and_Adaptive_Reconstruction_via_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MeanFuser_Fast_One-Step_Multi-Modal_Trajectory_Generation_and_Adaptive_Reconstruction_via_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MeanFuser_Fast_One-Step_Multi-Modal_Trajectory_Generation_and_Adaptive_Reconstruction_via_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-21df660dc0dd",
+        "title": "RAG-TP: A General Framework for Vehicle Trajectory Prediction via Retrieval-Augmented Generation",
+        "authors": [
+          "Wang, Ziyi",
+          "Zhang, Yang",
+          "Tang, Guijian",
+          "Zhang, Chao",
+          "Zhang, Shibo",
+          "Li, Xueqiong",
+          "Yang, Shaowu"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-6b8eedc750b8",
+        "title": "Prune2Drive: A Plug-and-Play Framework for Accelerating Vision-Language Models in Autonomous Driving",
+        "authors": [
+          "Xiong, Minhao",
+          "Wen, Zichen",
+          "Gu, Zhuangcheng",
+          "Liu, Xuyang",
+          "Zhang, Rui",
+          "Kang, Hengrui",
+          "Yang, Jiabing",
+          "Zhang, Junyuan",
+          "Li, Weijia",
+          "He, Conghui",
+          "Zhang, Linfeng"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2508.13305",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Prune2Drive_A_Plug-and-Play_Framework_for_Accelerating_Vision-Language_Models_in_Autonomous_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Prune2Drive_A_Plug-and-Play_Framework_for_Accelerating_Vision-Language_Models_in_Autonomous_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Prune2Drive_A_Plug-and-Play_Framework_for_Accelerating_Vision-Language_Models_in_Autonomous_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/MinhaoXiong/Prune2Drive.git"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-bf36d9913629",
+        "title": "SceneDirector: Bridging Explicit Geometry and Generative Priors for Unified Driving Scene Editing",
+        "authors": [
+          "Yiyuan Liang",
+          "Zhiying Yan",
+          "Tao Zhang",
+          "Shangke Liu",
+          "Kai Lin",
+          "Xu Zou",
+          "Nong Sang",
+          "Changxin Gao"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/liang26z.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/liang26z.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/liang26z.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-ab6692ddd17f",
+        "title": "UniDrag: Unified Multi-Field Prediction and Robust Shape Optimization for Vehicle Aerodynamics",
+        "authors": [
+          "Ye Liu",
+          "Shouyi Liu",
+          "Ding Wang",
+          "Huiyu Yang",
+          "Ruizhe Deng",
+          "Qian Li",
+          "Yuxiao Hu",
+          "Jianghang Gu",
+          "Yongzheng Liu",
+          "Quanshi Zhang",
+          "Shiyi Chen",
+          "Yuntian Chen"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/liu26cn.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/liu26cn.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/liu26cn.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-a6bd626ba7c8",
+        "title": "DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving",
+        "authors": [
+          "Shuyao Shang",
+          "Bing Zhan",
+          "Yunfei Yan",
+          "Yuqi Wang",
+          "Yingyan Li",
+          "Yasong An",
+          "Xiaoman Wang",
+          "Jierui Liu",
+          "Lu Hou",
+          "Lue Fan",
+          "Zhaoxiang Zhang",
+          "Tieniu Tan"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/shang26f.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/shang26f.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/shang26f.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/yaoyao-jpg/DynamicsVLA"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-cb9333d53a80",
+        "title": "Ask Less, See More: Communication-Conditioned Token Pruning for Vehicle-to-Vehicle Cooperative Autonomous Driving with Multimodal Large Language Models",
+        "authors": [
+          "Shiqi Sun",
+          "Yantao Lu",
+          "Bingkun Sun",
+          "Ning Liu",
+          "Bo Jiang",
+          "Ying Zhang",
+          "Jinchao Chen",
+          "Chenglie Du"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/sun26y.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/sun26y.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/sun26y.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8bf22b2acfa8",
+        "title": "RoCA: Robust Cross-Domain End-to-End Autonomous Driving",
+        "authors": [
+          "Rajeev Yasarla",
+          "Shizhong Han",
+          "Hsin-Pai Cheng",
+          "Apratim Bhattacharyya",
+          "Shweta Mahajan",
+          "Litian Liu",
+          "Yunxiao Shi",
+          "Risheek Garrepalli",
+          "Hong Cai",
+          "Fatih Porikli"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/yasarla26a.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/yasarla26a.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/yasarla26a.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-bd9464a77644",
+        "title": "Reasoning-VLA: An Efficient and Spatial-Guided General Vision-Language-Action Reasoning Model for Autonomous Driving",
+        "authors": [
+          "Dapeng Zhang",
+          "Zhenlong Yuan",
+          "Zhangquan Chen",
+          "Chih-Ting Liao",
+          "Yinda Chen",
+          "Fei Shen",
+          "Qingguo Zhou",
+          "Tat-Seng Chua"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Machine Learning",
+        "category": "knowledge-driven",
+        "tags": [
+          "VLA",
+          "Planning",
+          "Decision Making"
+        ],
+        "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.mlr.press/v306/zhang26ib.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.mlr.press/v306/zhang26ib.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://proceedings.mlr.press/v306/zhang26ib.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8dc48b920708",
+        "title": "DriveArena: A Closed-loop Generative Simulation Platform for Autonomous Driving",
+        "authors": [
+          "Yang, Xuemeng",
+          "Wen, Licheng",
+          "Wei, Tiantian",
+          "Ma, Yukai",
+          "Mei, Jianbiao",
+          "Li, Xin",
+          "Lei, Wenjie",
+          "Fu, Daocheng",
+          "Cai, Pinlong",
+          "Dou, Min",
+          "He, Liang",
+          "Liu, Yong",
+          "Shi, Botian",
+          "Qiao, Yu"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2408.00415",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_DriveArena_A_Closed-loop_Generative_Simulation_Platform_for_Autonomous_Driving_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_DriveArena_A_Closed-loop_Generative_Simulation_Platform_for_Autonomous_Driving_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_DriveArena_A_Closed-loop_Generative_Simulation_Platform_for_Autonomous_Driving_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-c5537649654b",
+        "title": "Driving View Synthesis on Free-form Trajectories with Generative Prior",
+        "authors": [
+          "Yang, Zeyu",
+          "Pan, Zijie",
+          "Yang, Yuankun",
+          "Zhu, Xiatian",
+          "Zhang, Li"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2412.01717",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Driving_View_Synthesis_on_Free-form_Trajectories_with_Generative_Prior_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Driving_View_Synthesis_on_Free-form_Trajectories_with_Generative_Prior_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Driving_View_Synthesis_on_Free-form_Trajectories_with_Generative_Prior_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-c8843d10a986",
+        "title": "InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation",
+        "authors": [
+          "Yang, Zhuoran",
+          "Guo, Xi",
+          "Ding, Chenjing",
+          "Wang, Chiyu",
+          "Wu, Wei",
+          "Zhang, Yanyong"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": "world-model",
+        "tags": [
+          "Generative World Model",
+          "Video Generation",
+          "Planning",
+          "Multi-View"
+        ],
+        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-789b51d0ae9b",
+        "title": "Long-term Traffic Simulation with Interleaved Autoregressive Motion and Scenario Generation",
+        "authors": [
+          "Yang, Xiuyu",
+          "Tan, Shuhan",
+          "Krähenbühl, Philipp"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Long-term_Traffic_Simulation_with_Interleaved_Autoregressive_Motion_and_Scenario_Generation_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Long-term_Traffic_Simulation_with_Interleaved_Autoregressive_Motion_and_Scenario_Generation_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Long-term_Traffic_Simulation_with_Interleaved_Autoregressive_Motion_and_Scenario_Generation_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://orangesodahub.github.io/InfGen"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-e4a0c1c42c4e",
+        "title": "DistillDrive: End-to-End Multi-Mode Autonomous Driving Distillation by Isomorphic Hetero-Source Planning Model",
+        "authors": [
+          "Yu, Rui",
+          "Zhang, Xianghang",
+          "Zhao, Runkai",
+          "Yan, Huaicheng",
+          "Wang, Meng"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2508.05402",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yu_DistillDrive_End-to-End_Multi-Mode_Autonomous_Driving_Distillation_by_Isomorphic_Hetero-Source_Planning_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yu_DistillDrive_End-to-End_Multi-Mode_Autonomous_Driving_Distillation_by_Isomorphic_Hetero-Source_Planning_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yu_DistillDrive_End-to-End_Multi-Mode_Autonomous_Driving_Distillation_by_Isomorphic_Hetero-Source_Planning_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/YuruiAI/DistillDrive"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8b542c540499",
+        "title": "Epona: Autoregressive Diffusion World Model for Autonomous Driving",
+        "authors": [
+          "Zhang, Kaiwen",
+          "Tang, Zhenyu",
+          "Hu, Xiaotao",
+          "Pan, Xingang",
+          "Guo, Xiaoyang",
+          "Liu, Yuan",
+          "Huang, Jingwei",
+          "Yuan, Li",
+          "Zhang, Qian",
+          "Long, Xiao-Xiao",
+          "Cao, Xun",
+          "Yin, Wei"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": "world-model",
+        "tags": [
+          "Generative World Model",
+          "Video Generation",
+          "End-to-End",
+          "Planning",
+          "Diffusion"
+        ],
+        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+        "arxiv_id": "2506.24113",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Epona_Autoregressive_Diffusion_World_Model_for_Autonomous_Driving_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Epona_Autoregressive_Diffusion_World_Model_for_Autonomous_Driving_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Epona_Autoregressive_Diffusion_World_Model_for_Autonomous_Driving_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-695e9e345f1f",
+        "title": "ReconDreamer++: Harmonizing Generative and Reconstructive Models for Driving Scene Representation",
+        "authors": [
+          "Zhao, Guosheng",
+          "Wang, Xiaofeng",
+          "Ni, Chaojun",
+          "Zhu, Zheng",
+          "Qin, Wenkang",
+          "Huang, Guan",
+          "Wang, Xingang"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_ReconDreamer_Harmonizing_Generative_and_Reconstructive_Models_for_Driving_Scene_Representation_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_ReconDreamer_Harmonizing_Generative_and_Reconstructive_Models_for_Driving_Scene_Representation_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhao_ReconDreamer_Harmonizing_Generative_and_Reconstructive_Models_for_Driving_Scene_Representation_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-773810b72ad4",
+        "title": "RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning",
+        "authors": [
+          "Gao, Hao",
+          "Chen, Shaoyu",
+          "Jiang, Bo",
+          "Liao, Bencheng",
+          "Shi, Yiang",
+          "Guo, Xiaoyang",
+          "Pu, Yuechuan",
+          "yin, haoran",
+          "Li, Xiangyu",
+          "zhang, xinbang",
+          "zhang, ying",
+          "Liu, Wenyu",
+          "Zhang, Qian",
+          "Wang, Xinggang"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1092",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2ed3a566a0af6dcec424b988f1880ecc-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2ed3a566a0af6dcec424b988f1880ecc-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-4c087ea40089",
+        "title": "REDOUBT: Duo Safety Validation for Autonomous Vehicle Motion Planning",
+        "authors": [
+          "Wang, Shuguang",
+          "Zhou, Qian",
+          "Wu, Kui",
+          "Wu, Dapeng",
+          "Lee, Wei-Bin",
+          "Wang, Jianping"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1210",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3369a3b268a86804237ef4702ac99ed3-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3369a3b268a86804237ef4702ac99ed3-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-9c905eff3137",
+        "title": "Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling",
+        "authors": [
+          "Tan, Tianyi",
+          "Zheng, Yinan",
+          "Liang, Ruiming",
+          "Wang, Zexu",
+          "ZHENG, Kexin",
+          "Zheng, Jinliang",
+          "Li, Jianxiong",
+          "Zhan, Xianyuan",
+          "Liu, Jingjing"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1281",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-501df2040b63",
+        "title": "VLMLight: Safety-Critical Traffic Signal Control via Vision-Language Meta-Control and Dual-Branch Reasoning Architecture",
+        "authors": [
+          "Wang, Maonan",
+          "Chen, Yirong",
+          "Pang, Aoyu",
+          "Cai, Yuxin",
+          "Chen, Chung Shue",
+          "Kan, Yuheng",
+          "Pun, Man On"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1320",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3849b5861dcaeaf4758eef0979a98cc6-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3849b5861dcaeaf4758eef0979a98cc6-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-d5d853d8565f",
+        "title": "Model-Based Policy Adaptation for Closed-Loop End-to-end Autonomous Driving",
+        "authors": [
+          "Lin, Haohong",
+          "Zhang, Yunzhi",
+          "Ding, Wenhao",
+          "Wu, Jiajun",
+          "ZHAO, DING"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1386",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b3ea354dbda9579b4e134421bab6449-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3b3ea354dbda9579b4e134421bab6449-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-974c6368b13b",
+        "title": "Embodied Cognition Augmented End2End Autonomous Driving",
+        "authors": [
+          "Niu, Ling",
+          "Zheng, Xiaoji",
+          "wang, han",
+          "Yang, Ziyuan",
+          "Zheng, Chen",
+          "Chen, Bokui",
+          "Gong, Jiangtao"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1487",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f28c4340f6172c94f28ad913e7c92a6-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f28c4340f6172c94f28ad913e7c92a6-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-fb0b77e86394",
+        "title": "GaussianFusion: Gaussian-Based Multi-Sensor Fusion for End-to-End Autonomous Driving",
+        "authors": [
+          "Liu, Shuai",
+          "Liang, Quanmin",
+          "Li, Zefeng",
+          "Li, Boyang",
+          "Huang, Kai"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1603",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/44a76997ae5874529e49f2c2bd47b41c-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/44a76997ae5874529e49f2c2bd47b41c-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-07",
+      "paper": {
+        "id": "paper-8818bf2249bd",
+        "title": "Prioritizing Perception-Guided Self-Supervision: A New Paradigm for Causal Modeling in End-to-End Autonomous Driving",
+        "authors": [
+          "Huang, Yi",
+          "Qu, Zhan",
+          "Jiang, Lihui",
+          "Liu, Bingbing",
+          "Zhang, Hongbo"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1666",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/476c9ac41c967332dd28fb844e166b34-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/476c9ac41c967332dd28fb844e166b34-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }

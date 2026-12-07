@@ -3,7 +3,7 @@
 面向智能驾驶研究者的开放论文索引。重点收录驾驶世界模型、知识驱动方法及其代表性数据和评测资源。一篇论文只列在一个主方向下，交叉主题用标签标记。
 
 <!-- stats:start -->
-**收录 50 篇** · 世界模型 25 篇 · 知识驱动 25 篇 · 最近更新 2026-12-07
+**收录 58 篇** · 世界模型 28 篇 · 知识驱动 30 篇 · 最近更新 2026-12-07
 <!-- stats:end -->
 
 ## Table of Contents
@@ -74,6 +74,27 @@
   ReactDrive 研究驾驶世界模型如何在只给定历史和自车动作时产生其他交通参与者的反应。它用共享智能体状态联合学习交通动态和视频生成，实验评估了交互反应、可控性及生成视频对规划训练的帮助。  
   `Latent Dynamics` · `Predictive World Model` · `Planning`
 <!-- /paper:arxiv-2611-27024 -->
+
+<!-- paper:paper-7c5e6131885b -->
+- **DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving** · **International Conference on Machine Learning 2026** · [Paper](https://proceedings.mlr.press/v306/zhang26gq.html)  
+  Lingjun Zhang · Changjie Wu · Linzhe Shi · Jiangyang Li · Jiaxin Liu · Lei Yang · Hang Zhang · Mu Xu · Hong Wang  
+  论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。  
+  `Generative World Model` · `Video Generation` · `End-to-End` · `VLM` · `Long Tail`
+<!-- /paper:paper-7c5e6131885b -->
+
+<!-- paper:arxiv-2612-03708 -->
+- **DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation** · **arXiv 2026** · [Paper](https://arxiv.org/abs/2612.03708)  
+  Chen, Tianle · Tang, Yizao · Wang, Junhao · Xu, Suzhe · Tian, Yiyang · Dai, Qiyu · Chu, Mengyu · Wang, Pengshuai · Chen, Baoquan · Chen, Wenzheng  
+  论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。其中，作者通过蒸馏得到可自回归生成的驾驶视频模型。  
+  `Generative World Model` · `Video Generation` · `Simulation` · `Multi-View` · `Diffusion`
+<!-- /paper:arxiv-2612-03708 -->
+
+<!-- paper:paper-52c10eb0191f -->
+- **DriveLaW: Unifying Planning and Video Generation in a Latent Driving World** · **CVPR 2026** · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html)  
+  Xia, Tianze · Li, Yongkang · Zhou, Lijun · Yao, Jingfeng · Xiong, Kaixin · Sun, Haiyang · Wang, Bing · Ma, Kun · Chen, Guang · Ye, Hangjun · Liu, Wenyu · Wang, Xinggang  
+  论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。  
+  `Generative World Model` · `Video Generation` · `Planning` · `Long Tail` · `Diffusion`
+<!-- /paper:paper-52c10eb0191f -->
 
 <!-- year:2025 -->
 
@@ -290,6 +311,41 @@
   论文先评估视觉语言模型直接作驾驶决策的可靠性，再用模型生成结构化场景描述来增强视觉输入。多模态架构融合两类信息输出决策和解释，并用视觉语言模型对预测作事后校正。  
   `Reasoning` · `Scene Understanding` · `Decision Making` · `VLM`
 <!-- /paper:arxiv-2511-13881 -->
+
+<!-- paper:arxiv-2603-25740 -->
+- **Drive My Way: Preference Alignment of Vision-Language-Action Model for Personalized Driving** · **CVPR 2026** · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Drive_My_Way_Preference_Alignment_of_Vision-Language-Action_Model_for_Personalized_CVPR_2026_paper.html)  
+  Wang, Zehao · Jiang, Huaide · Dong, Shuaiwu · Wang, Yuping · Qiu, Hang · Li, Jiachen  
+  论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。  
+  `VLA` · `Planning` · `End-to-End`
+<!-- /paper:arxiv-2603-25740 -->
+
+<!-- paper:arxiv-2611-40897 -->
+- **GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models** · **arXiv 2026** · [Paper](https://arxiv.org/abs/2611.40897)  
+  Fu, Pinhan · Guo, Xianda · Zhou, Qian · Luo, Ruijie · Liang, Jian · Peng, Yanlun · Ye, Mang  
+  论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。  
+  `VLA` · `Planning` · `VLM` · `Benchmark`
+<!-- /paper:arxiv-2611-40897 -->
+
+<!-- paper:arxiv-2612-02720 -->
+- **Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving** · **arXiv 2026** · [Paper](https://arxiv.org/abs/2612.02720)  
+  Ganai, Milan · Barkley, Brett · Luo, Katie · Anguelov, Dragomir · Tan, Mingxing · Nikdel, Payam · Burns, Kaylee  
+  论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。其中，作者利用训练阶段的特权信息进行自蒸馏。  
+  `VLA` · `Planning` · `VLM`
+<!-- /paper:arxiv-2612-02720 -->
+
+<!-- paper:arxiv-2612-01806 -->
+- **Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs** · **arXiv 2026** · [Paper](https://arxiv.org/abs/2612.01806)  
+  Hu, Haibo · Huang, Lianming · Li, Qiao · Xue, Chun Jason  
+  论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。其中，作者用投机解码加速候选轨迹生成。  
+  `VLA` · `Planning` · `End-to-End`
+<!-- /paper:arxiv-2612-01806 -->
+
+<!-- paper:arxiv-2602-20794 -->
+- **VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving** · **CVPR 2026** · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VGGDrive_Empowering_Vision-Language_Models_with_Cross-View_Geometric_Grounding_for_Autonomous_CVPR_2026_paper.html)  
+  Wang, Jie · Li, Guang · Huang, Zhijian · Dang, Chenxu · Ye, Hangjun · Han, Yahong · Chen, Long  
+  论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。  
+  `Reasoning` · `Scene Understanding` · `Planning` · `VLM`
+<!-- /paper:arxiv-2602-20794 -->
 
 <!-- year:2025 -->
 
