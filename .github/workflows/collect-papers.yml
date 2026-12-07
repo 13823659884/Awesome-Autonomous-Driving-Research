@@ -1,0 +1,136 @@
+name: Update Awesome paper catalog
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview updates without committing
+        type: boolean
+        default: false
+      lookback_days:
+        description: Calendar days to search
+        type: number
+        default: 21
+  pull_request:
+    paths:
+      - README.md
+      - data/**
+      - review/pending.json
+      - scripts/**
+      - .github/workflows/collect-papers.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: awesome-paper-catalog-${{ github.event_name == 'pull_request' && github.ref || github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate the catalog
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          python scripts/render_readme.py --check
+
+  update:
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Apply scheduled cadence
+        id: cadence
+        env:
+          EVENT: ${{ github.event_name }}
+          INTERVAL: ${{ vars.PAPER_UPDATE_INTERVAL_DAYS || '2' }}
+        run: |
+          if [[ "$EVENT" == "workflow_dispatch" ]]; then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          elif ! [[ "$INTERVAL" =~ ^([1-9]|[12][0-9]|30)$ ]]; then
+            echo 'PAPER_UPDATE_INTERVAL_DAYS must be an integer in 1–30' >&2
+            exit 1
+          elif (( ($(date -u +%s) / 86400) % INTERVAL == 0 )); then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'due=false' >> "$GITHUB_OUTPUT"
+            echo '本日不在采集周期内。' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/checkout@v6
+        if: steps.cadence.outputs.due == 'true'
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          token: ${{ github.token }}
+      - uses: actions/setup-python@v6
+        if: steps.cadence.outputs.due == 'true'
+        with:
+          python-version: '3.12'
+      - name: Run validation tests
+        if: steps.cadence.outputs.due == 'true'
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          python scripts/render_readme.py --check
+      - name: Fetch, screen and update
+        if: steps.cadence.outputs.due == 'true'
+        env:
+          DAYS: ${{ inputs.lookback_days || '21' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PAPER_MODEL: ${{ vars.PAPER_MODEL }}
+          PAPER_MODEL_BASE_URL: ${{ vars.PAPER_MODEL_BASE_URL }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+          CROSSREF_MAILTO: ${{ vars.CROSSREF_MAILTO }}
+        run: |
+          args=(--days "$DAYS")
+          if [[ "$DRY_RUN" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          python scripts/auto_update.py "${args[@]}"
+      - name: Commit and push reviewed-quality additions
+        if: steps.cadence.outputs.due == 'true' && !inputs.dry_run
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: bash scripts/push_update.sh "$DEFAULT_BRANCH"
+      - name: Summarize results
+        if: always() && steps.cadence.outputs.due == 'true'
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          report = Path(".runs/latest.json")
+          if not report.exists():
+              print("采集报告未生成。请检查失败步骤的运行日志。")
+              raise SystemExit(0)
+          data = json.loads(report.read_text(encoding="utf-8"))
+          print("## 论文更新报告")
+          print(f"\n状态：{data['status']}。新增 {len(data.get('added', []))} 条。当前待审 {data.get('pending_total', '未变更')} 条。")
+          print("\n| 数据源 | 请求成功 | 失败或跳过 | 原始结果 |")
+          print("| --- | ---: | ---: | ---: |")
+          for source, runs in data["providers"].items():
+              ok = [run for run in runs if run["status"] == "ok"]
+              print(f"| {source} | {len(ok)} | {len(runs) - len(ok)} | {sum(run['found'] for run in ok)} |")
+          print("\n处理原因和新增论文详见 `paper-update-report` 附件。提交与推送结果见对应步骤日志。")
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.cadence.outputs.due == 'true'
+        with:
+          name: paper-update-report
+          path: .runs/latest.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 30
+

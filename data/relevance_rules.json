@@ -1,0 +1,95 @@
+{
+  "domain": "\\b(?:autonomous driv(?:ing|e)|autonomous vehicles?|automated driving|self[- ]driving|driverless|driving world models?)\\b",
+  "contribution": "\\b(?:we (?:propose|present|introduce|develop|design|build|construct|contribute|release|formulate|explore|investigate|study)|this (?:work|paper) (?:presents|introduces|proposes)|our (?:model|method|approach|framework|system) (?:uses|leverages|combines|jointly|learns|predicts|generates|incorporates))\\b",
+  "optional_tags": {
+    "Physical AI": "\\b(?:physical ai|physics[- ]aware|physics[- ]informed)\\b",
+    "Embodied Intelligence": "\\b(?:embodied intelligence|embodied ai)\\b",
+    "End-to-End": "\\bend[- ]to[- ]end\\b",
+    "Planning": "\\b(?:planning|planner)\\b",
+    "Decision Making": "\\bdecision[- ]making\\b",
+    "VLA": "\\b(?:vla|vision[- ]language[- ]action)\\b",
+    "VLM": "\\b(?:vlms?|vision[- ]language models?)\\b",
+    "LLM": "\\b(?:llms?|large language models?)\\b",
+    "Simulation": "\\b(?:simulation|simulators?|simulating)\\b",
+    "Multi-View": "\\bmulti[- ](?:view|camera)\\b",
+    "Dataset": "\\b(?:release|introduce|build|construct|present)\\b.{0,112}\\bdataset\\b",
+    "Benchmark": "\\b(?:release|introduce|build|construct|present)\\b.{0,112}\\bbenchmark\\b",
+    "Long Tail": "\\blong[- ]tail\\b",
+    "Traffic Rules": "\\btraffic (?:laws|rules|regulations)\\b",
+    "Diffusion": "\\bdiffusion\\b"
+  },
+  "rules": [
+    {
+      "category": "world-model",
+      "tags": [
+        "Occupancy",
+        "Predictive World Model"
+      ],
+      "method_pattern": "\\b(?:occupancy world models?|occupancy forecasting|4d occupancy|occupancy flow)\\b",
+      "task_pattern": "\\b(?:forecast\\w*|future|predict\\w*|generat\\w*|planning)\\b",
+      "problem_zh": "驾驶场景的未来空间状态建模",
+      "method_zh": "基于时变占据的预测或生成模型",
+      "contribution_zh": "把道路环境的空间结构和动态变化纳入统一表示"
+    },
+    {
+      "category": "world-model",
+      "tags": [
+        "Generative World Model",
+        "Video Generation"
+      ],
+      "method_pattern": "\\b(?:video world models?|world models?|diffusion|video generat\\w*|scene generat\\w*)\\b",
+      "task_pattern": "\\b(?:multi[- ]view videos?|driving videos?|video (?:generation|synthesis|prediction)|future frames?|camera views?)\\b",
+      "problem_zh": "驾驶视频生成与场景演化建模",
+      "method_zh": "面向驾驶视频的生成式模型",
+      "contribution_zh": "将道路场景的变化表示为可生成或预测的视频"
+    },
+    {
+      "category": "world-model",
+      "tags": [
+        "Latent Dynamics",
+        "Predictive World Model"
+      ],
+      "method_pattern": "\\b(?:latent (?:world models?|dynamics|space)|world model(?:ing|ling|s)?)\\b",
+      "task_pattern": "\\b(?:world model(?:ing|ling|s)?|world simulation)\\b.{0,220}\\b(?:future|imagina\\w*|rollouts?|forecast\\w*|predict\\w*|planning|simulat\\w*)\\b|\\b(?:world model(?:ing|ling|s)?).{0,80}\\b(?:latent|dynamics)\\b",
+      "problem_zh": "驾驶环境演化对预测与决策的影响",
+      "method_zh": "对驾驶场景及其演化建立世界模型",
+      "contribution_zh": "将行驶场景的动态变化纳入建模过程"
+    },
+    {
+      "category": "knowledge-driven",
+      "tags": [
+        "Knowledge Graph",
+        "Reasoning"
+      ],
+      "method_pattern": "\\b(?:knowledge graphs?|symbolic reasoning|knowledge representation|neuro[- ]symbolic)\\b",
+      "task_pattern": "\\b(?:traffic (?:rules|laws|regulations)|driving decisions?|planning|reasoning|driving scenar\\w*)\\b",
+      "problem_zh": "显式知识如何辅助驾驶判断",
+      "method_zh": "用结构化知识或符号推理表征驾驶相关信息",
+      "contribution_zh": "将显式知识引入驾驶推理流程"
+    },
+    {
+      "category": "knowledge-driven",
+      "tags": [
+        "VLA",
+        "Planning"
+      ],
+      "method_pattern": "\\b(?:vision[- ]language[- ]action|vla(?:s| models?)?)\\b",
+      "task_pattern": "\\b(?:trajectory|trajectories|planning|control|driving actions?|waypoints?)\\b",
+      "problem_zh": "驾驶场景理解如何转化为规划或控制",
+      "method_zh": "通过视觉语言动作模型连接观测与驾驶动作",
+      "contribution_zh": "在驾驶任务中联合处理多模态信息与动作输出"
+    },
+    {
+      "category": "knowledge-driven",
+      "tags": [
+        "Reasoning",
+        "Scene Understanding"
+      ],
+      "method_pattern": "\\b(?:large language models?|language agents?|vision[- ]language models?|llms?|vlms?|driving agents?)\\b",
+      "task_pattern": "\\b(?:reasoning|question answering|grounding|traffic (?:rules|laws)|planning|decision[- ]making|driving instructions?)\\b",
+      "problem_zh": "驾驶场景理解与决策中的语义推理",
+      "method_zh": "用语言或视觉语言模型处理驾驶相关信息",
+      "contribution_zh": "把语言理解或推理能力引入驾驶任务"
+    }
+  ]
+}

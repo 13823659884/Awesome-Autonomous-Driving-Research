@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.runs/
+review/*.json
+!review/pending.json
+data/*.lock
+

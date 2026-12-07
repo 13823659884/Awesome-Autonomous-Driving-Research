@@ -1,0 +1,100 @@
+[
+  {
+    "id": "world-model",
+    "name": "World Models for Autonomous Driving",
+    "short": "世界模型",
+    "description": "从生成式视频和 4D 占据预测，到面向闭环仿真、决策和规划的可控驾驶世界模型。",
+    "symbol": "▧",
+    "topics": [
+      [
+        "综述与基础",
+        "Survey"
+      ],
+      [
+        "多视角生成",
+        "Video Generation"
+      ],
+      [
+        "占据预测",
+        "Occupancy"
+      ],
+      [
+        "驾驶仿真",
+        "Simulation"
+      ],
+      [
+        "潜空间模型",
+        "Latent Dynamics"
+      ],
+      [
+        "规划与决策",
+        "Planning"
+      ]
+    ],
+    "status": "active"
+  },
+  {
+    "id": "knowledge-driven",
+    "name": "Knowledge-Driven Autonomous Driving",
+    "short": "知识驱动",
+    "description": "关注显式知识、语言与视觉语言模型如何参与场景理解、推理、驾驶决策和规划。",
+    "symbol": "◉",
+    "topics": [
+      [
+        "驾驶智能体",
+        "Driving Agent"
+      ],
+      [
+        "语言模型",
+        "LLM"
+      ],
+      [
+        "视觉语言模型",
+        "VLM"
+      ],
+      [
+        "推理与解释",
+        "Reasoning"
+      ],
+      [
+        "场景理解",
+        "Scene Understanding"
+      ],
+      [
+        "数据与基准",
+        "Benchmark"
+      ]
+    ],
+    "status": "active"
+  },
+  {
+    "id": "physical-ai",
+    "name": "Physical AI",
+    "status": "reserved"
+  },
+  {
+    "id": "embodied-intelligence",
+    "name": "Embodied Intelligence",
+    "status": "reserved"
+  },
+  {
+    "id": "end-to-end",
+    "name": "End-to-End Autonomous Driving",
+    "status": "reserved"
+  },
+  {
+    "id": "multi-agent",
+    "name": "Multi-Agent Autonomous Driving",
+    "status": "reserved"
+  },
+  {
+    "id": "planning",
+    "name": "Autonomous Driving Planning",
+    "status": "reserved"
+  },
+  {
+    "id": "reinforcement-learning",
+    "name": "Reinforcement Learning for Autonomous Driving",
+    "status": "reserved"
+  }
+]

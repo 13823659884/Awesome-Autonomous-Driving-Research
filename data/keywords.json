@@ -1,0 +1,74 @@
+{
+  "queries": {
+    "arxiv": [
+      "(abs:\"autonomous driving\" OR abs:\"driving scenes\") AND (abs:\"world model\" OR abs:\"world models\" OR abs:\"occupancy forecasting\")",
+      "(abs:\"autonomous driving\" OR abs:\"self-driving\") AND (abs:\"vision-language\" OR abs:\"vision language\" OR abs:\"large language models\")",
+      "(abs:\"autonomous driving\" OR abs:\"driving agent\") AND (abs:\"knowledge-driven\" OR abs:\"knowledge graph\" OR abs:\"physical AI\" OR abs:\"embodied intelligence\" OR abs:\"neuro-symbolic\")"
+    ],
+    "crossref": [
+      "autonomous driving world model latent dynamics occupancy",
+      "vision language knowledge reasoning planning autonomous driving"
+    ],
+    "openalex": [
+      "autonomous driving world model",
+      "knowledge-augmented autonomous driving planning"
+    ],
+    "semantic-scholar": [
+      "autonomous driving world model",
+      "vision language autonomous driving planning"
+    ],
+    "openreview": [
+      "autonomous driving world model",
+      "vision-language autonomous driving"
+    ],
+    "cvf": [
+      "CVPR",
+      "ICCV",
+      "WACV"
+    ],
+    "proceedings": [
+      "NeurIPS",
+      "PMLR/306"
+    ]
+  },
+  "vocabulary": [
+    "Survey",
+    "Foundations",
+    "Generative World Model",
+    "Predictive World Model",
+    "Video Generation",
+    "Multi-View",
+    "Scene Generation",
+    "Occupancy",
+    "LiDAR",
+    "BEV",
+    "Simulation",
+    "Latent Dynamics",
+    "Planning",
+    "Decision Making",
+    "End-to-End",
+    "Physical AI",
+    "Embodied Intelligence",
+    "Multi-Agent",
+    "Reinforcement Learning",
+    "Diffusion",
+    "4D Reconstruction",
+    "Dataset",
+    "Benchmark",
+    "Knowledge Graph",
+    "Knowledge Representation",
+    "Neuro-Symbolic",
+    "LLM",
+    "VLM",
+    "VLA",
+    "Driving Agent",
+    "Reasoning",
+    "Scene Understanding",
+    "Visual Grounding",
+    "Explainability",
+    "Traffic Rules",
+    "Memory",
+    "Long Tail",
+    "Counterfactuals"
+  ]
+}
