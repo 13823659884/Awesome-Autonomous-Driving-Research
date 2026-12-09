@@ -205,8 +205,10 @@ class MarkdownTests(unittest.TestCase):
         self.assertIn("CVPR 2026", row)
         self.assertIn("/github/stars/example/driving?", row)
         self.assertNotIn("![Website]", row)
-        blank = paper_markdown({**example, "links":{"paper":sample["links"]["paper"]}}, layout)
-        self.assertTrue(blank.endswith("| — |\n"))
+        description = "用 3.0 版模型联合处理 | 感知。第二句留在论文数据库。"
+        blank = paper_markdown({**example, "links":{"paper":sample["links"]["paper"]},
+                                "summary_zh":description}, layout)
+        self.assertTrue(blank.endswith(r"| — | 用 3.0 版模型联合处理 \| 感知。 |" + "\n"))
         math_title = next(paper for paper in read_json(PAPERS) if paper["id"] == "arxiv-2507-09144")
         self.assertIn("**I²-World**", paper_markdown(math_title, layout))
 

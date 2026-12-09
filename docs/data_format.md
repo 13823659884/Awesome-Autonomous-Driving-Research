@@ -11,7 +11,7 @@
 | `doi`、`arxiv_id` | 裸 DOI、无版本 arXiv ID，可为空 |
 | `title_aliases`、`arxiv_aliases` | 可选。已确认的其他标题或 ID 用于匹配版本 |
 | `links`、`sources` | 论文、代码、项目和数据链接及其核验依据。每个展示链接都要在 `sources` 中有对应记录 |
-| `summary_zh` | 基于摘要或论文撰写的中文简介 |
+| `summary_zh` | 基于摘要或论文撰写的中文简介。README 的 TL;DR 列展示第一句 |
 | `added_at`、`verified_at` | 入库与核验日期 |
 | `summary_origin`、`summary_source` | 新条目可标明模型、规则或后续复核及其公开摘要链接 |
 | `resource_hints`、`verification_notes` | 可选。待核的资源线索或版本说明 |

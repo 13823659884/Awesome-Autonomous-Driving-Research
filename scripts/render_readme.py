@@ -9,7 +9,7 @@ from library import DATA, PAPERS, ROOT, SLUG, catalog_lock, read_json, taxonomy,
 
 README = ROOT / "README.md"
 SHIELDS = "https://img.shields.io"
-TABLE = "| Title | Pub. & Date | Code / Project |\n| :--- | :--- | :--- |\n"
+TABLE = "| Title | Pub. & Date | Code / Project | TL;DR |\n| :--- | :--- | :--- | :--- |\n"
 CARD = re.compile(r"^\| [^\n]*<!-- paper:([a-z0-9-]+) -->[^\n]*\|\n", re.M)
 PAPER_MARKER = re.compile(r"<!-- paper:([a-z0-9-]+) -->")
 TOPIC_START = re.compile(r"^<!-- (topic-[a-z0-9-]+):start -->$", re.M)
@@ -127,6 +127,11 @@ def paper_title(paper, layout):
     return field(title)
 
 
+def paper_description(paper):
+    sentence = re.split(r"(?<=[。！？!?])\s*", paper["summary_zh"].strip(), maxsplit=1)[0]
+    return field(sentence)
+
+
 def paper_markdown(paper, layout):
     if english := layout["english_titles"].get(paper["id"]):
         title = link(field(english), paper_link(paper)) + "<br>" + field(paper["title"])
@@ -151,7 +156,7 @@ def paper_markdown(paper, layout):
             image = f"{SHIELDS}/badge/{label}-{color}?style=flat-square"
         resources.append(badge(label, image, url))
     label = " ".join(resources) or "—"
-    return f'| {title} <!-- paper:{paper["id"]} --> | {publication} | {label} |\n'
+    return f'| {title} <!-- paper:{paper["id"]} --> | {publication} | {label} | {paper_description(paper)} |\n'
 
 
 def stored_rows(catalog):
