@@ -24600,5 +24600,412 @@
     "survey_reference": [
       86
     ]
+  },
+  {
+    "id": "arxiv-2612-12009",
+    "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+    "authors": [
+      "Akbari, Arash",
+      "Savaliya, Nirav",
+      "Nagpure, Vikrant",
+      "Ishikawa, Haruya",
+      "Kizumi, Yuki",
+      "Wang, Yanzhi",
+      "Agarwal, Nakul"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "Simulation",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2612.12009",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12009",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.12009"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.12009"
+  },
+  {
+    "id": "arxiv-2612-10347",
+    "title": "RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints",
+    "authors": [
+      "Zhang, Shunyao",
+      "Cai, Yingfeng",
+      "Lu, Ziheng",
+      "Jiang, Zhuoyi",
+      "He, Caizhen",
+      "Wang, Qilong",
+      "Chen, Long",
+      "Wang, Hai"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Decision Making",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.10347",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10347",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.10347"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.10347"
+  },
+  {
+    "id": "arxiv-2612-09397",
+    "title": "CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving",
+    "authors": [
+      "Huang, Zhe",
+      "Fan, Zhaoxin",
+      "Wang, Yongcai",
+      "Wang, Shuo",
+      "Wu, Kejian",
+      "Zhao, Xuan",
+      "Wang, Lei"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "Planning",
+      "Decision Making",
+      "LLM"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2612.09397",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.09397",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.09397"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.09397"
+  },
+  {
+    "id": "arxiv-2601-14880",
+    "title": "Contingency Planning for Safety-Critical Autonomous Vehicles: A Review and Perspectives",
+    "authors": [
+      "Zheng, Lei",
+      "Zhang, Luyao",
+      "Yu, Peiqi",
+      "Sun, Yifan",
+      "Grammatico, Sergio",
+      "Ma, Jun",
+      "Liu, Changliu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Foundations",
+      "Planning"
+    ],
+    "summary_zh": "论文研究自动驾驶或相关基础方法的研究进展，主要方法是回顾代表性工作与评测体系。其主要工作是梳理主要技术路线与研究问题。",
+    "arxiv_id": "2601.14880",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2601.14880",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 原始论文",
+        "url": "https://arxiv.org/abs/2601.14880"
+      },
+      {
+        "label": "OpenAlex 元数据",
+        "url": "https://openalex.org/W7125388271"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://doi.org/10.1016/j.arcontrol.2026.101086"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2601.14880"
+  },
+  {
+    "id": "arxiv-2611-30511",
+    "title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
+    "authors": [
+      "Lim, Joonhee",
+      "Lee, Seonmyeong",
+      "Hwang, Sihwan",
+      "Jang, Hanbin",
+      "Shin, Hiwon",
+      "Kim, Dogun",
+      "Jo, Hyelin",
+      "Jeong, Hyeonjun",
+      "Lee, Yongjae",
+      "Kwak, Junseong",
+      "Park, Junhyeok",
+      "Mishra, Satyam",
+      "Shin, Juyeb",
+      "Kim, Uisung",
+      "Kim, Hyeonseo",
+      "Kassymbekov, Saparkhan",
+      "Gashaw, Hailemichael Molla",
+      "Syamil, Abi Rahman",
+      "Kim, Mingyu",
+      "Kim, Hyeongjun",
+      "Lee, Yeina",
+      "Park, Moogeun",
+      "Kum, Dongsuk"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "planning-control",
+    "tags": [
+      "Planning",
+      "Decision Making",
+      "Physical AI",
+      "End-to-End",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶决策、轨迹规划或车辆控制，主要方法是利用学习或基于模型的方法生成和评估驾驶动作。其主要工作是提高规划或执行能力。",
+    "arxiv_id": "2611.30511",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30511",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2611.30511"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2611.30511"
+  },
+  {
+    "id": "arxiv-2511-19221",
+    "title": "Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving",
+    "authors": [
+      "Han, Jianhua",
+      "Tian, Meng",
+      "Zhu, Jiangtong",
+      "He, Fan",
+      "Zhang, Huixin",
+      "Guo, Sitong",
+      "Zhu, Dechang",
+      "Tang, Hao",
+      "Xu, Pei",
+      "Guo, Yuze",
+      "Niu, Minzhe",
+      "Zhu, Haojie",
+      "Dong, Qichao",
+      "Yan, Xuechao",
+      "Dong, Siyuan",
+      "Hou, Lu",
+      "Huang, Qingqiu",
+      "Jia, Xiaosong",
+      "Xu, Hang"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "Planning",
+      "VLA",
+      "VLM",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2511.19221",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2603-25275",
+    "title": "V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception",
+    "authors": [
+      "Li, Weijia",
+      "Xiang, Haoen",
+      "Wang, Tianxu",
+      "Wu, Shuaibing",
+      "Xia, Qiming",
+      "Wang, Cheng",
+      "Wen, Chenglu"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2603.25275",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-dd07408959ed",
+    "title": "CaRS: A Causal Intervention Segmentation Framework and Benchmark Dataset for Autonomous Driving under Transitional Weather Conditions",
+    "authors": [
+      "Madhavi, Kondapally",
+      "Kumar, K Naveen",
+      "Mohan, C Krishna",
+      "Babu, Sobhan"
+    ],
+    "year": 2026,
+    "venue": "WACV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Madhavi_CaRS_A_Causal_Intervention_Segmentation_Framework_and_Benchmark_Dataset_for_WACV_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/WACV2026/html/Madhavi_CaRS_A_Causal_Intervention_Segmentation_Framework_and_Benchmark_Dataset_for_WACV_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/WACV2026/html/Madhavi_CaRS_A_Causal_Intervention_Segmentation_Framework_and_Benchmark_Dataset_for_WACV_2026_paper.html"
   }
 ]

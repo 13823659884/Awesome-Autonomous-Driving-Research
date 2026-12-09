@@ -5,7 +5,7 @@
 A curated research catalog spanning vehicle dynamics, physically grounded learning, driving world models, planning and control, and closed-loop evaluation. Entries are grouped by their primary research contribution. Author lists, Chinese summaries and verification sources are available in the [structured catalog](data/papers.json).
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 493](https://img.shields.io/badge/Records-493-blue)](data/papers.json) ![Last updated: 2026-12-09](https://img.shields.io/badge/Updated-2026--12--09-informational) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 501](https://img.shields.io/badge/Records-501-blue)](data/papers.json) ![Last updated: 2026-12-09](https://img.shields.io/badge/Updated-2026--12--09-informational) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 ## Evolution of Autonomous Driving and Physical AI
@@ -21,14 +21,14 @@ A curated research catalog spanning vehicle dynamics, physically grounded learni
 ## Contents
 
 <!-- toc:start -->
-- [Surveys and Foundations](#category-surveys-foundations) (29)
-- [Autonomous Driving Paradigms](#category-driving-paradigms) (99)
+- [Surveys and Foundations](#category-surveys-foundations) (30)
+- [Autonomous Driving Paradigms](#category-driving-paradigms) (102)
 - [Vehicle State Estimation and Dynamics](#category-vehicle-dynamics) (4)
 - [Physics-Informed and Hybrid Learning](#category-physics-informed) (8)
 - [World Models for Autonomous Driving](#category-world-model) (269)
-- [Planning, Decision-Making and Control](#category-planning-control) (27)
+- [Planning, Decision-Making and Control](#category-planning-control) (28)
 - [Closed-Loop Learning and Adaptation](#category-adaptation) (6)
-- [Datasets, Simulation and Benchmarks](#category-datasets-simulation) (51)
+- [Datasets, Simulation and Benchmarks](#category-datasets-simulation) (54)
 <!-- toc:end -->
 
 - [Evolution of Autonomous Driving and Physical AI](#evolution-of-autonomous-driving-and-physical-ai)
@@ -62,6 +62,8 @@ Driving systems, embodied and physical AI, world-model surveys and foundational 
   <!-- /paper:doi-10-31181-rme497 -->
 - **World Models for Embodied Intelligence: From Plausible to Controllable to Actionable** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2609.16697) · [Project](https://3dagentworld.github.io/EmbodiedWM/) <!-- paper:arxiv-2609-16697 -->
   <!-- /paper:arxiv-2609-16697 -->
+- **Contingency Planning for Safety-Critical Autonomous Vehicles: A Review and Perspectives** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2601.14880) <!-- paper:arxiv-2601-14880 -->
+  <!-- /paper:arxiv-2601-14880 -->
 
 <!-- year:2025 -->
 
@@ -247,6 +249,12 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
   <!-- /paper:arxiv-2511-13881 -->
 - **WCog-VLA: A Dual-Level World-Cognitive Vision-Language-Action Model for End-to-End Autonomous Driving** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2607.08375) <!-- paper:arxiv-2607-08375 -->
   <!-- /paper:arxiv-2607-08375 -->
+- **CoDriveD2T: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2612.09397) <!-- paper:arxiv-2612-09397 -->
+  <!-- /paper:arxiv-2612-09397 -->
+- **Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2612.12009) <!-- paper:arxiv-2612-12009 -->
+  <!-- /paper:arxiv-2612-12009 -->
+- **Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving** · *CVPR, 2026* · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2511-19221 -->
+  <!-- /paper:arxiv-2511-19221 -->
 
 <!-- year:2025 -->
 
@@ -1145,6 +1153,8 @@ Motion planning, decision and control policies, reinforcement learning, MPC and 
   <!-- /paper:arxiv-2611-24192 -->
 - **WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving** · *CVPR, 2026* · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WAM-Flow_Parallel_Coarse-to-Fine_Motion_Planning_via_Discrete_Flow_Matching_for_CVPR_2026_paper.html) · [Code](https://github.com/fudan-generative-vision/WAM-Flow) <!-- paper:arxiv-2512-06112 -->
   <!-- /paper:arxiv-2512-06112 -->
+- **AXE: AlpaSim E2E Closed Loop Challenge Technical Report** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2611.30511) <!-- paper:arxiv-2611-30511 -->
+  <!-- /paper:arxiv-2611-30511 -->
 
 <!-- year:2025 -->
 
@@ -1289,6 +1299,12 @@ Datasets, simulators, evaluation protocols and benchmarks for safety, physical c
   <!-- /paper:arxiv-2609-33264 -->
 - **WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2611.36881) <!-- paper:arxiv-2611-36881 -->
   <!-- /paper:arxiv-2611-36881 -->
+- **CaRS: A Causal Intervention Segmentation Framework and Benchmark Dataset for Autonomous Driving under Transitional Weather Conditions** · *WACV, 2026* · [Paper](https://openaccess.thecvf.com/content/WACV2026/html/Madhavi_CaRS_A_Causal_Intervention_Segmentation_Framework_and_Benchmark_Dataset_for_WACV_2026_paper.html) <!-- paper:paper-dd07408959ed -->
+  <!-- /paper:paper-dd07408959ed -->
+- **RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints** · *arXiv, 2026* · [Paper](https://arxiv.org/abs/2612.10347) <!-- paper:arxiv-2612-10347 -->
+  <!-- /paper:arxiv-2612-10347 -->
+- **V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception** · *CVPR, 2026* · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html) <!-- paper:arxiv-2603-25275 -->
+  <!-- /paper:arxiv-2603-25275 -->
 
 <!-- year:2025 -->
 

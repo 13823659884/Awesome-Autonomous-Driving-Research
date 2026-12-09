@@ -545,71 +545,6 @@
       "reason": "method_or_contribution_uncertain",
       "first_seen": "2026-12-07",
       "paper": {
-        "id": "paper-bca244621da0",
-        "title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
-        "authors": [
-          "Joonhee Lim",
-          "Seonmyeong Lee",
-          "Sihwan Hwang",
-          "Hanbin Jang",
-          "Hiwon Shin",
-          "Dogun Kim",
-          "Hyelin Jo",
-          "Hyeonjun Jeong",
-          "Yongjae Lee",
-          "Junseong Kwak",
-          "Junhyeok Park",
-          "Satyam Mishra",
-          "Juyeb Shin",
-          "Uisung Kim",
-          "Hyeonseo Kim",
-          "Saparkhan Kassymbekov",
-          "Hailemichael Molla Gashaw",
-          "Abi Rahman Syamil",
-          "Mingyu Kim",
-          "Hyeongjun Kim",
-          "Yeina Lee",
-          "Moogeun Park",
-          "Dongsuk Kum"
-        ],
-        "year": 2026,
-        "venue": "arXiv",
-        "category": null,
-        "tags": [],
-        "summary_zh": null,
-        "arxiv_id": "2611.30511",
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://arxiv.org/abs/2611.30511",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "arXiv 元数据",
-            "url": "https://arxiv.org/abs/2611.30511"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://arxiv.org/abs/2611.30511",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "method_or_contribution_uncertain",
-      "first_seen": "2026-12-07",
-      "paper": {
         "id": "paper-71f29a07d445",
         "title": "TuringPAI: A Foundation for On-Device Physical AI",
         "authors": [
@@ -710,68 +645,6 @@
           {
             "label": "DOI 原文",
             "url": "https://doi.org/10.1145/3830454.3846449"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": null,
-      "abstract_available": false,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "insufficient_abstract",
-      "first_seen": "2026-12-07",
-      "paper": {
-        "id": "paper-5b1f9fb4e72e",
-        "title": "Latent-WAM: Latent World Action Modeling for End-to-End Autonomous Driving",
-        "authors": [
-          "Linbo Wang",
-          "Yupeng Zheng",
-          "Qiang Chen",
-          "Shiwei Li",
-          "Yichen Zhang",
-          "Zebin Xing",
-          "Qichao Zhang",
-          "Xiang Li",
-          "Deheng Qian",
-          "Pengxuan Yang",
-          "Yihang Dong",
-          "Ce Hao",
-          "Xiaoqing Ye",
-          "Junyu Han",
-          "Yifeng Pan",
-          "Dongbin Zhao"
-        ],
-        "year": 2026,
-        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
-        "category": null,
-        "tags": [],
-        "summary_zh": null,
-        "arxiv_id": null,
-        "doi": "10.1145/3767308.3835210",
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://doi.org/10.1145/3767308.3835210",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "Crossref 元数据",
-            "url": "https://api.crossref.org/works/10.1145/3767308.3835210"
-          },
-          {
-            "label": "DOI 原文",
-            "url": "https://doi.org/10.1145/3767308.3835210"
           }
         ],
         "verification_notes": []
@@ -1092,58 +965,6 @@
       "abstract_available": true,
       "resource_candidates": {
         "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "method_or_contribution_uncertain",
-      "first_seen": "2026-12-07",
-      "paper": {
-        "id": "paper-744b1438296e",
-        "title": "CoIRL-AD: Collaborative-Competitive Imitation-Reinforcement Learning in Latent World Models for Autonomous Driving",
-        "authors": [
-          "Xiaoji Zheng",
-          "Ziyuan Yang",
-          "Yanhao Chen",
-          "Yuhang Peng",
-          "Yuanrong Tang",
-          "Gengyuan Liu",
-          "Bokui Chen",
-          "Jiangtao Gong"
-        ],
-        "year": 2026,
-        "venue": "International Conference on Machine Learning",
-        "category": null,
-        "tags": [],
-        "summary_zh": null,
-        "arxiv_id": null,
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://proceedings.mlr.press/v306/zheng26z.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "Proceedings 元数据",
-            "url": "https://proceedings.mlr.press/v306/zheng26z.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://proceedings.mlr.press/v306/zheng26z.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [
-          "https://github.com/SEU-zxj/CoIRL-AD"
-        ],
         "possible_project_links": []
       },
       "duplicate_matches": []
@@ -2977,62 +2798,6 @@
     {
       "status": "pending",
       "reviewed_by": null,
-      "reason": "driving_context_uncertain",
-      "first_seen": "2026-12-07",
-      "paper": {
-        "id": "paper-a6bd626ba7c8",
-        "title": "DynVLA: Learning World Dynamics for Action Reasoning in Autonomous Driving",
-        "authors": [
-          "Shuyao Shang",
-          "Bing Zhan",
-          "Yunfei Yan",
-          "Yuqi Wang",
-          "Yingyan Li",
-          "Yasong An",
-          "Xiaoman Wang",
-          "Jierui Liu",
-          "Lu Hou",
-          "Lue Fan",
-          "Zhaoxiang Zhang",
-          "Tieniu Tan"
-        ],
-        "year": 2026,
-        "venue": "International Conference on Machine Learning",
-        "category": null,
-        "tags": [],
-        "summary_zh": null,
-        "arxiv_id": null,
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://proceedings.mlr.press/v306/shang26f.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "Proceedings 元数据",
-            "url": "https://proceedings.mlr.press/v306/shang26f.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://proceedings.mlr.press/v306/shang26f.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [
-          "https://github.com/yaoyao-jpg/DynamicsVLA"
-        ],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
       "reason": "method_or_contribution_uncertain",
       "first_seen": "2026-12-07",
       "paper": {
@@ -3541,57 +3306,6 @@
       "reason": "insufficient_abstract",
       "first_seen": "2026-12-07",
       "paper": {
-        "id": "paper-9c905eff3137",
-        "title": "Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling",
-        "authors": [
-          "Tan, Tianyi",
-          "Zheng, Yinan",
-          "Liang, Ruiming",
-          "Wang, Zexu",
-          "ZHENG, Kexin",
-          "Zheng, Jinliang",
-          "Li, Jianxiong",
-          "Zhan, Xianyuan",
-          "Liu, Jingjing"
-        ],
-        "year": 2025,
-        "venue": "NeurIPS",
-        "category": null,
-        "tags": [],
-        "summary_zh": null,
-        "arxiv_id": null,
-        "doi": "10.52202/085713-1281",
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "Proceedings 元数据",
-            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": null,
-      "abstract_available": false,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "insufficient_abstract",
-      "first_seen": "2026-12-07",
-      "paper": {
         "id": "paper-501df2040b63",
         "title": "VLMLight: Safety-Critical Traffic Signal Control via Vision-Language Meta-Control and Dual-Branch Reasoning Architecture",
         "authors": [
@@ -3813,6 +3527,2306 @@
           {
             "label": "Proceedings 元数据",
             "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/476c9ac41c967332dd28fb844e166b34-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-61c63ee1e218",
+        "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
+        "authors": [
+          "Jianxin Zhao",
+          "Mohammad Khoshkdahan",
+          "Jiawen Meng",
+          "Lei Wan",
+          "Jon Crowcroft",
+          "Alexey Vinel"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.13518",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.13518",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.13518"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.13518",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-10e16c97b854",
+        "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+        "authors": [
+          "Nan Song",
+          "Bozhou Zhang",
+          "Xiatian Zhu",
+          "Jiankang Deng",
+          "Li Zhang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.13021",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.13021",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.13021"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.13021",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-2f9702baabcd",
+        "title": "Model-Guided Generation of Key Scenarios for Autonomous Driving Safety",
+        "authors": [
+          "Zhengya Li"
+        ],
+        "year": 2026,
+        "venue": "Applied and Computational Engineering",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.54254/2755-2721/2027.39784",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.54254/2755-2721/2027.39784",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.54254/2755-2721/2027.39784"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.54254/2755-2721/2027.39784"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.54254/2755-2721/2027.39784",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-661e2ed599e7",
+        "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
+        "authors": [
+          "Yujing Lou",
+          "Pingyi Chen",
+          "Shen Cao",
+          "Lubin Fan",
+          "Yue Wu",
+          "Lizhuang Ma",
+          "Jieping Ye"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.09691",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.09691",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.09691"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.09691",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "cross_category_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-6043f5dc9aed",
+        "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+        "authors": [
+          "Hai Lin",
+          "Shiyu Fang",
+          "Jiarui Zhang",
+          "Zhoudong Yan",
+          "Yiming Cui",
+          "Peng Hang",
+          "Jian Sun"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.09686",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.09686",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.09686"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.09686",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/RedwhiskeredBulbul/llmgame"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-397bd7d716e8",
+        "title": "Mathematical Analysis of Vision–Language Model Expert Routing and Selective Verification for Autonomous Driving Visual Question Answering",
+        "authors": [
+          "Jiwoo Jung",
+          "Sungwoo Kim",
+          "Yipene Cedric Francois Bassole",
+          "Yunsick Sung"
+        ],
+        "year": 2026,
+        "venue": "Mathematics",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/math14234509",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/math14234509",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.3390/math14234509"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/math14234509"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.3390/math14234509",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-d0b20d4e43c2",
+        "title": "TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models",
+        "authors": [
+          "Tao An",
+          "Shuaiyan Liu",
+          "Wensheng Jin",
+          "Tao Xie",
+          "Lijun Zhao",
+          "Ruifeng Li"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.08782",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.08782",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.08782"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.08782",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/Dovisya/TASC"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-e517658a42ae",
+        "title": "GIS Autonomous Driving Intelligent Decision Method Based on Artificial Intelligence Deep Learning",
+        "authors": [],
+        "year": 2026,
+        "venue": "Computational Logic and Autonomous Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.65039/clas.2026.010102",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.65039/clas.2026.010102",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.65039/clas.2026.010102"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.65039/clas.2026.010102"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-a6a6d264359e",
+        "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+        "authors": [
+          "Jungho Kim",
+          "Jiyong Oh",
+          "Seunghoon Yu",
+          "Heecheol Yoo",
+          "Jeongseok Moon",
+          "Geonho Bang",
+          "Sungoh Jeong",
+          "Soonmin Hwang",
+          "Jun Won Choi"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.07032",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.07032",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.07032"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.07032",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://iamjiyong.github.io/NaviDrive-Page/"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-a8bf1cfcccc3",
+        "title": "Short-Horizon Speed and Heading-Rate Prediction from LiDAR Road Geometry and Vehicle Dynamics: A Cross-Validated Benchmark with a Physics-Based Curve-Speed Constraint",
+        "authors": [
+          "Luis Miguel Zapata Alvarado",
+          "Hamurabi Gamboa-Rosales",
+          "José Ismael De la Rosa Vargas"
+        ],
+        "year": 2026,
+        "venue": "Sensors",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/s26237674",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/s26237674",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7242644135"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/s26237674"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7242644135",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-3decc4590728",
+        "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+        "authors": [
+          "Abdelrahman Sayed Sayed"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.06821",
+        "doi": "10.48550/arxiv.2612.06821",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.06821",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7247341102"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.06821"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7247341102",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-311701d7c84e",
+        "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+        "authors": [
+          "Haodi Weng",
+          "Bohan Li",
+          "Tong Zhao",
+          "Dongcheng Luo",
+          "Zhenxin Diao",
+          "Xiwu Chen",
+          "Feiyang Tan",
+          "Hangning Zhou",
+          "Hao Zhao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.06316",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.06316",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.06316"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.06316",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/AFARI-Research/LoopDrive"
+        ],
+        "possible_project_links": [
+          "https://victorvv-1024.github.io/LoopDrive/"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-321b25cf9951",
+        "title": "Safety-constrained hierarchical decision planning for autonomous driving using real urban trajectory replay",
+        "authors": [
+          "Hong Wei",
+          "Yingqi Ma"
+        ],
+        "year": 2026,
+        "venue": "Sixth International Conference on Intelligent Traffic Systems and Smart City (ITSSC 2026)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1117/12.3136984",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1117/12.3136984",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1117/12.3136984"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1117/12.3136984"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.1117/12.3136984",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-70aef0fed521",
+        "title": "Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks",
+        "authors": [
+          "Aref Ghoreishee",
+          "Lifeng Zhou",
+          "John Walsh",
+          "Nagarajan Kandasamy"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.00943",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.00943",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.00943"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.00943",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/Aref7792/Spikefuser"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-8bb4e3c38e74",
+        "title": "Knowledge-guided reliability auditing of autonomous-driving benchmarks",
+        "authors": [
+          "Gábor Kiss",
+          "Viktor Patrik"
+        ],
+        "year": 2026,
+        "venue": "Array",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.array.2026.101558",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.array.2026.101558",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.array.2026.101558"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.array.2026.101558"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-0733369124fc",
+        "title": "Vehicle-dynamics-guided two-stage physics-informed neural network for track irregularity identification",
+        "authors": [
+          "Zeyu Zhang",
+          "Baorui Dai",
+          "You-Lin Xu",
+          "Qi Li"
+        ],
+        "year": 2026,
+        "venue": "Measurement",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.measurement.2026.123453",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.measurement.2026.123453",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.measurement.2026.123453"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.measurement.2026.123453"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-f16c8007bbd1",
+        "title": "Uncertainty-aware and physics-informed adaptive transformer for motion planning in autonomous driving",
+        "authors": [
+          "Ping Lu",
+          "Yuan Zou",
+          "Guodong Du",
+          "Xudong Zhang",
+          "Jun Zhang",
+          "Dongfang Zhang",
+          "Yuheng Wang"
+        ],
+        "year": 2026,
+        "venue": "Expert Systems with Applications",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.eswa.2026.133424",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.eswa.2026.133424",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.eswa.2026.133424"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.eswa.2026.133424"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-606a57caf05a",
+        "title": "StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems",
+        "authors": [
+          "Jiarui Li",
+          "Joseph Brewington",
+          "Qingzhao Zhang",
+          "Z. Morley Mao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.00358",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.00358",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.00358"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.00358",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-c48215ff99cf",
+        "title": "Perception Modules Meet End-to-End Driving",
+        "authors": [
+          "Fuyang Zhang",
+          "Artur Parkhimchyk",
+          "Mehdi Esmaeilzadeh",
+          "Eddie Sheung",
+          "Zhengqing Wang",
+          "Yasutaka Furukawa"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.38219",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.38219",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2611.38219"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2611.38219",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-e7ce3cd8081e",
+        "title": "Learning Informed Passivity‐Based Control for Path‐Tracking of Autonomous Vehicles",
+        "authors": [
+          "Chengxing Lv",
+          "Hongzu Xu",
+          "Jian Chen",
+          "Haisheng Yu"
+        ],
+        "year": 2026,
+        "venue": "Asian Journal of Control",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1002/asjc.70281",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1002/asjc.70281",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7240083001"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1002/asjc.70281"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7240083001",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-b4ff16510e0b",
+        "title": "Physics-Informed Degradation-Aware SAC-MPC for Energy and Thermal Management of Fuel-Cell Hybrid Electric Vehicles",
+        "authors": [
+          "Masan Senthilkumar",
+          "Bhuvaneswari A",
+          "Pounraj P",
+          "Ragul S",
+          "Vedhapriya S"
+        ],
+        "year": 2026,
+        "venue": "Research Square",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.21203/rs.3.rs-11620758/v1",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.21203/rs.3.rs-11620758/v1",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7213627139"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.21203/rs.3.rs-11620758/v1"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7213627139",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-bf0447b7e53a",
+        "title": "Probabilistic reliability and profitability modeling of multi-state autonomous vehicles using a robust backpropagation neural network framework",
+        "authors": [
+          "Charu Bajaj",
+          "Surbhi Gupta",
+          "Gaurav Varshney",
+          "Reetu Sheoran",
+          "Kumel K. Nagori",
+          "K. M. Anil Kumar"
+        ],
+        "year": 2026,
+        "venue": "Discover Artificial Intelligence",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1007/s44163-026-02684-0",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1007/s44163-026-02684-0",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239781425"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1007/s44163-026-02684-0"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239781425",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-311d3a0e169d",
+        "title": "At the Limit: Autonomous Vehicle Drifting under Generative Policies",
+        "authors": [
+          "Jie He",
+          "Meixun Qu",
+          "Cheng Hu",
+          "Lei Xie",
+          "Ezio Bartocci",
+          "Radu Grosu"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.33040",
+        "doi": "10.48550/arxiv.2611.33040",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.33040",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7239910013"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.33040"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7239910013",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-d3c5aa52525f",
+        "title": "Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts",
+        "authors": [
+          "Shiyu Fang",
+          "Yiming Cui",
+          "Qihang Huang",
+          "Zhan Chen",
+          "Collister Chua",
+          "Wenhui Huang",
+          "Peng Hang",
+          "Chen Lv",
+          "Jian Sun"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.30739",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.30739",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2611.30739"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2611.30739",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-4ff1a67c6d45",
+        "title": "PINIR: A Physics-Informed Near-Infrared Framework for Vehicle-Mounted Road Surface Classification",
+        "authors": [
+          "Johan Casselgren",
+          "Haoyun Ou",
+          "Albert Askengren",
+          "Sofia Sollén",
+          "Mikael Sjödahl"
+        ],
+        "year": 2026,
+        "venue": null,
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.20944/preprints202611.2347.v1",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.20944/preprints202611.2347.v1",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.20944/preprints202611.2347.v1"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.20944/preprints202611.2347.v1"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.20944/preprints202611.2347.v1",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-bdd21e9c2d98",
+        "title": "FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving",
+        "authors": [
+          "Changtao Zhao",
+          "Yingxue Guan",
+          "Li Wang",
+          "Shijie Zhao",
+          "Yuhang Zhang",
+          "Shengkai Zhang",
+          "Qing Wang",
+          "Ziying Song"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2611.26242",
+        "doi": "10.48550/arxiv.2611.26242",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2611.26242",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7237036789"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2611.26242"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7237036789",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/ADEPT-ORG/FastRoverVLA"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-30e2a89b788b",
+        "title": "Perceiving the Near, Reasoning the Distant: Coherent Long-Horizon Trajectory Prediction for Autonomous Driving",
+        "authors": [
+          "Hu, Hua",
+          "Zhou, Zikang",
+          "Zhou, Qian",
+          "Wen, Zihao",
+          "Hu, Junjie",
+          "Chen, Xinhong",
+          "Jiang, Zhengmin",
+          "Li, Yung-Hui",
+          "Wang, Jianping"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Perceiving_the_Near_Reasoning_the_Distant_Coherent_Long-Horizon_Trajectory_Prediction_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-0a65c9010404",
+        "title": "SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World",
+        "authors": [
+          "Kim, Jungho",
+          "Oh, Jiyong",
+          "Yu, Seunghoon",
+          "Shin, Hongjae",
+          "Kwak, Donghyuk",
+          "Choi, Jun Won"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2602.18887",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Kim_SafeDrive_Fine-Grained_Safety_Reasoning_for_End-to-End_Driving_in_a_Sparse_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-aac8b07dc633",
+        "title": "EE-RL: Vision Language Guided Reinforcement Learning with Explorer and Expert model for End-to-End Autonomous Driving",
+        "authors": [
+          "Li, Xiaolong",
+          "Yang, Lan",
+          "Li, Ruyang",
+          "Fang, Shan",
+          "Liu, Yang",
+          "Zhao, Xiangmo"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_EE-RL_Vision_Language_Guided_Reinforcement_Learning_with_Explorer_and_Expert_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-1c5c6bea3105",
+        "title": "HABIT: Human Action Benchmark for Interactive Traffic in CARLA",
+        "authors": [
+          "Ramesh, Mohan",
+          "Azer, Mark",
+          "Flohr, Fabian"
+        ],
+        "year": 2026,
+        "venue": "WACV",
+        "category": "datasets-simulation",
+        "tags": [
+          "Dataset",
+          "Benchmark",
+          "Planning",
+          "Simulation"
+        ],
+        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+        "arxiv_id": "2511.19109",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-cf8295217b40",
+        "title": "WorkZone3D: A Multimodal Dataset for 3D Work Zone Perception in Autonomous Driving",
+        "authors": [
+          "Sural, Shounak",
+          "Sahu, Nishad",
+          "Rajkumar, Ragunathan"
+        ],
+        "year": 2026,
+        "venue": "WACV",
+        "category": "datasets-simulation",
+        "tags": [
+          "Dataset",
+          "Benchmark"
+        ],
+        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-fa5af0157ac6",
+        "title": "RGE-GS: Reward-Guided Expansive Driving Scene Reconstruction via Diffusion Priors",
+        "authors": [
+          "Du, Sicong",
+          "Liu, Jiarun",
+          "Chen, Qifeng",
+          "Chen, Hao-Xiang",
+          "Mu, Tai-Jiang",
+          "Yang, Sheng"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Du_RGE-GS_Reward-Guided_Expansive_Driving_Scene_Reconstruction_via_Diffusion_Priors_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Du_RGE-GS_Reward-Guided_Expansive_Driving_Scene_Reconstruction_via_Diffusion_Priors_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Du_RGE-GS_Reward-Guided_Expansive_Driving_Scene_Reconstruction_via_Diffusion_Priors_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-32540f9efe98",
+        "title": "ORION: A Holistic End-to-End Autonomous Driving Framework by Vision-Language Instructed Action Generation",
+        "authors": [
+          "Fu, Haoyu",
+          "Zhang, Diankun",
+          "Zhao, Zongchuang",
+          "Cui, Jianfeng",
+          "Liang, Dingkang",
+          "Zhang, Chong",
+          "Zhang, Dingyuan",
+          "Xie, Hongwei",
+          "Wang, Bing",
+          "Bai, Xiang"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": "driving-paradigms",
+        "tags": [
+          "Reasoning",
+          "Scene Understanding",
+          "End-to-End",
+          "Planning",
+          "VLM",
+          "LLM"
+        ],
+        "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+        "arxiv_id": "2503.19755",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "publication_limit_reached",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-525c73262b1b",
+        "title": "Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving",
+        "authors": [
+          "Ge, Junhao",
+          "Liu, Zuhong",
+          "Fan, Longteng",
+          "Jiang, Yifan",
+          "Su, Jiaqi",
+          "Li, Yiming",
+          "Zhang, Zhejun",
+          "Chen, Siheng"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": "datasets-simulation",
+        "tags": [
+          "Dataset",
+          "Benchmark",
+          "End-to-End",
+          "Simulation",
+          "Diffusion"
+        ],
+        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+        "arxiv_id": "2503.18108",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-758d9a76a924",
+        "title": "DiST-4D: Disentangled Spatiotemporal Diffusion with Metric Depth for 4D Driving Scene Generation",
+        "authors": [
+          "Guo, Jiazhe",
+          "Ding, Yikang",
+          "Chen, Xiwu",
+          "Chen, Shuo",
+          "Li, Bohan",
+          "Zou, Yingshuang",
+          "Lyu, Xiaoyang",
+          "Tan, Feiyang",
+          "Qi, Xiaojuan",
+          "Li, Zhiheng",
+          "Zhao, Hao"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_DiST-4D_Disentangled_Spatiotemporal_Diffusion_with_Metric_Depth_for_4D_Driving_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_DiST-4D_Disentangled_Spatiotemporal_Diffusion_with_Metric_Depth_for_4D_Driving_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Guo_DiST-4D_Disentangled_Spatiotemporal_Diffusion_with_Metric_Depth_for_4D_Driving_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://royalmelon0505.github.io/DiST-4D"
+        ]
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2503-15208",
+          "reason": "title",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-4e6ed193938e",
+        "title": "Towards Safer and Understandable Driver Intention Prediction",
+        "authors": [
+          "Karuppasamy, Mukilan",
+          "Gangisetty, Shankar",
+          "Rai, Shyam Nandan",
+          "Masone, Carlo",
+          "Jawahar, C V"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2510.09200",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Karuppasamy_Towards_Safer_and_Understandable_Driver_Intention_Prediction_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Karuppasamy_Towards_Safer_and_Understandable_Driver_Intention_Prediction_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Karuppasamy_Towards_Safer_and_Understandable_Driver_Intention_Prediction_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-f885a400616f",
+        "title": "CARIM: Caption-Based Autonomous Driving Scene Retrieval via Inclusive Text Matching",
+        "authors": [
+          "Ki, Minjoo",
+          "Kim, Daejung",
+          "Kim, Kisung",
+          "Kim, Seon Joo",
+          "Lee, Jinhan"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Ki_CARIM_Caption-Based_Autonomous_Driving_Scene_Retrieval_via_Inclusive_Text_Matching_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ki_CARIM_Caption-Based_Autonomous_Driving_Scene_Retrieval_via_Inclusive_Text_Matching_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Ki_CARIM_Caption-Based_Autonomous_Driving_Scene_Retrieval_via_Inclusive_Text_Matching_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-1ef4f66630f7",
+        "title": "SynAD: Enhancing Real-World End-to-End Autonomous Driving Models through Synthetic Data Integration",
+        "authors": [
+          "Kim, Jongsuk",
+          "Lee, Jaeyoung",
+          "Han, Gyojin",
+          "Lee, Dong-Jae",
+          "Jeong, Minki",
+          "Kim, Junmo"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Kim_SynAD_Enhancing_Real-World_End-to-End_Autonomous_Driving_Models_through_Synthetic_Data_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Kim_SynAD_Enhancing_Real-World_End-to-End_Autonomous_Driving_Models_through_Synthetic_Data_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Kim_SynAD_Enhancing_Real-World_End-to-End_Autonomous_Driving_Models_through_Synthetic_Data_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-d406bd24da4c",
+        "title": "MTL-KD: Multi-Task Learning Via Knowledge Distillation for Generalizable Neural Vehicle Routing Solver",
+        "authors": [
+          "zheng, yuepeng",
+          "Luo, Fu",
+          "Wang, Zhenkun",
+          "Wu, Yaoxin",
+          "Zhou, Yu"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3195",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/899c6a43b9976e1077522fe5a39cafa3-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/899c6a43b9976e1077522fe5a39cafa3-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-b2a1478bce0b",
+        "title": "DrivAerStar: An Industrial-Grade CFD Dataset for Vehicle Aerodynamic Optimization",
+        "authors": [
+          "Qiu, Jiyan",
+          "Kuang, Lyulin",
+          "Wang, Guan",
+          "Xu, Yichen",
+          "Cui, Leiyao",
+          "Fu, Shaotong",
+          "Zhu, Yixin",
+          "Zhang, Rita"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3293",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8dcedad1f5635033b4170a1ce40f05d4-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8dcedad1f5635033b4170a1ce40f05d4-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-96252aeb3177",
+        "title": "AGC-Drive: A Large-Scale Dataset for Real-World Aerial-Ground Collaboration in Driving Scenarios",
+        "authors": [
+          "Hou, Yunhao",
+          "Zou, Bochao",
+          "Zhang, Min",
+          "陈, 燃",
+          "Yang, Shangdong",
+          "Zhang, Yanmei",
+          "Zhuo, Junbao",
+          "Chen, Siheng",
+          "Chen, Jiansheng",
+          "Ma, Huimin"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3358",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/910ac01a3e5c5e7e67d64f23c0e1a740-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-7830cb3abf9c",
+        "title": "VR-Drive: Viewpoint-Robust End-to-End Driving with Feed-Forward 3D Gaussian Splatting",
+        "authors": [
+          "Cho, Hoonhee",
+          "Kang, Jae-Young",
+          "Lee, Giwon",
+          "Yang, Hyemin",
+          "Park, Heejun",
+          "Jung, Seokwoo",
+          "Yoon, Kuk-Jin"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3828",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a6ab94e907d24814e3a3ceda39a2ec64-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a6ab94e907d24814e3a3ceda39a2ec64-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-4184a2955ebf",
+        "title": "TopoPoint: Enhance Topology Reasoning via Endpoint Detection in Autonomous Driving",
+        "authors": [
+          "Fu, Yanping",
+          "Liu, Xinyuan",
+          "Li, Tianyu",
+          "Ma, Yike",
+          "Zhang, Yucheng",
+          "Dai, Feng"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3942",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab6022d3d669b5baafa24c91d7c407a6-Abstract-Conference.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab6022d3d669b5baafa24c91d7c407a6-Abstract-Conference.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-44999a0be218",
+        "title": "SVRPBench: A Realistic Benchmark for Stochastic Vehicle Routing Problem",
+        "authors": [
+          "Heakl, Ahmed",
+          "Shaaban, Yahia Salaheldin",
+          "Lahlou, Salem",
+          "Takac, Martin",
+          "Iklassov, Zangir"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-3983",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ad0e5a0e026f1b0ff259140564d18680-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ad0e5a0e026f1b0ff259140564d18680-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/yehias21/vrp-benchmarks"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-9b90b227e428",
+        "title": "OpenAD: Open-World Autonomous Driving Benchmark for 3D Object Detection",
+        "authors": [
+          "Xia, Zhongyu",
+          "Li, Jishuo",
+          "Lin, Zhiwei",
+          "Wang, Xinhao",
+          "Wang, Yongtao",
+          "Yang, Ming-Hsuan"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-4084",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1168ad010df9a89d736ea0082064436-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1168ad010df9a89d736ea0082064436-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-69197e44484b",
+        "title": "UrbanIng-V2X: A Large-Scale Multi-Vehicle, Multi-Infrastructure Dataset Across Multiple Intersections for Cooperative Perception",
+        "authors": [
+          "Chandra Sekaran, Karthikeyan",
+          "Geisler, Markus",
+          "Rößle, Dominik",
+          "Mohan, Adithya",
+          "Cremers, Daniel",
+          "Utschick, Wolfgang",
+          "Botsch, Michael",
+          "Huber, Werner",
+          "Schön, Torsten"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-4130",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b362b851b53e09e203566214f26435dc-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b362b851b53e09e203566214f26435dc-Abstract-Datasets_and_Benchmarks_Track.html"
           }
         ],
         "verification_notes": []
