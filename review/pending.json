@@ -4984,104 +4984,6 @@
     {
       "status": "pending",
       "reviewed_by": null,
-      "reason": "publication_limit_reached",
-      "first_seen": "2026-12-09",
-      "paper": {
-        "id": "paper-1c5c6bea3105",
-        "title": "HABIT: Human Action Benchmark for Interactive Traffic in CARLA",
-        "authors": [
-          "Ramesh, Mohan",
-          "Azer, Mark",
-          "Flohr, Fabian"
-        ],
-        "year": 2026,
-        "venue": "WACV",
-        "category": "datasets-simulation",
-        "tags": [
-          "Dataset",
-          "Benchmark",
-          "Planning",
-          "Simulation"
-        ],
-        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
-        "arxiv_id": "2511.19109",
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "CVF 元数据",
-            "url": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "publication_limit_reached",
-      "first_seen": "2026-12-09",
-      "paper": {
-        "id": "paper-cf8295217b40",
-        "title": "WorkZone3D: A Multimodal Dataset for 3D Work Zone Perception in Autonomous Driving",
-        "authors": [
-          "Sural, Shounak",
-          "Sahu, Nishad",
-          "Rajkumar, Ragunathan"
-        ],
-        "year": 2026,
-        "venue": "WACV",
-        "category": "datasets-simulation",
-        "tags": [
-          "Dataset",
-          "Benchmark"
-        ],
-        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
-        "arxiv_id": null,
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "CVF 元数据",
-            "url": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
       "reason": "driving_context_uncertain",
       "first_seen": "2026-12-09",
       "paper": {
@@ -5120,121 +5022,6 @@
         "verification_notes": []
       },
       "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Du_RGE-GS_Reward-Guided_Expansive_Driving_Scene_Reconstruction_via_Diffusion_Priors_ICCV_2025_paper.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "publication_limit_reached",
-      "first_seen": "2026-12-09",
-      "paper": {
-        "id": "paper-32540f9efe98",
-        "title": "ORION: A Holistic End-to-End Autonomous Driving Framework by Vision-Language Instructed Action Generation",
-        "authors": [
-          "Fu, Haoyu",
-          "Zhang, Diankun",
-          "Zhao, Zongchuang",
-          "Cui, Jianfeng",
-          "Liang, Dingkang",
-          "Zhang, Chong",
-          "Zhang, Dingyuan",
-          "Xie, Hongwei",
-          "Wang, Bing",
-          "Bai, Xiang"
-        ],
-        "year": 2025,
-        "venue": "ICCV",
-        "category": "driving-paradigms",
-        "tags": [
-          "Reasoning",
-          "Scene Understanding",
-          "End-to-End",
-          "Planning",
-          "VLM",
-          "LLM"
-        ],
-        "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
-        "arxiv_id": "2503.19755",
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "CVF 元数据",
-            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
-      "reason": "publication_limit_reached",
-      "first_seen": "2026-12-09",
-      "paper": {
-        "id": "paper-525c73262b1b",
-        "title": "Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving",
-        "authors": [
-          "Ge, Junhao",
-          "Liu, Zuhong",
-          "Fan, Longteng",
-          "Jiang, Yifan",
-          "Su, Jiaqi",
-          "Li, Yiming",
-          "Zhang, Zhejun",
-          "Chen, Siheng"
-        ],
-        "year": 2025,
-        "venue": "ICCV",
-        "category": "datasets-simulation",
-        "tags": [
-          "Dataset",
-          "Benchmark",
-          "End-to-End",
-          "Simulation",
-          "Diffusion"
-        ],
-        "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
-        "arxiv_id": "2503.18108",
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "CVF 元数据",
-            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html",
       "abstract_available": true,
       "resource_candidates": {
         "github_repositories": [],
@@ -5838,6 +5625,69 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-09",
+      "paper": {
+        "id": "paper-372265f3f910",
+        "title": "Contingency planning for safety-critical autonomous vehicles: A review and perspectives",
+        "authors": [
+          "Lei Zheng",
+          "Luyao Zhang",
+          "Peiqi Yu",
+          "Yifan Sun",
+          "Sergio Grammatico",
+          "Jun Ma",
+          "Changliu Liu"
+        ],
+        "year": 2026,
+        "venue": "Annual Reviews in Control",
+        "category": "surveys-foundations",
+        "tags": [
+          "Survey",
+          "Foundations",
+          "Planning"
+        ],
+        "summary_zh": "论文研究自动驾驶或相关基础方法的研究进展，主要方法是回顾代表性工作与评测体系。其主要工作是梳理主要技术路线与研究问题。",
+        "arxiv_id": "2601.14880",
+        "doi": "10.1016/j.arcontrol.2026.101086",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.arcontrol.2026.101086",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7125388271"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.arcontrol.2026.101086"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7125388271",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2601-14880",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
     }
   ]
 }
