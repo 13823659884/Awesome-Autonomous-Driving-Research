@@ -5,5 +5,6 @@ __pycache__/
 .runs/
 review/*.json
 !review/pending.json
+!review/survey-references.json
 data/*.lock
 

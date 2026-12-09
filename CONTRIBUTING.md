@@ -1,10 +1,10 @@
 # 提交与审核论文
 
-欢迎通过 PR 添加与驾驶世界模型、知识驱动自动驾驶相关的论文及评测资源。先用标题、作者、DOI 或 arXiv ID 检查重复。若已有预印本，优先在同一记录上补充正式出版信息与版本别名。
+欢迎通过 PR 添加自动驾驶与物理 AI 的论文、数据集、评测资源及基础资料。先用标题、作者、DOI 或 arXiv ID 检查重复。若已有预印本，优先在同一记录上补充正式出版信息与版本别名。
 
 ## 手动新增
 
-1. 在 `data/papers.json` 加入记录。提供原文、核验日期、一个主方向和帮助检索的标签。中文简介基于论文摘要或正文。代码和项目要有作者或正式页面证据，缺少证据时留空。
+1. 在 `data/papers.json` 加入记录。提供原文、核验日期、一个主方向和帮助检索的标签。中文简介基于论文摘要或正文。代码、项目与数据链接以作者或正式页面为依据，缺少证据时留空。
 2. 运行 `python scripts/render_readme.py` 增量插入新记录。更改已有记录的展示内容时，运行 `python scripts/render_readme.py --refresh PAPER_ID`。
 3. 运行 `python scripts/render_readme.py --check` 与 `python -m unittest discover -s scripts -p "test_*.py"`。检查数据和 README 的差异后提交 PR。
 

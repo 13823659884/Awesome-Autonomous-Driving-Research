@@ -1,6 +1,6 @@
 {
-  "domain": "\\b(?:autonomous driv(?:ing|e)|autonomous vehicles?|automated driving|self[- ]driving|driverless|driving world models?)\\b",
-  "contribution": "\\b(?:we (?:propose|present|introduce|develop|design|build|construct|contribute|release|formulate|explore|investigate|study)|this (?:work|paper) (?:presents|introduces|proposes)|our (?:model|method|approach|framework|system) (?:uses|leverages|combines|jointly|learns|predicts|generates|incorporates))\\b",
+  "domain": "\\b(?:autonomous driv(?:ing|e)|autonomous vehicles?|automated driving|self[- ]driving|driverless|intelligent driving|driving world models?|autonomous (?:racing|drifting)|vehicle dynamics|vehicle state estimation|vehicle sideslip|tire[- ]road|tyre[- ]road)\\b",
+  "contribution": "\\b(?:we (?:propose|present|introduce|develop|design|build|construct|contribute|release|formulate|explore|investigate|study|review)|this (?:work|paper|article) (?:presents|introduces|proposes|aims to|reviews|seeks to address)|our (?:model|method|approach|framework|system) (?:uses|leverages|combines|jointly|learns|predicts|generates|incorporates))\\b",
   "optional_tags": {
     "Physical AI": "\\b(?:physical ai|physics[- ]aware|physics[- ]informed)\\b",
     "Embodied Intelligence": "\\b(?:embodied intelligence|embodied ai)\\b",
@@ -19,6 +19,78 @@
     "Diffusion": "\\bdiffusion\\b"
   },
   "rules": [
+    {
+      "category": "surveys-foundations",
+      "tags": [
+        "Survey",
+        "Foundations"
+      ],
+      "method_pattern": "\\b(?:survey|review|taxonomy)\\b",
+      "task_pattern": "literature|existing (?:methods|approaches|frameworks)|research landscape|systematic|taxonomy",
+      "problem_zh": "自动驾驶或相关基础方法的研究进展",
+      "method_zh": "回顾代表性工作与评测体系",
+      "contribution_zh": "梳理主要技术路线与研究问题"
+    },
+    {
+      "category": "vehicle-dynamics",
+      "tags": [
+        "Vehicle Dynamics",
+        "State Estimation"
+      ],
+      "method_pattern": "sideslip|tire[- ]road friction|tyre[- ]road friction|vehicle state estimat|vehicle dynamics model|parameter identification",
+      "task_pattern": "estimati|measurement|identification|lateral dynamics|stability|friction",
+      "problem_zh": "车辆本体状态、参数或轮胎道路特性",
+      "method_zh": "利用车辆模型或观测开展估计和辨识",
+      "contribution_zh": "刻画车辆运动状态或约束"
+    },
+    {
+      "category": "physics-informed",
+      "tags": [
+        "Physics-Informed Learning",
+        "Hybrid Dynamics"
+      ],
+      "method_pattern": "physics[- ](?:informed|guided|constrained) neural|physics[- ]data[- ](?:hybrid|based)|neural differential equations?|koopman operator|learned residual dynamics|decoupled hybrid residual model",
+      "task_pattern": "dynamic|friction|vehicle model|state estimat|physical residual",
+      "problem_zh": "车辆动力学中的物理和数据融合",
+      "method_zh": "将明确物理先验与可学习模型结合",
+      "contribution_zh": "约束数据模型的车辆状态或动力学预测"
+    },
+    {
+      "category": "planning-control",
+      "tags": [
+        "Planning",
+        "Decision Making"
+      ],
+      "method_pattern": "motion plan(?:ning|ner)|model predictive control|trajectory (?:planning|optimiz)|path planner|reinforcement learning policy|safety[- ]critical control",
+      "task_pattern": "trajector|collision|control|decision|driv",
+      "problem_zh": "驾驶决策、轨迹规划或车辆控制",
+      "method_zh": "利用学习或基于模型的方法生成和评估驾驶动作",
+      "contribution_zh": "提高规划或执行能力"
+    },
+    {
+      "category": "adaptation",
+      "tags": [
+        "Closed-Loop",
+        "Continual Learning"
+      ],
+      "method_pattern": "continual learning|online adaptation|sim[- ]to[- ]real transfer|cross[- ]vehicle generalization|test[- ]time adaptation|online calibration",
+      "task_pattern": "driv|vehicle|simulation|policy",
+      "problem_zh": "驾驶模型在车辆或环境变化时的适应性",
+      "method_zh": "利用在线学习、持续学习或跨域迁移",
+      "contribution_zh": "根据环境与执行反馈修正模型"
+    },
+    {
+      "category": "datasets-simulation",
+      "tags": [
+        "Dataset",
+        "Benchmark"
+      ],
+      "method_pattern": "benchmark|dataset|simulation platform|sensor simulator|testing protocol",
+      "task_pattern": "evaluation|benchmark|dataset|closed[- ]loop|testing",
+      "problem_zh": "驾驶数据、仿真或评测条件",
+      "method_zh": "构建数据资源、仿真环境或评测协议",
+      "contribution_zh": "为驾驶研究提供可复用的验证条件"
+    },
     {
       "category": "world-model",
       "tags": [
@@ -56,7 +128,18 @@
       "contribution_zh": "将行驶场景的动态变化纳入建模过程"
     },
     {
-      "category": "knowledge-driven",
+      "category": "driving-paradigms",
+      "tags": [
+        "Driving Architecture"
+      ],
+      "method_pattern": "\\b(?:modular|end[- ]to[- ]end|dual[- ]system) (?:autonomous driving (?:system|architecture|framework)|driving (?:system|architecture|framework|model|paradigm))\\b",
+      "task_pattern": "perception|prediction|planning|control|closed[- ]loop",
+      "problem_zh": "自动驾驶系统如何组织感知、预测与决策",
+      "method_zh": "设计驾驶系统架构，定义驾驶任务之间的连接方式",
+      "contribution_zh": "在同一驾驶系统中组织并评估多个任务"
+    },
+    {
+      "category": "driving-paradigms",
       "tags": [
         "Knowledge Graph",
         "Reasoning"
@@ -68,7 +151,7 @@
       "contribution_zh": "将显式知识引入驾驶推理流程"
     },
     {
-      "category": "knowledge-driven",
+      "category": "driving-paradigms",
       "tags": [
         "VLA",
         "Planning"
@@ -80,7 +163,7 @@
       "contribution_zh": "在驾驶任务中联合处理多模态信息与动作输出"
     },
     {
-      "category": "knowledge-driven",
+      "category": "driving-paradigms",
       "tags": [
         "Reasoning",
         "Scene Understanding"

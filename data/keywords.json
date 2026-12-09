@@ -3,15 +3,21 @@
     "arxiv": [
       "(abs:\"autonomous driving\" OR abs:\"driving scenes\") AND (abs:\"world model\" OR abs:\"world models\" OR abs:\"occupancy forecasting\")",
       "(abs:\"autonomous driving\" OR abs:\"self-driving\") AND (abs:\"vision-language\" OR abs:\"vision language\" OR abs:\"large language models\")",
-      "(abs:\"autonomous driving\" OR abs:\"driving agent\") AND (abs:\"knowledge-driven\" OR abs:\"knowledge graph\" OR abs:\"physical AI\" OR abs:\"embodied intelligence\" OR abs:\"neuro-symbolic\")"
+      "(abs:\"autonomous driving\" OR abs:\"driving agent\") AND (abs:\"knowledge-driven\" OR abs:\"knowledge graph\" OR abs:\"physical AI\" OR abs:\"embodied intelligence\" OR abs:\"neuro-symbolic\")",
+      "(abs:\"vehicle dynamics\" OR abs:\"tire-road\" OR abs:\"vehicle sideslip\") AND (abs:\"state estimation\" OR abs:\"parameter identification\" OR abs:\"physics-informed\" OR abs:\"residual learning\")",
+      "(abs:\"autonomous driving\" OR abs:\"autonomous racing\") AND (abs:\"motion planning\" OR abs:\"vehicle control\" OR abs:\"continual learning\" OR abs:\"sim-to-real\")",
+      "abs:\"autonomous driving\" AND (abs:\"end-to-end driving\" OR abs:\"closed-loop evaluation\" OR abs:\"vehicle-in-the-loop\")"
     ],
     "crossref": [
       "autonomous driving world model latent dynamics occupancy",
-      "vision language knowledge reasoning planning autonomous driving"
+      "vision language knowledge reasoning planning autonomous driving",
+      "vehicle state estimation vehicle dynamics tire road friction sideslip physics informed neural differential equations",
+      "autonomous driving physics constrained vehicle dynamics motion planning closed loop adaptation"
     ],
     "openalex": [
       "autonomous driving world model",
-      "knowledge-augmented autonomous driving planning"
+      "knowledge-augmented autonomous driving planning",
+      "physics-informed vehicle dynamics state estimation autonomous driving"
     ],
     "semantic-scholar": [
       "autonomous driving world model",
@@ -47,6 +53,7 @@
     "Planning",
     "Decision Making",
     "End-to-End",
+    "Driving Architecture",
     "Physical AI",
     "Embodied Intelligence",
     "Multi-Agent",
@@ -69,6 +76,22 @@
     "Traffic Rules",
     "Memory",
     "Long Tail",
-    "Counterfactuals"
+    "Counterfactuals",
+    "Vehicle Dynamics",
+    "State Estimation",
+    "Tire–Road Interaction",
+    "Friction Estimation",
+    "Physics-Informed Learning",
+    "Physics-Aware World Models",
+    "Neural Differential Equations",
+    "Koopman",
+    "Residual Dynamics",
+    "Hybrid Dynamics",
+    "Closed-Loop",
+    "Continual Learning",
+    "Sim-to-Real",
+    "MPC",
+    "Safety",
+    "Traffic Simulation"
   ]
 }

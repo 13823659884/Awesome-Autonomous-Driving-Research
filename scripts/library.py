@@ -137,7 +137,7 @@ def validate_paper(paper, active_categories):
         problems.append("arxiv_aliases: use versionless arXiv identifiers")
     links = paper.get("links", {})
     if not isinstance(links, dict) or not https_url(links.get("paper")) or any(
-        links.get(key) is not None and not https_url(links[key]) for key in ("code", "project")
+        links.get(key) is not None and not https_url(links[key]) for key in ("code", "project", "dataset")
     ):
         problems.append("links: use valid HTTPS URLs and provide the source paper")
     elif links.get("code"):
@@ -152,7 +152,7 @@ def validate_paper(paper, active_categories):
         problems.append("sources: provide labeled HTTPS evidence for the record")
     elif isinstance(links, dict):
         urls = {source["url"] for source in sources}
-        if any(links.get(key) and links[key] not in urls for key in ("paper", "code", "project")):
+        if any(links.get(key) and links[key] not in urls for key in ("paper", "code", "project", "dataset")):
             problems.append("sources: include every displayed resource URL")
     for field in ("verification_notes", "title_aliases"):
         if paper.get(field) and not list_of_text(paper[field]):

@@ -909,7 +909,7 @@
         ],
         "year": 2026,
         "venue": "Electronics",
-        "category": "knowledge-driven",
+        "category": "driving-paradigms",
         "tags": [
           "Reasoning",
           "Scene Understanding",
@@ -1672,7 +1672,7 @@
         ],
         "year": 2026,
         "venue": "arXiv",
-        "category": "knowledge-driven",
+        "category": "driving-paradigms",
         "tags": [
           "Reasoning",
           "Scene Understanding",
@@ -3152,7 +3152,7 @@
         ],
         "year": 2026,
         "venue": "International Conference on Machine Learning",
-        "category": "knowledge-driven",
+        "category": "driving-paradigms",
         "tags": [
           "VLA",
           "Planning",

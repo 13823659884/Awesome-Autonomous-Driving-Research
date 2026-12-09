@@ -77,7 +77,7 @@
     "doi": null,
     "summary_zh": "把视频、文本与驾驶动作编码为离散标记，以预测下一标记的方式学习道路场景动态。生成过程可由自车动作和场景描述控制，用于探索候选驾驶情形。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://arxiv.org/abs/2309.17080",
       "code": null,
@@ -95,6 +95,9 @@
     ],
     "verification_notes": [
       "当前按 arXiv 版本收录，正式发表信息可在获得书目证据后补录。"
+    ],
+    "survey_reference": [
+      13
     ]
   },
   {
@@ -216,7 +219,7 @@
     "doi": "10.1007/978-3-031-72624-8_4",
     "summary_zh": "将 3D 占据编码为离散场景标记，利用时空生成 Transformer 联合预测未来占据和自车轨迹。作者在 nuScenes 上评估了场景演化预测和规划效果。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2024_ECCV_2024_paper.php",
       "code": "https://github.com/wzzheng/OccWorld",
@@ -240,7 +243,10 @@
         "url": "https://github.com/wzzheng/OccWorld"
       }
     ],
-    "verification_notes": []
+    "verification_notes": [],
+    "survey_reference": [
+      16
+    ]
   },
   {
     "id": "wovogen",
@@ -361,7 +367,7 @@
     "doi": null,
     "summary_zh": "用联合时空建模生成可控的多视角驾驶视频。给定不同候选动作，模型预测多个未来，并用图像奖励评价规划轨迹。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Driving_into_the_Future_Multiview_Visual_Forecasting_and_Planning_with_CVPR_2024_paper.html",
       "code": "https://github.com/BraveGroup/Drive-WM",
@@ -385,7 +391,10 @@
         "url": "https://drive-wm.github.io/"
       }
     ],
-    "verification_notes": []
+    "verification_notes": [],
+    "survey_reference": [
+      5
+    ]
   },
   {
     "id": "magicdrive",
@@ -689,7 +698,7 @@
     "doi": null,
     "summary_zh": "在 CARLA 中用潜空间世界模型作为神经模拟器，通过基于模型的强化学习训练规划器。论文另提供按驾驶情形组织的测试集和综合考虑路线完成、违规及场景密度的指标。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6129_ECCV_2024_paper.php",
       "code": null,
@@ -708,6 +717,9 @@
     "verification_notes": [],
     "title_aliases": [
       "Think2Drive: Efficient Reinforcement Learning by Thinking in Latent World Model for Quasi-Realistic Autonomous Driving (in CARLA-v2)"
+    ],
+    "survey_reference": [
+      46
     ]
   },
   {
@@ -734,13 +746,14 @@
       "Latent Dynamics",
       "Physical AI",
       "Planning",
-      "End-to-End"
+      "End-to-End",
+      "Latent World Models"
     ],
     "arxiv_id": "2507.00603",
-    "doi": null,
+    "doi": "10.1109/iccv51701.2025.02659",
     "summary_zh": "用视觉基础模型构造含空间与语义信息的潜状态，并根据驾驶意图预测不同候选轨迹对应的未来。作者以自监督对齐真实未来观测，评估了无需手工感知标注的轨迹规划。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zheng_World4Drive_End-to-End_Autonomous_Driving_via_Intention-aware_Physical_Latent_World_Model_ICCV_2025_paper.html",
       "code": "https://github.com/ucaszyp/World4Drive",
@@ -758,9 +771,16 @@
       {
         "label": "作者代码仓库",
         "url": "https://github.com/ucaszyp/World4Drive"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/iccv51701.2025.02659"
       }
     ],
-    "verification_notes": []
+    "verification_notes": [],
+    "survey_reference": [
+      43
+    ]
   },
   {
     "id": "drivedreamer4d",
@@ -848,7 +868,7 @@
     "doi": "10.52202/079017-2906",
     "summary_zh": "利用历史潜特征保持较长预测的一致性，并用指令、轨迹或速度条件生成可控驾驶视频。论文还探索了无需真值动作的候选动作评价。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a6a066fb44f2fe0d36cf740c873b8890-Abstract-Conference.html",
       "code": "https://github.com/OpenDriveLab/Vista",
@@ -872,7 +892,10 @@
         "url": "https://github.com/OpenDriveLab/Vista"
       }
     ],
-    "verification_notes": []
+    "verification_notes": [],
+    "survey_reference": [
+      41
+    ]
   },
   {
     "id": "driving-world-model-survey",
@@ -888,7 +911,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Occupancy",
@@ -1000,7 +1023,7 @@
     "doi": null,
     "summary_zh": "把候选驾驶动作的后果表示为潜空间推理步骤，通过世界模型想象未来并辅助选择动作。作者在端到端驾驶基准上评估了这种面向动作结果的潜空间推理。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Latent_Chain-of-Thought_World_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
       "code": null,
@@ -1019,6 +1042,9 @@
     "verification_notes": [],
     "title_aliases": [
       "Latent Chain-of-Thought World Modeling for End-to-End Driving"
+    ],
+    "survey_reference": [
+      45
     ]
   },
   {
@@ -1042,7 +1068,8 @@
       "Occupancy",
       "Video Generation",
       "Physical AI",
-      "Scene Generation"
+      "Scene Generation",
+      "Physics-Aware World Models"
     ],
     "arxiv_id": "2512.12751",
     "doi": null,
@@ -1082,7 +1109,7 @@
     ],
     "year": 2019,
     "venue": "EMNLP-IJCNLP",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -1135,7 +1162,7 @@
     ],
     "year": 2023,
     "venue": "ICRA",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Explainability",
       "Scene Understanding",
@@ -1188,7 +1215,7 @@
     ],
     "year": 2024,
     "venue": "ICLR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Driving Agent",
@@ -1241,7 +1268,7 @@
     ],
     "year": 2024,
     "venue": "IEEE Robotics and Automation Letters",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Explainability",
@@ -1290,7 +1317,7 @@
     ],
     "year": 2023,
     "venue": "NeurIPS Workshop",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Planning",
@@ -1340,7 +1367,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Reasoning",
@@ -1382,7 +1409,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "LLM",
@@ -1432,7 +1459,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "LLM",
       "Driving Agent",
@@ -1479,7 +1506,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Driving Agent",
@@ -1535,7 +1562,7 @@
     ],
     "year": 2024,
     "venue": "ECCV",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "VLM",
       "Benchmark",
@@ -1589,7 +1616,7 @@
     ],
     "year": 2024,
     "venue": "ECCV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Reasoning",
@@ -1640,7 +1667,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Traffic Rules",
@@ -1692,7 +1719,7 @@
     ],
     "year": 2025,
     "venue": "CoRL",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Planning",
@@ -1703,7 +1730,7 @@
     "doi": null,
     "summary_zh": "将视觉语言推理拆成场景描述、分析和分层规划，以处理复杂城市交通情形。DriveVLM-Dual 把这种推理与传统驾驶栈结合，并在数据集与实车上评估。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.mlr.press/v270/tian25c.html",
       "code": null,
@@ -1725,6 +1752,9 @@
     ],
     "verification_notes": [
       "会议于 2024 年举办，PMLR 论文集书目年份为 2025。"
+    ],
+    "survey_reference": [
+      4
     ]
   },
   {
@@ -1748,18 +1778,20 @@
     ],
     "year": 2024,
     "venue": "NeurIPS",
-    "category": "knowledge-driven",
+    "category": "adaptation",
     "tags": [
       "LLM",
       "Memory",
       "Driving Agent",
-      "Decision Making"
+      "Decision Making",
+      "Continual Learning",
+      "Dual-System Architecture"
     ],
     "arxiv_id": "2405.15324",
     "doi": "10.52202/079017-3918",
     "summary_zh": "用分析过程积累语言化驾驶经验，再通过微调让启发式过程快速使用这些经验。论文在 CARLA 闭环中研究反思与记忆库扩张对决策的影响。",
     "added_at": "2026-12-07",
-    "verified_at": "2026-12-07",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html",
       "code": "https://github.com/PJLab-ADG/LeapAD",
@@ -1787,7 +1819,10 @@
         "url": "https://pjlab-adg.github.io/LeapAD/"
       }
     ],
-    "verification_notes": []
+    "verification_notes": [],
+    "survey_reference": [
+      78
+    ]
   },
   {
     "id": "omnidrive",
@@ -1805,7 +1840,7 @@
     ],
     "year": 2025,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "VLM",
       "Counterfactuals",
@@ -1863,7 +1898,7 @@
     ],
     "year": 2026,
     "venue": "AAAI",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLA",
       "Visual Grounding",
@@ -1951,7 +1986,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLA",
       "Reasoning",
@@ -2002,7 +2037,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Visual Grounding",
@@ -2040,7 +2075,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Graph",
       "Traffic Rules",
@@ -2087,7 +2122,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Planning",
@@ -2137,7 +2172,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "world-model",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2345,7 +2380,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2394,7 +2429,7 @@
     ],
     "year": 2026,
     "venue": "WACV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2442,7 +2477,7 @@
     ],
     "year": 2026,
     "venue": "ICML",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2491,7 +2526,7 @@
     ],
     "year": 2025,
     "venue": "ICCV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2590,7 +2625,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLA",
       "Planning",
@@ -2633,7 +2668,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLA",
       "Planning",
@@ -2679,7 +2714,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "VLA",
       "Planning",
@@ -2732,7 +2767,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLA",
       "Planning",
@@ -2777,7 +2812,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Reasoning",
       "Scene Understanding",
@@ -2945,7 +2980,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "LLM"
@@ -3001,7 +3036,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Physical AI",
@@ -3097,7 +3132,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Foundations",
@@ -3195,7 +3230,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Simulation",
@@ -3247,7 +3282,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Simulation",
@@ -3293,7 +3328,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Simulation",
@@ -3336,7 +3371,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Planning",
@@ -3394,7 +3429,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "LLM"
@@ -3441,7 +3476,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Diffusion"
@@ -3498,7 +3533,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Simulation"
@@ -3545,9 +3580,10 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
-      "Survey"
+      "Survey",
+      "World Models"
     ],
     "doi": "10.48550/arXiv.2403.02622",
     "arxiv_id": "2403.02622",
@@ -3555,7 +3591,7 @@
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2403.02622",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://arxiv.org/abs/2403.02622",
       "code": null,
@@ -3578,6 +3614,9 @@
     "verification_notes": [
       "根据原始摘要整理。",
       "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+    ],
+    "survey_reference": [
+      7
     ]
   },
   {
@@ -3596,7 +3635,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -4007,7 +4046,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
       "Generative World Model",
@@ -4272,7 +4311,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -4766,7 +4805,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -4876,7 +4915,7 @@
     ],
     "year": 2026,
     "venue": "CVPR",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -5837,7 +5876,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark"
@@ -5888,7 +5927,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -5940,7 +5979,7 @@
     ],
     "year": 2026,
     "venue": "ACM MM",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -6399,7 +6438,7 @@
     ],
     "year": 2026,
     "venue": "ICML",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
@@ -6453,7 +6492,7 @@
     ],
     "year": 2026,
     "venue": "ICLR",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark"
@@ -6505,7 +6544,8 @@
     "category": "world-model",
     "tags": [
       "Simulation",
-      "Multi-Agent"
+      "Multi-Agent",
+      "Physics-Aware World Models"
     ],
     "doi": "10.48550/arXiv.2610.16139",
     "arxiv_id": "2610.16139",
@@ -6633,7 +6673,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -7054,7 +7094,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -7256,7 +7296,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "BEV"
@@ -7312,7 +7352,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
@@ -7513,7 +7553,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making"
@@ -7655,7 +7695,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -7762,7 +7802,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -8202,7 +8242,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -8258,7 +8298,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -8305,7 +8345,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -8602,7 +8642,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -8657,7 +8697,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Simulation",
       "Multi-Agent",
@@ -8809,7 +8849,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
@@ -8965,11 +9005,12 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
-      "Physical AI"
+      "Physical AI",
+      "Vehicle Dynamics"
     ],
     "doi": "10.48550/arXiv.2609.33264",
     "arxiv_id": "2609.33264",
@@ -9271,7 +9312,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -9413,7 +9454,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making"
@@ -10129,7 +10170,8 @@
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
-      "BEV"
+      "BEV",
+      "Physics-Aware World Models"
     ],
     "doi": "10.48550/arXiv.2607.13410",
     "arxiv_id": "2607.13410",
@@ -10184,7 +10226,7 @@
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2607.11964",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://arxiv.org/abs/2607.11964",
       "code": null,
@@ -10203,6 +10245,9 @@
     "verification_notes": [
       "根据原始摘要整理。",
       "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+    ],
+    "survey_reference": [
+      17
     ]
   },
   {
@@ -10220,7 +10265,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -10405,7 +10450,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -10761,7 +10806,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -11190,7 +11235,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "adaptation",
     "tags": [
       "Video Generation",
       "Generative World Model"
@@ -11449,7 +11494,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
@@ -11511,7 +11556,8 @@
     "tags": [
       "Video Generation",
       "Generative World Model",
-      "Multi-View"
+      "Multi-View",
+      "Physics-Aware World Models"
     ],
     "doi": "10.48550/arXiv.2603.24506",
     "arxiv_id": "2603.24506",
@@ -11693,7 +11739,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -11742,7 +11788,9 @@
     "category": "world-model",
     "tags": [
       "Predictive World Model",
-      "Latent Dynamics"
+      "Latent Dynamics",
+      "Physics-Aware World Models",
+      "Kinematics"
     ],
     "doi": "10.48550/arXiv.2603.07264",
     "arxiv_id": "2603.07264",
@@ -11750,7 +11798,7 @@
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2603.07264",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://arxiv.org/abs/2603.07264",
       "code": null,
@@ -11769,6 +11817,9 @@
     "verification_notes": [
       "根据原始摘要整理。",
       "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+    ],
+    "survey_reference": [
+      39
     ]
   },
   {
@@ -11880,7 +11931,7 @@
     ],
     "year": 2026,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -12313,7 +12364,7 @@
     ],
     "year": 2025,
     "venue": "ICCV",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -13132,7 +13183,7 @@
     ],
     "year": 2025,
     "venue": "ICLR",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
@@ -13185,7 +13236,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -13291,7 +13342,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -13501,7 +13552,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -14085,7 +14136,7 @@
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2505.16394",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c2915bc5961edb04e209a524ec167522-Abstract-Conference.html",
       "code": null,
@@ -14107,6 +14158,9 @@
     ],
     "verification_notes": [
       "根据原始摘要整理。"
+    ],
+    "survey_reference": [
+      75
     ]
   },
   {
@@ -14340,7 +14394,8 @@
       "End-to-End",
       "Simulation",
       "Counterfactuals",
-      "Physical AI"
+      "Physical AI",
+      "Vehicle Dynamics"
     ],
     "doi": "10.48550/arXiv.2502.10012",
     "arxiv_id": "2502.10012",
@@ -14424,7 +14479,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -14517,29 +14572,31 @@
     "id": "arxiv-2512-02417",
     "title": "Vehicle Dynamics Embedded World Models for Autonomous Driving",
     "authors": [
-      "Li, Huiqian",
-      "Pan, Wei",
-      "Zhang, Haodong",
-      "Huang, Jin",
-      "Zhong, Zhihua"
+      "Huiqian Li",
+      "Wei Pan",
+      "Haodong Zhang",
+      "Jin Huang",
+      "Zhihua Zhong"
     ],
-    "year": 2025,
-    "venue": "arXiv",
+    "year": 2026,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
     "category": "world-model",
     "tags": [
       "Predictive World Model",
       "Latent Dynamics",
-      "Physical AI"
+      "Physical AI",
+      "Vehicle Dynamics",
+      "Physics-Aware World Models"
     ],
-    "doi": "10.48550/arXiv.2512.02417",
+    "doi": "10.1109/tits.2025.3629083",
     "arxiv_id": "2512.02417",
     "summary_zh": "论文学习驾驶环境的状态及其演化规律。",
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2512.02417",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
-      "paper": "https://arxiv.org/abs/2512.02417",
+      "paper": "https://doi.org/10.1109/tits.2025.3629083",
       "code": null,
       "project": null
     },
@@ -14551,11 +14608,19 @@
       {
         "label": "发现来源：Awesome World Models",
         "url": "https://github.com/LMD0311/Awesome-World-Model"
+      },
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tits.2025.3629083"
       }
     ],
     "verification_notes": [
       "根据原始摘要整理。",
-      "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+      "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。",
+      "IEEE 期刊正式版本及其 arXiv 预印本合并为同一条记录。"
+    ],
+    "survey_reference": [
+      38
     ]
   },
   {
@@ -14675,7 +14740,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -14828,7 +14893,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -15550,7 +15615,7 @@
     ],
     "year": 2025,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -15773,7 +15838,7 @@
     ],
     "year": 2024,
     "venue": "NeurIPS",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark"
@@ -15877,7 +15942,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -15936,7 +16001,7 @@
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2312.17655",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Yang_Visual_Point_Cloud_Forecasting_enables_Scalable_Autonomous_Driving_CVPR_2024_paper.html",
       "code": "https://github.com/OpenDriveLab/ViDAR",
@@ -15961,7 +16026,11 @@
       }
     ],
     "verification_notes": [
-      "根据原始摘要整理。"
+      "根据原始摘要整理。",
+      "预印本发表于 2023 年，正式会议论文发表于 2024 年。"
+    ],
+    "survey_reference": [
+      14
     ]
   },
   {
@@ -16039,7 +16108,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -16473,7 +16542,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -16522,7 +16591,7 @@
     ],
     "year": 2024,
     "venue": "NeurIPS",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
       "Generative World Model"
@@ -17263,7 +17332,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -17326,7 +17395,7 @@
     "summary_origin": "reviewed",
     "summary_source": "https://arxiv.org/abs/2407.05679",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://arxiv.org/abs/2407.05679",
       "code": null,
@@ -17345,6 +17414,9 @@
     "verification_notes": [
       "根据原始摘要整理。",
       "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+    ],
+    "survey_reference": [
+      15
     ]
   },
   {
@@ -17366,7 +17438,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "driving-paradigms",
     "tags": [
       "Video Generation",
       "Generative World Model",
@@ -17586,7 +17658,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making"
@@ -17894,7 +17966,7 @@
     ],
     "year": 2022,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making"
@@ -17955,7 +18027,7 @@
     ],
     "year": 2023,
     "venue": "NeurIPS",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
       "Generative World Model"
@@ -18009,7 +18081,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -18070,7 +18142,7 @@
     ],
     "year": 2021,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -18125,7 +18197,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -18332,7 +18404,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -18436,7 +18508,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "4D Reconstruction",
       "Simulation"
@@ -18543,7 +18615,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -18598,7 +18670,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -18646,7 +18718,7 @@
     ],
     "year": 2024,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Planning",
       "Decision Making",
@@ -18698,7 +18770,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -18746,7 +18818,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Scene Understanding",
@@ -18791,7 +18863,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark"
@@ -18835,7 +18907,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -18880,7 +18952,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -18932,7 +19004,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19028,7 +19100,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19076,7 +19148,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19121,7 +19193,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19168,7 +19240,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -19215,7 +19287,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19267,7 +19339,7 @@
     ],
     "year": 2024,
     "venue": "WACV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Scene Understanding",
@@ -19318,7 +19390,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19368,7 +19440,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -19412,7 +19484,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19460,7 +19532,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19518,7 +19590,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19566,7 +19638,7 @@
     ],
     "year": 2024,
     "venue": "ECCV",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19618,7 +19690,7 @@
     ],
     "year": 2024,
     "venue": "Communications in Transportation Research",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Scene Understanding",
@@ -19670,7 +19742,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "VLM",
       "Scene Understanding",
@@ -19728,7 +19800,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19779,7 +19851,7 @@
     ],
     "year": 2025,
     "venue": "Visual Intelligence",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19836,7 +19908,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -19880,7 +19952,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19940,7 +20012,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -19984,7 +20056,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -20030,7 +20102,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -20088,7 +20160,7 @@
     ],
     "year": 2024,
     "venue": "ECCV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -20139,7 +20211,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -20187,7 +20259,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "LLM",
       "Scene Understanding"
@@ -20231,7 +20303,7 @@
     ],
     "year": 2025,
     "venue": "WACV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -20276,7 +20348,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -20324,7 +20396,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "adaptation",
     "tags": [
       "Knowledge Representation",
       "Reasoning",
@@ -20370,7 +20442,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -20421,7 +20493,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -20469,7 +20541,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -20521,7 +20593,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "planning-control",
     "tags": [
       "Planning",
       "Decision Making",
@@ -20564,7 +20636,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -20612,7 +20684,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "VLM",
@@ -20660,7 +20732,7 @@
     ],
     "year": 2024,
     "venue": "IEEE T-IV",
-    "category": "knowledge-driven",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "Simulation"
@@ -20723,7 +20795,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning"
@@ -20778,7 +20850,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making"
@@ -20823,7 +20895,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "surveys-foundations",
     "tags": [
       "Survey",
       "LLM",
@@ -20881,7 +20953,7 @@
     ],
     "year": 2024,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning"
@@ -20931,7 +21003,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Knowledge Representation",
       "Reasoning"
@@ -20975,7 +21047,7 @@
     ],
     "year": 2023,
     "venue": "WACV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Scene Understanding"
@@ -21022,7 +21094,7 @@
     ],
     "year": 2018,
     "venue": "ECCV",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "VLM",
       "Scene Understanding"
@@ -21073,10 +21145,12 @@
     ],
     "year": 2017,
     "venue": "CoRL",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
-      "Generative World Model"
+      "Generative World Model",
+      "Simulator",
+      "Closed-Loop Evaluation"
     ],
     "doi": "10.48550/arXiv.1711.03938",
     "arxiv_id": "1711.03938",
@@ -21084,11 +21158,11 @@
     "summary_origin": "reviewed",
     "summary_source": "https://arxiv.org/abs/1711.03938",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.mlr.press/v78/dosovitskiy17a.html",
-      "code": null,
-      "project": null
+      "code": "https://github.com/carla-simulator/carla",
+      "project": "https://carla.org/"
     },
     "sources": [
       {
@@ -21102,10 +21176,21 @@
       {
         "label": "发现来源：Awesome Knowledge-driven AD",
         "url": "https://github.com/PJLab-ADG/awesome-knowledge-driven-AD"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/carla-simulator/carla"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://carla.org/"
       }
     ],
     "verification_notes": [
       "根据原始摘要整理。"
+    ],
+    "survey_reference": [
+      65
     ]
   },
   {
@@ -21120,11 +21205,13 @@
     ],
     "year": 2024,
     "venue": "NeurIPS",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Video Generation",
       "Generative World Model",
-      "End-to-End"
+      "End-to-End",
+      "Benchmark",
+      "Closed-Loop Evaluation"
     ],
     "doi": "10.48550/arXiv.2406.03877",
     "arxiv_id": "2406.03877",
@@ -21132,7 +21219,7 @@
     "summary_origin": "reviewed",
     "summary_source": "https://arxiv.org/abs/2406.03877",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/017761f94a1cd66d01c041aff85492c4-Abstract-Datasets_and_Benchmarks_Track.html",
       "code": "https://github.com/Thinklab-SJTU/Bench2Drive",
@@ -21154,6 +21241,9 @@
     ],
     "verification_notes": [
       "根据原始摘要整理。"
+    ],
+    "survey_reference": [
+      11
     ]
   },
   {
@@ -21175,10 +21265,12 @@
     ],
     "year": 2024,
     "venue": "NeurIPS",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
-      "Generative World Model"
+      "Generative World Model",
+      "Benchmark",
+      "Data-Driven Simulation"
     ],
     "doi": "10.48550/arXiv.2406.15349",
     "arxiv_id": "2406.15349",
@@ -21186,7 +21278,7 @@
     "summary_origin": "reviewed",
     "summary_source": "https://arxiv.org/abs/2406.15349",
     "added_at": "2026-12-08",
-    "verified_at": "2026-12-08",
+    "verified_at": "2026-12-09",
     "links": {
       "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/32768f7faf1995026ef9821c696f3404-Abstract-Datasets_and_Benchmarks_Track.html",
       "code": "https://github.com/autonomousvision/navsim",
@@ -21208,6 +21300,9 @@
     ],
     "verification_notes": [
       "根据原始摘要整理。"
+    ],
+    "survey_reference": [
+      84
     ]
   },
   {
@@ -21231,7 +21326,7 @@
     ],
     "year": 2025,
     "venue": "ICCV",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
       "Generative World Model",
@@ -21275,7 +21370,7 @@
     ],
     "year": 2019,
     "venue": "CVPR",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Planning",
       "Decision Making",
@@ -21325,7 +21420,7 @@
     ],
     "year": 2023,
     "venue": "CVPR",
-    "category": "world-model",
+    "category": "datasets-simulation",
     "tags": [
       "Simulation",
       "Generative World Model"
@@ -21379,7 +21474,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -21478,7 +21573,7 @@
     ],
     "year": 2023,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Visual Grounding",
       "Dataset",
@@ -21528,7 +21623,7 @@
     ],
     "year": 2019,
     "venue": "IEEE TPAMI",
-    "category": "knowledge-driven",
+    "category": "driving-paradigms",
     "tags": [
       "Dataset",
       "Scene Understanding",
@@ -21581,7 +21676,7 @@
     ],
     "year": 2019,
     "venue": "arXiv",
-    "category": "knowledge-driven",
+    "category": "datasets-simulation",
     "tags": [
       "Dataset",
       "Benchmark",
@@ -21612,6 +21707,2898 @@
     "verification_notes": [
       "根据原始摘要整理。",
       "采用已获得原始摘要的 arXiv 版本，正式发表信息需以对应出版记录核实。"
+    ]
+  },
+  {
+    "id": "doi-10-1109-access-2020-2983149",
+    "title": "A Survey of Autonomous Driving: Common Practices and Emerging Technologies",
+    "authors": [
+      "Ekim Yurtsever",
+      "Jacob Lambert",
+      "Alexander Carballo",
+      "Kazuya Takeda"
+    ],
+    "year": 2020,
+    "venue": "IEEE Access",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Modular Driving"
+    ],
+    "doi": "10.1109/access.2020.2983149",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "梳理自动驾驶系统的感知、定位、规划和控制环节，比较常见传感器与算法，并讨论端到端学习等新兴路线。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://ieeexplore.ieee.org/document/9046805",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://ieeexplore.ieee.org/document/9046805"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/access.2020.2983149"
+      }
+    ],
+    "survey_reference": [
+      1
+    ]
+  },
+  {
+    "id": "arxiv-2212-10156",
+    "title": "Planning-oriented Autonomous Driving",
+    "authors": [
+      "Yihan Hu",
+      "Jiazhi Yang",
+      "Li Chen",
+      "Keyu Li",
+      "Chonghao Sima",
+      "Xizhou Zhu",
+      "Siqi Chai",
+      "Senyao Du",
+      "Tianwei Lin",
+      "Wenhai Wang",
+      "Lewei Lu",
+      "Xiaosong Jia",
+      "Qiang Liu",
+      "Jifeng Dai",
+      "Yu Qiao",
+      "Hongyang Li"
+    ],
+    "year": 2023,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "End-to-End",
+      "Planning"
+    ],
+    "doi": "10.1109/cvpr52729.2023.01712",
+    "arxiv_id": "2212.10156",
+    "kind": "proceedings",
+    "summary_zh": "以车辆规划为目标组织感知与预测任务，通过查询在跟踪、地图、运动预测、占用预测与规划模块间传递信息。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html",
+      "code": "https://github.com/OpenDriveLab/UniAD",
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Planning-Oriented_Autonomous_Driving_CVPR_2023_paper.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/OpenDriveLab/UniAD"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/cvpr52729.2023.01712"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2212.10156"
+      }
+    ],
+    "survey_reference": [
+      2
+    ]
+  },
+  {
+    "id": "doi-10-1109-tpami-2024-3435937",
+    "title": "End-to-End Autonomous Driving: Challenges and Frontiers",
+    "authors": [
+      "Li Chen",
+      "Penghao Wu",
+      "Kashyap Chitta",
+      "Bernhard Jaeger",
+      "Andreas Geiger",
+      "Hongyang Li"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "End-to-End"
+    ],
+    "doi": "10.1109/tpami.2024.3435937",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "回顾端到端自动驾驶的架构、数据与评测方式，讨论可解释性、鲁棒性和闭环评估难题。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tpami.2024.3435937",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tpami.2024.3435937"
+      }
+    ],
+    "survey_reference": [
+      3
+    ]
+  },
+  {
+    "id": "doi-10-1109-tmech-2025-3574943",
+    "title": "Aligning Cyber Space With Physical World: A Comprehensive Survey on Embodied AI",
+    "authors": [
+      "Yang Liu",
+      "Weixing Chen",
+      "Yongjie Bai",
+      "Xiaodan Liang",
+      "Guanbin Li",
+      "Wen Gao",
+      "Liang Lin"
+    ],
+    "year": 2025,
+    "venue": "IEEE/ASME Transactions on Mechatronics",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Embodied AI"
+    ],
+    "doi": "10.1109/tmech.2025.3574943",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "从智能体、环境和交互任务梳理具身智能，讨论仿真训练、感知决策与真实环境部署之间的衔接。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tmech.2025.3574943",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tmech.2025.3574943"
+      }
+    ],
+    "survey_reference": [
+      6
+    ]
+  },
+  {
+    "id": "doi-10-1109-tiv-2016-2578706",
+    "title": "A Survey of Motion Planning and Control Techniques for Self-Driving Urban Vehicles",
+    "authors": [
+      "Brian Paden",
+      "Michal Cap",
+      "Sze Zheng Yong",
+      "Dmitry Yershov",
+      "Emilio Frazzoli"
+    ],
+    "year": 2016,
+    "venue": "IEEE Transactions on Intelligent Vehicles",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Planning",
+      "Control"
+    ],
+    "doi": "10.1109/tiv.2016.2578706",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "综述城市自动驾驶中的路线、行为和运动规划及车辆控制，比较各层常用方法和适用条件。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tiv.2016.2578706",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tiv.2016.2578706"
+      }
+    ],
+    "survey_reference": [
+      8
+    ]
+  },
+  {
+    "id": "doi-10-1109-tits-2015-2498841",
+    "title": "A Review of Motion Planning Techniques for Automated Vehicles",
+    "authors": [
+      "David Gonzalez",
+      "Joshue Perez",
+      "Vicente Milanes",
+      "Fawzi Nashashibi"
+    ],
+    "year": 2016,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Planning"
+    ],
+    "doi": "10.1109/tits.2015.2498841",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "回顾自动驾驶运动规划算法，分析图搜索、采样、曲线插值和数值优化等路线及其实时实现。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tits.2015.2498841",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tits.2015.2498841"
+      }
+    ],
+    "survey_reference": [
+      9
+    ]
+  },
+  {
+    "id": "arxiv-2303-12077",
+    "title": "VAD: Vectorized Scene Representation for Efficient Autonomous Driving",
+    "authors": [
+      "Bo Jiang",
+      "Shaoyu Chen",
+      "Qing Xu",
+      "Bencheng Liao",
+      "Jiajie Chen",
+      "Helong Zhou",
+      "Qian Zhang",
+      "Wenyu Liu",
+      "Chang Huang",
+      "Xinggang Wang"
+    ],
+    "year": 2023,
+    "venue": "ICCV",
+    "category": "driving-paradigms",
+    "tags": [
+      "End-to-End",
+      "Vectorized Representation"
+    ],
+    "doi": null,
+    "arxiv_id": "2303.12077",
+    "kind": "proceedings",
+    "summary_zh": "将道路和交通参与者表示为向量化场景元素，通过对预测轨迹和地图元素建模为驾驶规划提供约束。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html",
+      "code": "https://github.com/hustvl/VAD",
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Jiang_VAD_Vectorized_Scene_Representation_for_Efficient_Autonomous_Driving_ICCV_2023_paper.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/hustvl/VAD"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2303.12077"
+      }
+    ],
+    "survey_reference": [
+      10
+    ]
+  },
+  {
+    "id": "arxiv-2506-13757",
+    "title": "AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning",
+    "authors": [
+      "Zewei Zhou",
+      "Tianhui Cai",
+      "Seth Zhao",
+      "Yun Zhang",
+      "Zhiyu Huang",
+      "Bolei Zhou",
+      "Jiaqi Ma"
+    ],
+    "year": 2025,
+    "venue": "NeurIPS",
+    "category": "driving-paradigms",
+    "tags": [
+      "Vision-Language-Action",
+      "Reinforcement Learning"
+    ],
+    "doi": "10.52202/085713-0942",
+    "arxiv_id": "2506.13757",
+    "kind": "proceedings",
+    "summary_zh": "将视觉语言推理和驾驶动作生成结合，在端到端模型中用强化微调调节推理与直接动作生成。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.52202/085713-0942",
+      "code": "https://github.com/ucla-mobility/AutoVLA",
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.52202/085713-0942"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/ucla-mobility/AutoVLA"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2506.13757"
+      }
+    ],
+    "survey_reference": [
+      12
+    ]
+  },
+  {
+    "id": "doi-10-1007-978-1-4614-1433-9",
+    "title": "Vehicle Dynamics and Control",
+    "authors": [
+      "Rajesh Rajamani"
+    ],
+    "year": 2012,
+    "venue": "Springer",
+    "category": "surveys-foundations",
+    "tags": [
+      "Foundations",
+      "Vehicle Dynamics"
+    ],
+    "doi": "10.1007/978-1-4614-1433-9",
+    "arxiv_id": null,
+    "kind": "book",
+    "summary_zh": "给出车辆纵向、横向与垂向动力学及轮胎模型的基础知识，介绍车辆控制系统的建模与设计方法。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://link.springer.com/book/10.1007/978-1-4614-1433-9",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://link.springer.com/book/10.1007/978-1-4614-1433-9"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1007/978-1-4614-1433-9"
+      }
+    ],
+    "survey_reference": [
+      18
+    ]
+  },
+  {
+    "id": "doi-10-31181-rme497",
+    "title": "Comprehensive Overview and Comparative Assessment of Model-Based Methods for Vehicle State Estimation",
+    "authors": [
+      "Mario Barbaro",
+      "Flavio Farroni",
+      "Andrea Genovese",
+      "Guido Napolitano Dell'Annunziata",
+      "Francesco Timpone",
+      "Aleksandr Sakhnevych"
+    ],
+    "year": 2026,
+    "venue": "Reports in Mechanical Engineering",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "State Estimation"
+    ],
+    "doi": "10.31181/rme497",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "汇总面向车辆状态估计的模型方法，比较不同物理模型、观测器和传感器配置的适用性。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.31181/rme497",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.31181/rme497"
+      }
+    ],
+    "survey_reference": [
+      19
+    ]
+  },
+  {
+    "id": "doi-10-1504-ijhvs-2024-136242",
+    "title": "A review on estimation of vehicle tyre-road friction",
+    "authors": [
+      "Zipeng Huang",
+      "Xiaobin Fan"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Heavy Vehicle Systems",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Tire–Road Interaction"
+    ],
+    "doi": "10.1504/ijhvs.2024.136242",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "综述轮胎与路面附着系数估计，梳理利用轮胎响应和路面特征辨识附着能力的技术路线。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1504/ijhvs.2024.136242",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1504/ijhvs.2024.136242"
+      }
+    ],
+    "survey_reference": [
+      20
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-conengprac-2023-105742",
+    "title": "Road friction coefficient estimation under low longitudinal, lateral and combined excitation",
+    "authors": [
+      "Simon Göltz",
+      "Simon A. Speidel",
+      "Oliver Sawodny"
+    ],
+    "year": 2024,
+    "venue": "Control Engineering Practice",
+    "category": "vehicle-dynamics",
+    "tags": [
+      "Road Friction Estimation"
+    ],
+    "doi": "10.1016/j.conengprac.2023.105742",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "研究低纵向、低横向和联合激励下的路面附着估计，分析不同激励条件对摩擦参数识别的影响。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.conengprac.2023.105742",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1016/j.conengprac.2023.105742"
+      }
+    ],
+    "survey_reference": [
+      21
+    ]
+  },
+  {
+    "id": "doi-10-3389-fnbot-2024-1460255",
+    "title": "KalmanFormer: using transformer to model the Kalman Gain in Kalman Filters",
+    "authors": [
+      "Siyuan Shen",
+      "Jichen Chen",
+      "Guanfeng Yu",
+      "Zhengjun Zhai",
+      "Pujie Han"
+    ],
+    "year": 2025,
+    "venue": "Frontiers in Neurorobotics",
+    "category": "surveys-foundations",
+    "tags": [
+      "State Estimation",
+      "Kalman Filter",
+      "Foundations"
+    ],
+    "doi": "10.3389/fnbot.2024.1460255",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "使用 Transformer 学习卡尔曼滤波中的增益，保留滤波递推结构以处理状态估计中的模型误差。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.3389/fnbot.2024.1460255",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.3389/fnbot.2024.1460255"
+      }
+    ],
+    "verification_notes": [
+      "DOI 包含期刊卷号年度 2024；出版商标注的线上发布日期为 2025 年 1 月。"
+    ],
+    "survey_reference": [
+      22
+    ]
+  },
+  {
+    "id": "arxiv-2312-04374",
+    "title": "Deep Dynamics: Vehicle Dynamics Modeling With a Physics-Constrained Neural Network for Autonomous Racing",
+    "authors": [
+      "John Chrosniak",
+      "Jingyun Ning",
+      "Madhur Behl"
+    ],
+    "year": 2024,
+    "venue": "IEEE Robotics and Automation Letters",
+    "category": "physics-informed",
+    "tags": [
+      "Physics-Informed Learning",
+      "Autonomous Racing"
+    ],
+    "doi": "10.1109/lra.2024.3388847",
+    "arxiv_id": "2312.04374",
+    "kind": "paper",
+    "summary_zh": "将车辆动力学约束融入神经网络，通过真实赛车数据辨识动力学参数并预测车辆状态演化。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/lra.2024.3388847",
+      "code": "https://github.com/linklab-uva/deep-dynamics",
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/lra.2024.3388847"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/linklab-uva/deep-dynamics"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2312.04374"
+      }
+    ],
+    "survey_reference": [
+      23
+    ]
+  },
+  {
+    "id": "doi-10-3390-app14031036",
+    "title": "Four-Wheeled Vehicle Sideslip Angle Estimation: A Machine Learning-Based Technique for Real-Time Virtual Sensor Development",
+    "authors": [
+      "Guido Napolitano Dell’Annunziata",
+      "Marco Ruffini",
+      "Raffaele Stefanelli",
+      "Giovanni Adiletta",
+      "Gabriele Fichera",
+      "Francesco Timpone"
+    ],
+    "year": 2024,
+    "venue": "Applied Sciences",
+    "category": "vehicle-dynamics",
+    "tags": [
+      "State Estimation",
+      "Sideslip"
+    ],
+    "doi": "10.3390/app14031036",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "使用数据驱动虚拟传感器根据车辆可测信号实时估计质心侧偏角。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.3390/app14031036",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.3390/app14031036"
+      }
+    ],
+    "survey_reference": [
+      24
+    ]
+  },
+  {
+    "id": "doi-10-1109-iv64158-2025-11097574",
+    "title": "Uncertainty-Aware Hybrid Machine Learning in Virtual Sensors for Vehicle Sideslip Angle Estimation",
+    "authors": [
+      "Abinav Kalyanasundaram",
+      "Karthikeyan Chandra Sekaran",
+      "Philipp Stäuber",
+      "Michael Lange",
+      "Wolfgang Utschick",
+      "Michael Botsch"
+    ],
+    "year": 2025,
+    "venue": "IEEE IV",
+    "category": "physics-informed",
+    "tags": [
+      "Hybrid Learning",
+      "Sideslip",
+      "Uncertainty"
+    ],
+    "doi": "10.1109/iv64158.2025.11097574",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "研究车辆质心侧偏角的虚拟传感器，通过混合机器学习估计侧偏角，并给出估计不确定性。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/iv64158.2025.11097574",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/iv64158.2025.11097574"
+      }
+    ],
+    "survey_reference": [
+      25
+    ]
+  },
+  {
+    "id": "doi-10-3969-j-issn-1004-132x-2022-22-004",
+    "title": "四轮驱动电动汽车质心侧偏角与轮胎侧向力非线性鲁棒融合估计",
+    "authors": [
+      "王凡勋",
+      "殷国栋",
+      "沈童",
+      "任彦君",
+      "汪䶮",
+      "冯斌"
+    ],
+    "year": 2022,
+    "venue": "中国机械工程",
+    "category": "vehicle-dynamics",
+    "tags": [
+      "State Estimation",
+      "Sideslip",
+      "Tire Forces"
+    ],
+    "doi": "10.3969/j.issn.1004-132X.2022.22.004",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "针对侧偏角和轮胎侧向力难以直接测量的问题，将带遗忘因子的递归最小二乘法与鲁棒容积卡尔曼滤波结合进行联合估计。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://qikan.cmes.org/zgjxgc/CN/abstract/abstract66142.shtml",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://qikan.cmes.org/zgjxgc/CN/abstract/abstract66142.shtml"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.3969/j.issn.1004-132X.2022.22.004"
+      }
+    ],
+    "survey_reference": [
+      26
+    ]
+  },
+  {
+    "id": "doi-10-1038-s42254-021-00314-5",
+    "title": "Physics-informed machine learning",
+    "authors": [
+      "George Em Karniadakis",
+      "Ioannis G. Kevrekidis",
+      "Lu Lu",
+      "Paris Perdikaris",
+      "Sifan Wang",
+      "Liu Yang"
+    ],
+    "year": 2021,
+    "venue": "Nature Reviews Physics",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Physics-Informed Learning"
+    ],
+    "doi": "10.1038/s42254-021-00314-5",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "综述将方程、约束和守恒规律融入机器学习的方法，介绍物理信息模型在正问题与反问题中的作用。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1038/s42254-021-00314-5",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1038/s42254-021-00314-5"
+      }
+    ],
+    "survey_reference": [
+      27
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-ymssp-2024-112249",
+    "title": "A hybrid physics-data driven approach for vehicle dynamics state estimation",
+    "authors": [
+      "Qin Li",
+      "Boyuan Zhang",
+      "Hongwen He",
+      "Yong Wang",
+      "Deqiang He",
+      "Shuai Mo"
+    ],
+    "year": 2025,
+    "venue": "Mechanical Systems and Signal Processing",
+    "category": "physics-informed",
+    "tags": [
+      "Hybrid Learning",
+      "State Estimation"
+    ],
+    "doi": "10.1016/j.ymssp.2024.112249",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "面向车辆动力学状态估计，结合物理模型与数据驱动模块，以利用模型先验和观测信息。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0888327024011488",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0888327024011488"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1016/j.ymssp.2024.112249"
+      }
+    ],
+    "survey_reference": [
+      28
+    ]
+  },
+  {
+    "id": "arxiv-2403-11648",
+    "title": "Vehicle single track modeling using physics guided neural differential equations",
+    "authors": [
+      "Stephan Rhode",
+      "Fabian Jarmolowitz",
+      "Felix Berkel"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "category": "physics-informed",
+    "tags": [
+      "Neural Differential Equations",
+      "Vehicle Dynamics"
+    ],
+    "doi": null,
+    "arxiv_id": "2403.11648",
+    "kind": "paper",
+    "summary_zh": "将单轨车辆动力学与神经微分方程结合，使学习模型能够保留车辆状态演化的物理结构。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2403.11648",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://arxiv.org/abs/2403.11648"
+      }
+    ],
+    "survey_reference": [
+      29
+    ]
+  },
+  {
+    "id": "doi-10-1007-s42154-024-00327-7",
+    "title": "Moving-Window Integrated Physics-Data-Based Modeling of Four-Wheel Vehicle Lateral Dynamics",
+    "authors": [
+      "Wenpeng Wei",
+      "Jinxiang Wang",
+      "Dawei Pi",
+      "Weichao Zhuang",
+      "Tianyi He",
+      "Guodong Yin"
+    ],
+    "year": 2025,
+    "venue": "Automotive Innovation",
+    "category": "physics-informed",
+    "tags": [
+      "Physics-Data Hybrid Modeling",
+      "Lateral Dynamics"
+    ],
+    "doi": "10.1007/s42154-024-00327-7",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "利用移动窗口融合车辆物理模型和数据驱动建模，描述四轮车辆的横向动力学。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1007/s42154-024-00327-7",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1007/s42154-024-00327-7"
+      }
+    ],
+    "survey_reference": [
+      30
+    ]
+  },
+  {
+    "id": "arxiv-2411-14691",
+    "title": "EV-PINN: A Physics-Informed Neural Network for Predicting Electric Vehicle Dynamics",
+    "authors": [
+      "Hansol Lim",
+      "Jee Won Lee",
+      "Jonathan Boyack",
+      "Jongseong Brad Choi"
+    ],
+    "year": 2024,
+    "venue": "arXiv",
+    "category": "physics-informed",
+    "tags": [
+      "PINN",
+      "Electric Vehicle Dynamics"
+    ],
+    "doi": null,
+    "arxiv_id": "2411.14691",
+    "kind": "paper",
+    "summary_zh": "将电动车动力学方程引入物理信息神经网络，用于预测车辆动态响应。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2411.14691",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://arxiv.org/abs/2411.14691"
+      }
+    ],
+    "survey_reference": [
+      31
+    ]
+  },
+  {
+    "id": "doi-10-3390-act14090431",
+    "title": "Intelligent Vehicle Driving Decisions and Longitudinal–Lateral Trajectory Planning Considering Road Surface State Mutation",
+    "authors": [
+      "Yongjun Yan",
+      "Chao Du",
+      "Yan Wang",
+      "Dawei Pi"
+    ],
+    "year": 2025,
+    "venue": "Actuators",
+    "category": "planning-control",
+    "tags": [
+      "Road Friction",
+      "Trajectory Planning"
+    ],
+    "doi": "10.3390/act14090431",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "考虑路面附着状态突变，将驾驶决策与纵向、横向轨迹规划联动，使轨迹适应路面条件变化。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://www.mdpi.com/2076-0825/14/9/431",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://www.mdpi.com/2076-0825/14/9/431"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.3390/act14090431"
+      }
+    ],
+    "survey_reference": [
+      32
+    ]
+  },
+  {
+    "id": "doi-10-19562-j-chinasae-qcgc-2024-12-018",
+    "title": "考虑动态多目标需求的车辆横摆稳定性自适应控制策略",
+    "authors": [
+      "吴坚",
+      "王瀚林",
+      "朱冰",
+      "赵健",
+      "陈志成"
+    ],
+    "year": 2024,
+    "venue": "汽车工程",
+    "category": "planning-control",
+    "tags": [
+      "MPC",
+      "Yaw Stability"
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.12.018",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "根据附着系数和车速构造动态稳定域，量化车辆失稳风险，并通过动态多目标映射在线调节模型预测控制器。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154021707040936701",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154021707040936701"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.19562/j.chinasae.qcgc.2024.12.018"
+      }
+    ],
+    "survey_reference": [
+      33
+    ]
+  },
+  {
+    "id": "doi-10-19562-j-chinasae-qcgc-2024-10-011",
+    "title": "基于点云反射特性的前方道路附着系数估计方法研究",
+    "authors": [
+      "胡宏宇",
+      "唐明弘",
+      "高菲",
+      "鲍明喜",
+      "高镇海"
+    ],
+    "year": 2024,
+    "venue": "汽车工程",
+    "category": "vehicle-dynamics",
+    "tags": [
+      "LiDAR",
+      "Road Friction Estimation"
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.10.011",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "从车载激光雷达点云提取反射特征，通过识别前方道路材质估计峰值附着系数。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154033084921009086",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154033084921009086"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.19562/j.chinasae.qcgc.2024.10.011"
+      }
+    ],
+    "title_aliases": [
+      "Research on the estimation method of road friction coefficient ahead based on point cloud reflection properties"
+    ],
+    "verification_notes": [
+      "期刊原文为中文，英文引文题名作为别名保留。"
+    ],
+    "survey_reference": [
+      34
+    ]
+  },
+  {
+    "id": "doi-10-1109-iros55552-2023-10341350",
+    "title": "Probabilistic Traversability Model for Risk-Aware Motion Planning in Off-Road Environments",
+    "authors": [
+      "Xiaoyi Cai",
+      "Michael Everett",
+      "Lakshay Sharma",
+      "Philip R. Osteen",
+      "Jonathan P. How"
+    ],
+    "year": 2023,
+    "venue": "IROS",
+    "category": "planning-control",
+    "tags": [
+      "Off-Road",
+      "Risk-Aware Planning"
+    ],
+    "doi": "10.1109/iros55552.2023.10341350",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "建立越野地形可通行性的概率模型，将地形风险纳入运动规划以处理地面条件的不确定性。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/iros55552.2023.10341350",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/iros55552.2023.10341350"
+      }
+    ],
+    "survey_reference": [
+      35
+    ]
+  },
+  {
+    "id": "doi-10-1109-ojits-2023-3237977",
+    "title": "Learning Policies for Automated Racing Using Vehicle Model Gradients",
+    "authors": [
+      "Nathan A. Spielberg",
+      "Maximilian Templer",
+      "John Subosits",
+      "J. Christian Gerdes"
+    ],
+    "year": 2023,
+    "venue": "IEEE Open Journal of Intelligent Transportation Systems",
+    "category": "planning-control",
+    "tags": [
+      "Differentiable Dynamics",
+      "Autonomous Racing"
+    ],
+    "doi": "10.1109/ojits.2023.3237977",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "在策略学习中利用可微车辆模型的梯度，对自动赛车的控制策略进行优化。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/ojits.2023.3237977",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/ojits.2023.3237977"
+      }
+    ],
+    "survey_reference": [
+      36
+    ]
+  },
+  {
+    "id": "arxiv-2409-15783",
+    "title": "AnyCar to Anywhere: Learning Universal Dynamics Model for Agile and Adaptive Mobility",
+    "authors": [
+      "Wenli Xiao",
+      "Haoru Xue",
+      "Tony Tao",
+      "Dvij Kalaria",
+      "John M. Dolan",
+      "Guanya Shi"
+    ],
+    "year": 2025,
+    "venue": "ICRA",
+    "category": "adaptation",
+    "tags": [
+      "Cross-Vehicle Generalization",
+      "Dynamics Learning"
+    ],
+    "doi": "10.1109/icra55743.2025.11128396",
+    "arxiv_id": "2409.15783",
+    "kind": "proceedings",
+    "summary_zh": "研究跨车辆动力学泛化，通过学习通用动力学模型支持在不同车辆和场景下进行适应与控制。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/icra55743.2025.11128396",
+      "code": "https://github.com/LeCAR-Lab/anycar",
+      "project": "https://lecar-lab.github.io/anycar/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/icra55743.2025.11128396"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://lecar-lab.github.io/anycar/"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2409.15783"
+      },
+      {
+        "label": "作者提供的代码",
+        "url": "https://github.com/LeCAR-Lab/anycar"
+      }
+    ],
+    "survey_reference": [
+      37
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-aei-2025-104274",
+    "title": "Physics-informed adaptive deep Koopman operator modeling for autonomous vehicle dynamics",
+    "authors": [
+      "Jianhua Zhang",
+      "Hao Chen",
+      "Yansong He"
+    ],
+    "year": 2026,
+    "venue": "Advanced Engineering Informatics",
+    "category": "physics-informed",
+    "tags": [
+      "Koopman Operators",
+      "Vehicle Dynamics"
+    ],
+    "doi": "10.1016/j.aei.2025.104274",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "结合车辆动力学先验与自适应深度 Koopman 算子，在提升空间预测自主车辆的非线性动力学。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.aei.2025.104274",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1016/j.aei.2025.104274"
+      }
+    ],
+    "survey_reference": [
+      40
+    ]
+  },
+  {
+    "id": "arxiv-2510-11083",
+    "title": "Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling",
+    "authors": [
+      "Tianyi Tan",
+      "Yinan Zheng",
+      "Ruiming Liang",
+      "Zexu Wang",
+      "Kexin ZHENG",
+      "Jinliang Zheng",
+      "Jianxiong Li",
+      "Xianyuan Zhan",
+      "Jingjing Liu"
+    ],
+    "year": 2025,
+    "venue": "NeurIPS",
+    "category": "planning-control",
+    "tags": [
+      "Flow Matching",
+      "Interaction Modeling"
+    ],
+    "doi": "10.52202/085713-1281",
+    "arxiv_id": "2510.11083",
+    "kind": "proceedings",
+    "summary_zh": "使用流匹配生成自动驾驶轨迹，并显式建模交通参与者之间的交互行为。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://papers.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html",
+      "code": "https://github.com/DiffusionAD/Flow-Planner",
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/36d1e8aa9ceec3b781682bf5e63c31bf-Abstract-Conference.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/DiffusionAD/Flow-Planner"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.52202/085713-1281"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2510.11083"
+      }
+    ],
+    "survey_reference": [
+      42
+    ]
+  },
+  {
+    "id": "doi-10-3390-s25196163",
+    "title": "VLA-MP: A Vision-Language-Action Framework for Multimodal Perception and Physics-Constrained Action Generation in Autonomous Driving",
+    "authors": [
+      "Maoning Ge",
+      "Kento Ohtani",
+      "Yingjie Niu",
+      "Yuxiao Zhang",
+      "Kazuya Takeda"
+    ],
+    "year": 2025,
+    "venue": "Sensors",
+    "category": "driving-paradigms",
+    "tags": [
+      "Vision-Language-Action",
+      "Physics-Constrained Control"
+    ],
+    "doi": "10.3390/s25196163",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "将多模态感知与视觉语言动作框架结合，对生成的自动驾驶动作施加物理约束。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.3390/s25196163",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.3390/s25196163"
+      }
+    ],
+    "survey_reference": [
+      44
+    ]
+  },
+  {
+    "id": "doi-10-1177-09544070261463672",
+    "title": "Physics-guided online adaptive vehicle dynamics modeling via decoupled residual learning",
+    "authors": [
+      "Guodong Zhu",
+      "Jialing Yao",
+      "Yiwen Bai",
+      "Yongchang Du"
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+    "category": "physics-informed",
+    "tags": [
+      "Residual Dynamics Learning",
+      "Online Adaptation"
+    ],
+    "doi": "10.1177/09544070261463672",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "以物理车辆模型为基线，用解耦残差和在线适应机制校正车辆动力学预测。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1177/09544070261463672",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1177/09544070261463672"
+      }
+    ],
+    "survey_reference": [
+      47
+    ]
+  },
+  {
+    "id": "doi-10-1109-tvt-2024-3367125",
+    "title": "Safe and Efficient Trajectory Planning Considering Longitudinal and Lateral Coupled Limits",
+    "authors": [
+      "Zitong Shan",
+      "Jian Zhao",
+      "Bing Zhu",
+      "Chen Lv",
+      "Yang Zhao",
+      "Linhe Ge",
+      "Shouren Zhong"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Vehicular Technology",
+    "category": "planning-control",
+    "tags": [
+      "Trajectory Planning",
+      "Coupled Vehicle Limits"
+    ],
+    "doi": "10.1109/tvt.2024.3367125",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "把纵向与横向车辆运动的耦合极限加入轨迹规划，在可执行性约束下平衡通行效率与安全。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tvt.2024.3367125",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tvt.2024.3367125"
+      }
+    ],
+    "survey_reference": [
+      48
+    ]
+  },
+  {
+    "id": "doi-10-19721-j-cnki-1001-7372-2025-10-030",
+    "title": "考虑胎路附着极限的智能汽车双层路径规划",
+    "authors": [
+      "叶佳",
+      "陈浩",
+      "张志飞",
+      "谭侃伦",
+      "夏小均",
+      "杨励"
+    ],
+    "year": 2025,
+    "venue": "中国公路学报",
+    "category": "planning-control",
+    "tags": [
+      "Tire–Road Interaction",
+      "Path Planning"
+    ],
+    "doi": "10.19721/j.cnki.1001-7372.2025.10.030",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "设计考虑胎路附着极限的双层路径规划，使规划路径适应路面附着约束。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://zgglxb.chd.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=5206",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://zgglxb.chd.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=5206"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.19721/j.cnki.1001-7372.2025.10.030"
+      }
+    ],
+    "survey_reference": [
+      49
+    ]
+  },
+  {
+    "id": "arxiv-2309-12289",
+    "title": "Real-Time Capable Decision Making for Autonomous Driving Using Reachable Sets",
+    "authors": [
+      "Niklas Kochdumper",
+      "Stanley Bak"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "category": "planning-control",
+    "tags": [
+      "Reachability",
+      "Safety"
+    ],
+    "doi": null,
+    "arxiv_id": "2309.12289",
+    "kind": "paper",
+    "summary_zh": "使用车辆行驶的可达集分析候选行为，在自动驾驶决策中兼顾实时求解与安全验证。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://arxiv.org/abs/2309.12289",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://arxiv.org/abs/2309.12289"
+      }
+    ],
+    "survey_reference": [
+      50
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-conengprac-2024-105932",
+    "title": "Safe motion planner for autonomous driving based on LPV MPC and reachability analysis",
+    "authors": [
+      "Álvaro Carrizosa-Rendón",
+      "Vicenç Puig",
+      "Fatiha Nejjari"
+    ],
+    "year": 2024,
+    "venue": "Control Engineering Practice",
+    "category": "planning-control",
+    "tags": [
+      "MPC",
+      "Reachability"
+    ],
+    "doi": "10.1016/j.conengprac.2024.105932",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "将线性参数变化模型预测控制与可达性分析相结合，规划自动驾驶车辆的安全运动。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.conengprac.2024.105932",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1016/j.conengprac.2024.105932"
+      }
+    ],
+    "survey_reference": [
+      51
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-conengprac-2026-107265",
+    "title": "Integrated safety-critical motion planning and control strategy for emergency lane changes of autonomous vehicles",
+    "authors": [
+      "Haonan Ding",
+      "Guodong Yin",
+      "Shuo Bai",
+      "Weihua Wang",
+      "Jingyu Hu",
+      "Mingzhuo Zhao",
+      "Weichao Zhuang"
+    ],
+    "year": 2027,
+    "venue": "Control Engineering Practice",
+    "category": "planning-control",
+    "tags": [
+      "Safety-Critical Control",
+      "Emergency Lane Change"
+    ],
+    "doi": "10.1016/j.conengprac.2026.107265",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "面向紧急换道，将带稳态转向约束的轨迹生成与高相对阶控制障碍函数驱动的模型预测控制联动，并通过仿真和实车验证。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0967066126005083",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0967066126005083"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1016/j.conengprac.2026.107265"
+      }
+    ],
+    "verification_notes": [
+      "出版商已在 2026 年在线发布，正式卷期为 2027 年 1 月。"
+    ],
+    "survey_reference": [
+      52
+    ]
+  },
+  {
+    "id": "doi-10-1109-icra57147-2024-10610848",
+    "title": "Adaptive Planning and Control with Time-Varying Tire Models for Autonomous Racing Using Extreme Learning Machine",
+    "authors": [
+      "Dvij Kalaria",
+      "Qin Lin",
+      "John M. Dolan"
+    ],
+    "year": 2024,
+    "venue": "ICRA",
+    "category": "planning-control",
+    "tags": [
+      "Autonomous Racing",
+      "Tire Model",
+      "Adaptive Control"
+    ],
+    "doi": "10.1109/icra57147.2024.10610848",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "以极限学习机更新时变轮胎模型，并将其纳入自动驾驶赛车的自适应规划和控制。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/icra57147.2024.10610848",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/icra57147.2024.10610848"
+      }
+    ],
+    "survey_reference": [
+      53
+    ]
+  },
+  {
+    "id": "doi-10-1080-00423114-2023-2219791",
+    "title": "Friction-adaptive stochastic nonlinear model predictive control for autonomous vehicles",
+    "authors": [
+      "Sean Vaskov",
+      "Rien Quirynen",
+      "Marcel Menner",
+      "Karl Berntorp"
+    ],
+    "year": 2024,
+    "venue": "Vehicle System Dynamics",
+    "category": "planning-control",
+    "tags": [
+      "Stochastic MPC",
+      "Road Friction"
+    ],
+    "doi": "10.1080/00423114.2023.2219791",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "在随机非线性模型预测控制中考虑道路摩擦不确定性，实现随附着条件变化的车辆运动控制。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1080/00423114.2023.2219791",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1080/00423114.2023.2219791"
+      }
+    ],
+    "survey_reference": [
+      54
+    ]
+  },
+  {
+    "id": "arxiv-2610-18167",
+    "title": "Beyond Planning: Differentiable Control-in-the-loop End-to-End Autonomous Driving",
+    "authors": [
+      "Zhidong Wang",
+      "Zirui Li",
+      "Zitong Shan",
+      "Zhiqi Mao",
+      "Qihang Huang",
+      "Zhan Chen",
+      "Jingsong Liang",
+      "Han Yu",
+      "Chen Lv"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "planning-control",
+    "tags": [
+      "Differentiable Control",
+      "End-to-End"
+    ],
+    "doi": "10.48550/arXiv.2610.18167",
+    "arxiv_id": "2610.18167",
+    "kind": "paper",
+    "summary_zh": "将可微分控制器嵌入端到端驾驶训练环路，使训练过程考虑下游控制器执行规划轨迹时的车辆响应。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.48550/arXiv.2610.18167",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.48550/arXiv.2610.18167"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2610.18167"
+      }
+    ],
+    "survey_reference": [
+      55
+    ]
+  },
+  {
+    "id": "doi-10-19562-j-chinasae-qcgc-2024-10-006",
+    "title": "基于自主漂移的自动驾驶车辆极限工况轨迹规划与控制",
+    "authors": [
+      "卢少波",
+      "代灵峰",
+      "王晨辉",
+      "刘丙军",
+      "褚志刚",
+      "谢文科"
+    ],
+    "year": 2024,
+    "venue": "汽车工程",
+    "category": "planning-control",
+    "tags": [
+      "Autonomous Drifting",
+      "NMPC"
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.10.006",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "用神经网络描述轮胎动力学，结合侧偏角与横摆角速度稳定边界，通过非线性模型预测控制规划并跟踪极限工况下的自主漂移轨迹。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154033079254508380",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://castjournals.cast.org.cn/joweb/qcygc/CN/1154033079254508380"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.19562/j.chinasae.qcgc.2024.10.006"
+      }
+    ],
+    "survey_reference": [
+      56
+    ]
+  },
+  {
+    "id": "doi-10-3390-act15090456",
+    "title": "Coordinated Steering and Driving Actuation for Autonomous Vehicle Drifting Using Physics-Guided SCvx NMPC",
+    "authors": [
+      "Yurun Gan",
+      "Jianuo Zhang",
+      "Jianwei Zhang",
+      "Haitao Ding"
+    ],
+    "year": 2026,
+    "venue": "Actuators",
+    "category": "planning-control",
+    "tags": [
+      "Autonomous Drifting",
+      "NMPC"
+    ],
+    "doi": "10.3390/act15090456",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "使用物理引导的逐次凸化非线性预测控制协调转向与驱动执行器，实现自动驾驶车辆的漂移运动。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.3390/act15090456",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.3390/act15090456"
+      }
+    ],
+    "survey_reference": [
+      57
+    ]
+  },
+  {
+    "id": "doi-10-1186-s10033-025-01187-w",
+    "title": "Predictive Ecological Cooperative Control of Electric Vehicles Platoon on Hilly Roads",
+    "authors": [
+      "Bingbing Li",
+      "Weichao Zhuang",
+      "Boli Chen",
+      "Hao Zhang",
+      "Sheng Yu",
+      "Jianrun Zhang",
+      "Guodong Yin"
+    ],
+    "year": 2025,
+    "venue": "Chinese Journal of Mechanical Engineering",
+    "category": "planning-control",
+    "tags": [
+      "Predictive Control",
+      "Electric Vehicle Platoon"
+    ],
+    "doi": "10.1186/s10033-025-01187-w",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "利用坡度预览对电动车队进行预测式协同控制，在车间协同约束下优化坡道路段能耗。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1186/s10033-025-01187-w",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1186/s10033-025-01187-w"
+      }
+    ],
+    "survey_reference": [
+      58
+    ]
+  },
+  {
+    "id": "doi-10-1109-cvpr-2012-6248074",
+    "title": "Are we ready for autonomous driving? The KITTI vision benchmark suite",
+    "authors": [
+      "A. Geiger",
+      "P. Lenz",
+      "R. Urtasun"
+    ],
+    "year": 2012,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark"
+    ],
+    "doi": "10.1109/cvpr.2012.6248074",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "提供基于实车采集的视觉和激光雷达数据及标准化评测任务，为自动驾驶视觉算法提供公开基准。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://publikationen.bibliothek.kit.edu/en/1000034452",
+      "code": null,
+      "project": null,
+      "dataset": "https://www.cvlibs.net/datasets/kitti/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://publikationen.bibliothek.kit.edu/en/1000034452"
+      },
+      {
+        "label": "官方数据获取页",
+        "url": "https://www.cvlibs.net/datasets/kitti/"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/cvpr.2012.6248074"
+      }
+    ],
+    "survey_reference": [
+      59
+    ]
+  },
+  {
+    "id": "arxiv-1903-11027",
+    "title": "nuScenes: A Multimodal Dataset for Autonomous Driving",
+    "authors": [
+      "Holger Caesar",
+      "Varun Bankiti",
+      "Alex H. Lang",
+      "Sourabh Vora",
+      "Venice Erin Liong",
+      "Qiang Xu",
+      "Anush Krishnan",
+      "Yu Pan",
+      "Giancarlo Baldan",
+      "Oscar Beijbom"
+    ],
+    "year": 2020,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Multimodal Perception"
+    ],
+    "doi": null,
+    "arxiv_id": "1903.11027",
+    "kind": "proceedings",
+    "summary_zh": "提供包含相机、雷达和激光雷达的多模态实车数据和三维标注，用于自动驾驶检测与跟踪评测。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content_CVPR_2020/html/Caesar_nuScenes_A_Multimodal_Dataset_for_Autonomous_Driving_CVPR_2020_paper.html",
+      "code": "https://github.com/nutonomy/nuscenes-devkit",
+      "project": null,
+      "dataset": "https://www.nuscenes.org/nuscenes"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://openaccess.thecvf.com/content_CVPR_2020/html/Caesar_nuScenes_A_Multimodal_Dataset_for_Autonomous_Driving_CVPR_2020_paper.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/nutonomy/nuscenes-devkit"
+      },
+      {
+        "label": "官方数据获取页",
+        "url": "https://www.nuscenes.org/nuscenes"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/1903.11027"
+      }
+    ],
+    "survey_reference": [
+      60
+    ]
+  },
+  {
+    "id": "doi-10-1109-itsc60802-2025-11423194",
+    "title": "OpenLKA: An Open Dataset of Lane Keeping Assist from Production Vehicles Under Real-World Driving Conditions",
+    "authors": [
+      "Yuhang Wang",
+      "Abdulaziz Alhuraish",
+      "Shengming Yuan",
+      "Hao Zhou"
+    ],
+    "year": 2025,
+    "venue": "ITSC",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Lane Keeping"
+    ],
+    "doi": "10.1109/itsc60802.2025.11423194",
+    "arxiv_id": "2505.09092",
+    "kind": "proceedings",
+    "summary_zh": "从量产车真实道路运行中采集车道保持辅助数据，支持对车道保持行为和系统性能的分析。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/itsc60802.2025.11423194",
+      "code": "https://github.com/OpenLKA/OpenLKA",
+      "project": "https://wangyuhang-cmd.github.io/openlka/",
+      "dataset": "https://openlka.github.io/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/itsc60802.2025.11423194"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/OpenLKA/OpenLKA"
+      },
+      {
+        "label": "官方数据获取页",
+        "url": "https://openlka.github.io/"
+      },
+      {
+        "label": "作者提供的 arXiv 预印本",
+        "url": "https://arxiv.org/abs/2505.09092"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://wangyuhang-cmd.github.io/openlka/"
+      }
+    ],
+    "survey_reference": [
+      61
+    ]
+  },
+  {
+    "id": "arxiv-2403-04133",
+    "title": "Towards learning-based planning: The nuPlan benchmark for real-world autonomous driving",
+    "authors": [
+      "Napat Karnchanachari",
+      "Dimitris Geromichalos",
+      "Kok Seang Tan",
+      "Nanxiang Li",
+      "Christopher Eriksen",
+      "Shakiba Yaghoubi",
+      "Noushin Mehdipour",
+      "Gianmarco Bernasconi",
+      "Whye Kit Fong",
+      "Yiluan Guo",
+      "Holger Caesar"
+    ],
+    "year": 2024,
+    "venue": "ICRA",
+    "category": "datasets-simulation",
+    "tags": [
+      "Benchmark",
+      "Closed-Loop Evaluation"
+    ],
+    "doi": "10.1109/icra57147.2024.10610077",
+    "arxiv_id": "2403.04133",
+    "kind": "proceedings",
+    "summary_zh": "基于真实驾驶日志构建学习式运动规划基准，提供闭环评测与规划性能指标。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/icra57147.2024.10610077",
+      "code": "https://github.com/motional/nuplan-devkit",
+      "project": null,
+      "dataset": "https://www.nuscenes.org/nuplan"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/icra57147.2024.10610077"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/motional/nuplan-devkit"
+      },
+      {
+        "label": "官方数据获取页",
+        "url": "https://www.nuscenes.org/nuplan"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2403.04133"
+      }
+    ],
+    "survey_reference": [
+      62
+    ]
+  },
+  {
+    "id": "doi-10-1038-s41597-024-03261-9",
+    "title": "A road surface reconstruction dataset for autonomous driving",
+    "authors": [
+      "Tong Zhao",
+      "Yichen Xie",
+      "Mingyu Ding",
+      "Lei Yang",
+      "Masayoshi Tomizuka",
+      "Yintao Wei"
+    ],
+    "year": 2024,
+    "venue": "Scientific Data",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Road Surface Reconstruction"
+    ],
+    "doi": "10.1038/s41597-024-03261-9",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "提供面向道路表面重建的多模态、高精度数据，支持基于视觉或点云的路面几何研究。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://www.nature.com/articles/s41597-024-03261-9",
+      "code": "https://github.com/ztsrxh/RSRD_dev_toolkit",
+      "project": "https://thu-rsxd.com/rsrd/",
+      "dataset": "https://thu-rsxd.com/dxhdiefb/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://www.nature.com/articles/s41597-024-03261-9"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1038/s41597-024-03261-9"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://thu-rsxd.com/rsrd/"
+      },
+      {
+        "label": "官方数据下载入口",
+        "url": "https://thu-rsxd.com/dxhdiefb/"
+      },
+      {
+        "label": "作者提供的代码",
+        "url": "https://github.com/ztsrxh/RSRD_dev_toolkit"
+      }
+    ],
+    "survey_reference": [
+      63
+    ]
+  },
+  {
+    "id": "doi-10-1109-itsc-2018-8569938",
+    "title": "Microscopic Traffic Simulation using SUMO",
+    "authors": [
+      "Pablo Alvarez Lopez",
+      "Evamarie Wiessner",
+      "Michael Behrisch",
+      "Laura Bieker-Walz",
+      "Jakob Erdmann",
+      "Yun-Pang Flotterod",
+      "Robert Hilbrich",
+      "Leonhard Lucken",
+      "Johannes Rummel",
+      "Peter Wagner"
+    ],
+    "year": 2018,
+    "venue": "ITSC",
+    "category": "datasets-simulation",
+    "tags": [
+      "Traffic Simulation"
+    ],
+    "doi": "10.1109/itsc.2018.8569938",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "介绍 SUMO 的微观交通仿真方法与接口，用于构建交通网络和模拟交通参与者的运动。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/itsc.2018.8569938",
+      "code": "https://github.com/eclipse-sumo/sumo",
+      "project": "https://eclipse.dev/sumo/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/itsc.2018.8569938"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/eclipse-sumo/sumo"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://eclipse.dev/sumo/"
+      }
+    ],
+    "survey_reference": [
+      64
+    ]
+  },
+  {
+    "id": "arxiv-2109-12674",
+    "title": "MetaDrive: Composing Diverse Driving Scenarios for Generalizable Reinforcement Learning",
+    "authors": [
+      "Quanyi Li",
+      "Zhenghao Peng",
+      "Lan Feng",
+      "Qihang Zhang",
+      "Zhenghai Xue",
+      "Bolei Zhou"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "category": "datasets-simulation",
+    "tags": [
+      "Simulator",
+      "Generalization"
+    ],
+    "doi": "10.1109/tpami.2022.3190471",
+    "arxiv_id": "2109.12674",
+    "kind": "paper",
+    "summary_zh": "在 MetaDrive 中组合不同道路结构和交通情境，用可程序生成的场景评测强化学习驾驶策略的泛化能力。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tpami.2022.3190471",
+      "code": "https://github.com/metadriverse/metadrive",
+      "project": "https://metadrive-simulator.readthedocs.io/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tpami.2022.3190471"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/metadriverse/metadrive"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://metadrive-simulator.readthedocs.io/"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2109.12674"
+      }
+    ],
+    "survey_reference": [
+      66
+    ]
+  },
+  {
+    "id": "nvidia-getting-to-know-autonomous-vehicles",
+    "title": "Getting to Know Autonomous Vehicles",
+    "authors": [
+      "Katie Washabaugh"
+    ],
+    "year": 2022,
+    "venue": "NVIDIA Technical Blog",
+    "category": "surveys-foundations",
+    "tags": [
+      "Industry Resource",
+      "Foundations"
+    ],
+    "doi": "",
+    "arxiv_id": null,
+    "kind": "article",
+    "summary_zh": "面向工程读者介绍自动驾驶系统的数据训练、仿真测试、车载推理与实车数据回流流程。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://developer.nvidia.com/blog/getting-to-know-autonomous-vehicles/",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://developer.nvidia.com/blog/getting-to-know-autonomous-vehicles/"
+      }
+    ],
+    "verification_notes": [
+      "NVIDIA 的公开行业技术文章，作者署名为 Katie Washabaugh。"
+    ],
+    "survey_reference": [
+      67
+    ]
+  },
+  {
+    "id": "arxiv-2311-15260",
+    "title": "NeuRAD: Neural Rendering for Autonomous Driving",
+    "authors": [
+      "Adam Tonderski",
+      "Carl Lindström",
+      "Georg Hess",
+      "William Ljungbergh",
+      "Lennart Svensson",
+      "Christoffer Petersson"
+    ],
+    "year": 2024,
+    "venue": "CVPR",
+    "category": "world-model",
+    "tags": [
+      "Neural Rendering",
+      "Sensor Simulation"
+    ],
+    "doi": null,
+    "arxiv_id": "2311.15260",
+    "kind": "proceedings",
+    "summary_zh": "面向驾驶回放与仿真，利用神经渲染重建车辆和街景，支持摄像头与激光雷达传感器数据生成。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Tonderski_NeuRAD_Neural_Rendering_for_Autonomous_Driving_CVPR_2024_paper.html",
+      "code": "https://github.com/georghess/neurad-studio",
+      "project": "https://research.zenseact.com/publications/neurad/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Tonderski_NeuRAD_Neural_Rendering_for_Autonomous_Driving_CVPR_2024_paper.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/georghess/neurad-studio"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://research.zenseact.com/publications/neurad/"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2311.15260"
+      }
+    ],
+    "survey_reference": [
+      68
+    ]
+  },
+  {
+    "id": "doi-10-3390-electronics14030600",
+    "title": "Testing and Verification of Connected and Autonomous Vehicles: A Review",
+    "authors": [
+      "Hayleyesus Alemayehu",
+      "Arman Sargolzaei"
+    ],
+    "year": 2025,
+    "venue": "Electronics",
+    "category": "surveys-foundations",
+    "tags": [
+      "Survey",
+      "Verification"
+    ],
+    "doi": "10.3390/electronics14030600",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "综述网联自动驾驶系统的测试和验证方法，包括仿真、封闭测试与道路评估。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.3390/electronics14030600",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.3390/electronics14030600"
+      }
+    ],
+    "survey_reference": [
+      69
+    ]
+  },
+  {
+    "id": "doi-10-19818-j-cnki-1671-1637-2023-06-001",
+    "title": "自动驾驶测试公共服务平台建设与思考",
+    "authors": [
+      "王之中",
+      "田野",
+      "孙剑",
+      "黄䶮",
+      "余荣杰"
+    ],
+    "year": 2023,
+    "venue": "交通运输工程学报",
+    "category": "datasets-simulation",
+    "tags": [
+      "Evaluation Platforms",
+      "Public Testing"
+    ],
+    "doi": "10.19818/j.cnki.1671-1637.2023.06.001",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "分析自动驾驶测试公共服务平台的功能与建设经验，讨论平台如何支持测试资源组织和评价。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://transport.chd.edu.cn/article/doi/10.19818/j.cnki.1671-1637.2023.06.001",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://transport.chd.edu.cn/article/doi/10.19818/j.cnki.1671-1637.2023.06.001"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.19818/j.cnki.1671-1637.2023.06.001"
+      }
+    ],
+    "title_aliases": [
+      "Construction and rethinking on public service platform for autonomous driving test"
+    ],
+    "verification_notes": [
+      "期刊原文为中文，英文引文题名作为别名保留。"
+    ],
+    "survey_reference": [
+      70
+    ]
+  },
+  {
+    "id": "doi-10-1109-access-2025-3572358",
+    "title": "Sto-CAV: A Distributed Simulation Platform for Connected and Automated Vehicles Running With Heterogeneous Technologies and Devices in the Loop",
+    "authors": [
+      "Barbara M. Masini",
+      "Mirko Mirabella",
+      "Leonardo Donnini",
+      "Muhammad Ali Umair",
+      "Marco Meucci",
+      "Mauro Aresti",
+      "Jacopo Catani"
+    ],
+    "year": 2025,
+    "venue": "IEEE Access",
+    "category": "datasets-simulation",
+    "tags": [
+      "Distributed Simulation",
+      "Device-in-the-Loop"
+    ],
+    "doi": "10.1109/access.2025.3572358",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "提供分布式网联自动驾驶仿真平台，通过将异构仿真工具和实物设备接入同一测试闭环开展验证。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/access.2025.3572358",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/access.2025.3572358"
+      }
+    ],
+    "survey_reference": [
+      71
+    ]
+  },
+  {
+    "id": "doi-10-1109-access-2024-3492162",
+    "title": "AD-VILS: Implementation and Reliability Validation of Vehicle-in-the-Loop Simulation Platform for Evaluating Autonomous Driving Systems",
+    "authors": [
+      "Taeyoung Oh",
+      "Yunchul Ha",
+      "Dayeon Yoo",
+      "Jinwoo Yoo"
+    ],
+    "year": 2024,
+    "venue": "IEEE Access",
+    "category": "datasets-simulation",
+    "tags": [
+      "Vehicle-in-the-Loop",
+      "Verification"
+    ],
+    "doi": "10.1109/access.2024.3492162",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "构建面向高阶驾驶功能的车辆在环仿真平台，验证平台评估自动驾驶系统的可靠性。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/access.2024.3492162",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/access.2024.3492162"
+      }
+    ],
+    "survey_reference": [
+      72
+    ]
+  },
+  {
+    "id": "doi-10-1016-j-commtr-2025-100216",
+    "title": "Can combined virtual-real testing speed up autonomous vehicle testing? Findings from AEB field experiments",
+    "authors": [
+      "Meng Zhang",
+      "Jiatong Xu",
+      "Ying Gao",
+      "Dandan Shen",
+      "Zhigang Xu"
+    ],
+    "year": 2025,
+    "venue": "Communications in Transportation Research",
+    "category": "datasets-simulation",
+    "tags": [
+      "Virtual-Real Testing",
+      "Emergency Braking"
+    ],
+    "doi": "10.1016/j.commtr.2025.100216",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "结合虚拟与实地测试设计自动紧急制动试验，评估混合测试对测试效率的影响。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1016/j.commtr.2025.100216",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1016/j.commtr.2025.100216"
+      }
+    ],
+    "survey_reference": [
+      73
+    ]
+  },
+  {
+    "id": "arxiv-2312-12675",
+    "title": "Comparison of Waymo rider-only crash data to human benchmarks at 7.1 million miles",
+    "authors": [
+      "Kristofer D. Kusano",
+      "John M. Scanlon",
+      "Yin-Hsiu Chen",
+      "Timothy L. McMurry",
+      "Ruoshu Chen",
+      "Tilia Gode",
+      "Trent Victor"
+    ],
+    "year": 2024,
+    "venue": "Traffic Injury Prevention",
+    "category": "datasets-simulation",
+    "tags": [
+      "Safety Evaluation",
+      "Crash Benchmark"
+    ],
+    "doi": "10.1080/15389588.2024.2380786",
+    "arxiv_id": "2312.12675",
+    "kind": "paper",
+    "summary_zh": "以 710 万英里的 Waymo 无安全员运行数据为样本，比较自动驾驶车辆和人类驾驶基准的碰撞率。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1080/15389588.2024.2380786",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1080/15389588.2024.2380786"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2312.12675"
+      }
+    ],
+    "survey_reference": [
+      74
+    ]
+  },
+  {
+    "id": "doi-10-1109-tmech-2026-3735941",
+    "title": "MPC-Guided Policy Learning for Real-Time Integrated Longitudinal–Lateral–Vertical Vehicle Motion Control",
+    "authors": [
+      "Wentong Shi",
+      "Yucheng Liu",
+      "Hongqing Chu",
+      "Qinglong Wang",
+      "Ying Li",
+      "Wentao Luo",
+      "Xiabing Li",
+      "Yuhang Gai",
+      "Bingzhao Gao"
+    ],
+    "year": 2026,
+    "venue": "IEEE/ASME Transactions on Mechatronics",
+    "category": "planning-control",
+    "tags": [
+      "MPC",
+      "Motion Control"
+    ],
+    "doi": "10.1109/tmech.2026.3735941",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "利用模型预测控制指导策略学习，支持车辆纵向、横向和垂向运动的实时一体化控制。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tmech.2026.3735941",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tmech.2026.3735941"
+      }
+    ],
+    "survey_reference": [
+      76
+    ]
+  },
+  {
+    "id": "doi-10-1109-cvpr52733-2024-01392",
+    "title": "AIDE: An Automatic Data Engine for Object Detection in Autonomous Driving",
+    "authors": [
+      "Mingfu Liang",
+      "Jong-Chyi Su",
+      "Samuel Schulter",
+      "Sparsh Garg",
+      "Shiyu Zhao",
+      "Ying Wu",
+      "Manmohan Chandraker"
+    ],
+    "year": 2024,
+    "venue": "CVPR",
+    "category": "adaptation",
+    "tags": [
+      "Data-Centric Learning",
+      "Object Detection"
+    ],
+    "doi": "10.1109/cvpr52733.2024.01392",
+    "arxiv_id": "2403.17373",
+    "kind": "proceedings",
+    "summary_zh": "构建服务于自动驾驶目标检测的自动化数据引擎，以数据采集和利用流程改进检测模型。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Liang_AIDE_An_Automatic_Data_Engine_for_Object_Detection_in_Autonomous_CVPR_2024_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liang_AIDE_An_Automatic_Data_Engine_for_Object_Detection_in_Autonomous_CVPR_2024_paper.html"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/cvpr52733.2024.01392"
+      },
+      {
+        "label": "作者提供的 arXiv 预印本",
+        "url": "https://arxiv.org/abs/2403.17373"
+      }
+    ],
+    "survey_reference": [
+      77
+    ]
+  },
+  {
+    "id": "doi-10-1109-tits-2024-3524609",
+    "title": "Human-Guided Continual Learning for Personalized Decision-Making of Autonomous Driving",
+    "authors": [
+      "Haohan Yang",
+      "Yanxin Zhou",
+      "Jingda Wu",
+      "Haochen Liu",
+      "Lie Yang",
+      "Chen Lv"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "category": "adaptation",
+    "tags": [
+      "Continual Learning",
+      "Human-in-the-Loop"
+    ],
+    "doi": "10.1109/tits.2024.3524609",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "根据人类接管示范持续更新驾驶决策策略，并以优先经验记忆和弹性权重巩固保留已习得的驾驶能力。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tits.2024.3524609",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tits.2024.3524609"
+      }
+    ],
+    "survey_reference": [
+      79
+    ]
+  },
+  {
+    "id": "arxiv-2401-12761",
+    "title": "MUSES: The Multi-sensor Semantic Perception Dataset for Driving Under Uncertainty",
+    "authors": [
+      "Tim Brödermann",
+      "David Bruggemann",
+      "Christos Sakaridis",
+      "Kevin Ta",
+      "Odysseas Liagouris",
+      "Jason Corkill",
+      "Luc Van Gool"
+    ],
+    "year": 2025,
+    "venue": "ECCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Multimodal Perception"
+    ],
+    "doi": "10.1007/978-3-031-73202-7_2",
+    "arxiv_id": "2401.12761",
+    "kind": "proceedings",
+    "summary_zh": "提供带语义标注的多传感器数据集，用于评测恶劣天气及传感器不确定性下的驾驶感知。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7626_ECCV_2024_paper.php",
+      "code": "https://github.com/timbroed/MUSES",
+      "project": null,
+      "dataset": "https://muses.ethz.ch/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7626_ECCV_2024_paper.php"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/timbroed/MUSES"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1007/978-3-031-73202-7_2"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2401.12761"
+      },
+      {
+        "label": "官方数据下载入口",
+        "url": "https://muses.ethz.ch/"
+      }
+    ],
+    "verification_notes": [
+      "ECCV 2024 会议论文，Springer 论文集元数据显示出版于 2025 年。"
+    ],
+    "survey_reference": [
+      80
+    ]
+  },
+  {
+    "id": "doi-10-1109-tits-2025-3593298",
+    "title": "MIPD: A Multi-Sensory Interactive Perception Dataset for Embodied Intelligent Driving",
+    "authors": [
+      "Zhiwei Li",
+      "Tingzhen Zhang",
+      "Meihua Zhou",
+      "Dandan Tang",
+      "Pengwei Zhang",
+      "Wenzhuo Liu",
+      "Qiaoning Yang",
+      "Tianyu Shen",
+      "Kunfeng Wang",
+      "Huaping Liu"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Embodied AI"
+    ],
+    "doi": "10.1109/tits.2025.3593298",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "建立面向具身智能驾驶的多感官交互感知数据集，为研究车辆与真实环境的交互提供观测。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://doi.org/10.1109/tits.2025.3593298",
+      "code": null,
+      "project": null,
+      "dataset": "https://github.com/BUCT-IUSRC/Dataset__MIPD"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://doi.org/10.1109/tits.2025.3593298"
+      },
+      {
+        "label": "官方数据下载入口",
+        "url": "https://github.com/BUCT-IUSRC/Dataset__MIPD"
+      }
+    ],
+    "survey_reference": [
+      81
+    ]
+  },
+  {
+    "id": "doi-10-1109-mits-2024-3378114",
+    "title": "Interaction of Autonomous and Manually Controlled Vehicles Multiscenario Vehicle Interaction Dataset",
+    "authors": [
+      "Novel Certad",
+      "Enrico del Re",
+      "Helena Korndörfer",
+      "Gregory Schröder",
+      "Walter Morales-Alvarez",
+      "Sebastian Tschernuth",
+      "Delgermaa Gankhuyag",
+      "Luigi del Re",
+      "Cristina Olaverri-Monreal"
+    ],
+    "year": 2024,
+    "venue": "IEEE Intelligent Transportation Systems Magazine",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Traffic Interaction"
+    ],
+    "doi": "10.1109/mits.2024.3378114",
+    "arxiv_id": null,
+    "kind": "paper",
+    "summary_zh": "提供自动驾驶车辆与人工驾驶车辆在多个场景中的交互数据，用于分析混合交通行为。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://research.jku.at/en/publications/interaction-of-autonomous-and-manually-controlled-vehicles-multis/",
+      "code": null,
+      "project": "https://www.jku.at/intelligent-transport-systems/forschung/gefoerderte-forschungsprojekte/iamcv/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://research.jku.at/en/publications/interaction-of-autonomous-and-manually-controlled-vehicles-multis/"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://www.jku.at/intelligent-transport-systems/forschung/gefoerderte-forschungsprojekte/iamcv/"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1109/mits.2024.3378114"
+      }
+    ],
+    "survey_reference": [
+      82
+    ]
+  },
+  {
+    "id": "highwayenv",
+    "title": "An Environment for Autonomous Driving Decision-Making",
+    "authors": [
+      "Edouard Leurent"
+    ],
+    "year": 2018,
+    "venue": "HighwayEnv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Simulator",
+      "Reinforcement Learning"
+    ],
+    "doi": "",
+    "arxiv_id": null,
+    "kind": "software",
+    "summary_zh": "提供可配置的高速公路、匝道等驾驶环境，用于训练和比较自动驾驶战术决策算法。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://github.com/Farama-Foundation/HighwayEnv",
+      "code": "https://github.com/Farama-Foundation/HighwayEnv",
+      "project": "https://highway-env.farama.org/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://github.com/Farama-Foundation/HighwayEnv"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://highway-env.farama.org/"
+      }
+    ],
+    "verification_notes": [
+      "按 HighwayEnv 项目给出的软件引用信息记录。"
+    ],
+    "survey_reference": [
+      83
+    ]
+  },
+  {
+    "id": "arxiv-2409-05863",
+    "title": "Promptable Closed-loop Traffic Simulation",
+    "authors": [
+      "Shuhan Tan",
+      "Boris Ivanovic",
+      "Yuxiao Chen",
+      "Boyi Li",
+      "Xinshuo Weng",
+      "Yulong Cao",
+      "Philipp Kraehenbuehl",
+      "Marco Pavone"
+    ],
+    "year": 2025,
+    "venue": "CoRL",
+    "category": "datasets-simulation",
+    "tags": [
+      "Closed-Loop Simulation",
+      "Promptable Traffic",
+      "Dataset"
+    ],
+    "doi": null,
+    "arxiv_id": "2409.05863",
+    "kind": "proceedings",
+    "summary_zh": "提出 ProSim 闭环交通仿真，使用文本、数值或类别提示控制交通参与者行为，并通过多智能体交互生成轨迹。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v270/tan25a.html",
+      "code": "https://github.com/Ariostgx/ProSim",
+      "project": "https://ariostgx.github.io/ProSim/"
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://proceedings.mlr.press/v270/tan25a.html"
+      },
+      {
+        "label": "官方代码",
+        "url": "https://github.com/Ariostgx/ProSim"
+      },
+      {
+        "label": "官方项目页",
+        "url": "https://ariostgx.github.io/ProSim/"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2409.05863"
+      }
+    ],
+    "survey_reference": [
+      85
+    ]
+  },
+  {
+    "id": "doi-10-1007-978-3-031-70392-8-112",
+    "title": "Testing Urban Interaction Scenarios Between Automated Vehicles and Vulnerable Road Users Using a Vehicle-in-The-Loop Test Bench and a Motion Laboratory",
+    "authors": [
+      "Michael Kaiser",
+      "Lisa Marie Otto",
+      "Steffen Müller",
+      "André Hartwecker",
+      "Christian Schyr"
+    ],
+    "year": 2024,
+    "venue": "AVEC",
+    "category": "datasets-simulation",
+    "tags": [
+      "Vehicle-in-the-Loop",
+      "Vulnerable Road Users"
+    ],
+    "doi": "10.1007/978-3-031-70392-8_112",
+    "arxiv_id": null,
+    "kind": "proceedings",
+    "summary_zh": "将车辆在环试验台与运动实验室结合，评估自动驾驶车辆与行人等弱势道路使用者的城市交互。",
+    "added_at": "2026-12-09",
+    "verified_at": "2026-12-09",
+    "links": {
+      "paper": "https://link.springer.com/chapter/10.1007/978-3-031-70392-8_112",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "正式论文或原始资料",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-70392-8_112"
+      },
+      {
+        "label": "DOI 注册或期刊记录",
+        "url": "https://doi.org/10.1007/978-3-031-70392-8_112"
+      }
+    ],
+    "survey_reference": [
+      86
     ]
   }
 ]

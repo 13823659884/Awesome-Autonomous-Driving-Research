@@ -1,0 +1,432 @@
+[
+  {
+    "reference": 1,
+    "status": "added",
+    "record_id": "doi-10-1109-access-2020-2983149"
+  },
+  {
+    "reference": 2,
+    "status": "added",
+    "record_id": "arxiv-2212-10156"
+  },
+  {
+    "reference": 3,
+    "status": "added",
+    "record_id": "doi-10-1109-tpami-2024-3435937"
+  },
+  {
+    "reference": 4,
+    "status": "already_cataloged",
+    "record_id": "drivevlm"
+  },
+  {
+    "reference": 5,
+    "status": "already_cataloged",
+    "record_id": "drive-wm"
+  },
+  {
+    "reference": 6,
+    "status": "added",
+    "record_id": "doi-10-1109-tmech-2025-3574943"
+  },
+  {
+    "reference": 7,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2403-02622"
+  },
+  {
+    "reference": 8,
+    "status": "added",
+    "record_id": "doi-10-1109-tiv-2016-2578706"
+  },
+  {
+    "reference": 9,
+    "status": "added",
+    "record_id": "doi-10-1109-tits-2015-2498841"
+  },
+  {
+    "reference": 10,
+    "status": "added",
+    "record_id": "arxiv-2303-12077"
+  },
+  {
+    "reference": 11,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2406-03877"
+  },
+  {
+    "reference": 12,
+    "status": "added",
+    "record_id": "arxiv-2506-13757"
+  },
+  {
+    "reference": 13,
+    "status": "already_cataloged",
+    "record_id": "gaia-1"
+  },
+  {
+    "reference": 14,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2312-17655"
+  },
+  {
+    "reference": 15,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2407-05679"
+  },
+  {
+    "reference": 16,
+    "status": "already_cataloged",
+    "record_id": "occworld"
+  },
+  {
+    "reference": 17,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2607-11964"
+  },
+  {
+    "reference": 18,
+    "status": "added",
+    "record_id": "doi-10-1007-978-1-4614-1433-9"
+  },
+  {
+    "reference": 19,
+    "status": "added",
+    "record_id": "doi-10-31181-rme497"
+  },
+  {
+    "reference": 20,
+    "status": "added",
+    "record_id": "doi-10-1504-ijhvs-2024-136242"
+  },
+  {
+    "reference": 21,
+    "status": "added",
+    "record_id": "doi-10-1016-j-conengprac-2023-105742"
+  },
+  {
+    "reference": 22,
+    "status": "added",
+    "record_id": "doi-10-3389-fnbot-2024-1460255"
+  },
+  {
+    "reference": 23,
+    "status": "added",
+    "record_id": "arxiv-2312-04374"
+  },
+  {
+    "reference": 24,
+    "status": "added",
+    "record_id": "doi-10-3390-app14031036"
+  },
+  {
+    "reference": 25,
+    "status": "added",
+    "record_id": "doi-10-1109-iv64158-2025-11097574"
+  },
+  {
+    "reference": 26,
+    "status": "added",
+    "record_id": "doi-10-3969-j-issn-1004-132x-2022-22-004"
+  },
+  {
+    "reference": 27,
+    "status": "added",
+    "record_id": "doi-10-1038-s42254-021-00314-5"
+  },
+  {
+    "reference": 28,
+    "status": "added",
+    "record_id": "doi-10-1016-j-ymssp-2024-112249"
+  },
+  {
+    "reference": 29,
+    "status": "added",
+    "record_id": "arxiv-2403-11648"
+  },
+  {
+    "reference": 30,
+    "status": "added",
+    "record_id": "doi-10-1007-s42154-024-00327-7"
+  },
+  {
+    "reference": 31,
+    "status": "added",
+    "record_id": "arxiv-2411-14691"
+  },
+  {
+    "reference": 32,
+    "status": "added",
+    "record_id": "doi-10-3390-act14090431"
+  },
+  {
+    "reference": 33,
+    "status": "added",
+    "record_id": "doi-10-19562-j-chinasae-qcgc-2024-12-018"
+  },
+  {
+    "reference": 34,
+    "status": "added",
+    "record_id": "doi-10-19562-j-chinasae-qcgc-2024-10-011"
+  },
+  {
+    "reference": 35,
+    "status": "added",
+    "record_id": "doi-10-1109-iros55552-2023-10341350"
+  },
+  {
+    "reference": 36,
+    "status": "added",
+    "record_id": "doi-10-1109-ojits-2023-3237977"
+  },
+  {
+    "reference": 37,
+    "status": "added",
+    "record_id": "arxiv-2409-15783"
+  },
+  {
+    "reference": 38,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2512-02417"
+  },
+  {
+    "reference": 39,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2603-07264"
+  },
+  {
+    "reference": 40,
+    "status": "added",
+    "record_id": "doi-10-1016-j-aei-2025-104274"
+  },
+  {
+    "reference": 41,
+    "status": "already_cataloged",
+    "record_id": "vista"
+  },
+  {
+    "reference": 42,
+    "status": "added",
+    "record_id": "arxiv-2510-11083"
+  },
+  {
+    "reference": 43,
+    "status": "already_cataloged",
+    "record_id": "world4drive"
+  },
+  {
+    "reference": 44,
+    "status": "added",
+    "record_id": "doi-10-3390-s25196163"
+  },
+  {
+    "reference": 45,
+    "status": "already_cataloged",
+    "record_id": "latent-cot-drive"
+  },
+  {
+    "reference": 46,
+    "status": "already_cataloged",
+    "record_id": "think2drive"
+  },
+  {
+    "reference": 47,
+    "status": "added",
+    "record_id": "doi-10-1177-09544070261463672"
+  },
+  {
+    "reference": 48,
+    "status": "added",
+    "record_id": "doi-10-1109-tvt-2024-3367125"
+  },
+  {
+    "reference": 49,
+    "status": "added",
+    "record_id": "doi-10-19721-j-cnki-1001-7372-2025-10-030"
+  },
+  {
+    "reference": 50,
+    "status": "added",
+    "record_id": "arxiv-2309-12289"
+  },
+  {
+    "reference": 51,
+    "status": "added",
+    "record_id": "doi-10-1016-j-conengprac-2024-105932"
+  },
+  {
+    "reference": 52,
+    "status": "added",
+    "record_id": "doi-10-1016-j-conengprac-2026-107265"
+  },
+  {
+    "reference": 53,
+    "status": "added",
+    "record_id": "doi-10-1109-icra57147-2024-10610848"
+  },
+  {
+    "reference": 54,
+    "status": "added",
+    "record_id": "doi-10-1080-00423114-2023-2219791"
+  },
+  {
+    "reference": 55,
+    "status": "added",
+    "record_id": "arxiv-2610-18167"
+  },
+  {
+    "reference": 56,
+    "status": "added",
+    "record_id": "doi-10-19562-j-chinasae-qcgc-2024-10-006"
+  },
+  {
+    "reference": 57,
+    "status": "added",
+    "record_id": "doi-10-3390-act15090456"
+  },
+  {
+    "reference": 58,
+    "status": "added",
+    "record_id": "doi-10-1186-s10033-025-01187-w"
+  },
+  {
+    "reference": 59,
+    "status": "added",
+    "record_id": "doi-10-1109-cvpr-2012-6248074"
+  },
+  {
+    "reference": 60,
+    "status": "added",
+    "record_id": "arxiv-1903-11027"
+  },
+  {
+    "reference": 61,
+    "status": "added",
+    "record_id": "doi-10-1109-itsc60802-2025-11423194"
+  },
+  {
+    "reference": 62,
+    "status": "added",
+    "record_id": "arxiv-2403-04133"
+  },
+  {
+    "reference": 63,
+    "status": "added",
+    "record_id": "doi-10-1038-s41597-024-03261-9"
+  },
+  {
+    "reference": 64,
+    "status": "added",
+    "record_id": "doi-10-1109-itsc-2018-8569938"
+  },
+  {
+    "reference": 65,
+    "status": "already_cataloged",
+    "record_id": "arxiv-1711-03938"
+  },
+  {
+    "reference": 66,
+    "status": "added",
+    "record_id": "arxiv-2109-12674"
+  },
+  {
+    "reference": 67,
+    "status": "added",
+    "record_id": "nvidia-getting-to-know-autonomous-vehicles"
+  },
+  {
+    "reference": 68,
+    "status": "added",
+    "record_id": "arxiv-2311-15260"
+  },
+  {
+    "reference": 69,
+    "status": "added",
+    "record_id": "doi-10-3390-electronics14030600"
+  },
+  {
+    "reference": 70,
+    "status": "added",
+    "record_id": "doi-10-19818-j-cnki-1671-1637-2023-06-001"
+  },
+  {
+    "reference": 71,
+    "status": "added",
+    "record_id": "doi-10-1109-access-2025-3572358"
+  },
+  {
+    "reference": 72,
+    "status": "added",
+    "record_id": "doi-10-1109-access-2024-3492162"
+  },
+  {
+    "reference": 73,
+    "status": "added",
+    "record_id": "doi-10-1016-j-commtr-2025-100216"
+  },
+  {
+    "reference": 74,
+    "status": "added",
+    "record_id": "arxiv-2312-12675"
+  },
+  {
+    "reference": 75,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2505-16394"
+  },
+  {
+    "reference": 76,
+    "status": "added",
+    "record_id": "doi-10-1109-tmech-2026-3735941"
+  },
+  {
+    "reference": 77,
+    "status": "added",
+    "record_id": "doi-10-1109-cvpr52733-2024-01392"
+  },
+  {
+    "reference": 78,
+    "status": "already_cataloged",
+    "record_id": "leapad"
+  },
+  {
+    "reference": 79,
+    "status": "added",
+    "record_id": "doi-10-1109-tits-2024-3524609"
+  },
+  {
+    "reference": 80,
+    "status": "added",
+    "record_id": "arxiv-2401-12761"
+  },
+  {
+    "reference": 81,
+    "status": "added",
+    "record_id": "doi-10-1109-tits-2025-3593298"
+  },
+  {
+    "reference": 82,
+    "status": "added",
+    "record_id": "doi-10-1109-mits-2024-3378114"
+  },
+  {
+    "reference": 83,
+    "status": "added",
+    "record_id": "highwayenv"
+  },
+  {
+    "reference": 84,
+    "status": "already_cataloged",
+    "record_id": "arxiv-2406-15349"
+  },
+  {
+    "reference": 85,
+    "status": "added",
+    "record_id": "arxiv-2409-05863"
+  },
+  {
+    "reference": 86,
+    "status": "added",
+    "record_id": "doi-10-1007-978-3-031-70392-8-112"
+  }
+]

@@ -24,7 +24,8 @@ DRIVING = re.compile(r"autonom(?:ous|y)|(?:self|end-to-end)[- ]driv|driv(?:ing|e
 PROCEEDINGS_DRIVING = re.compile(r"\b(?:driv(?:ing|er)|road scenes?|vehicl\w*|traffic)\b", re.I)
 METHOD = re.compile(r"world model|vision.language|language model|vl[am]|occupan|knowledge|"
                     r"reason|diffusion|planning|decision|simulation|generative|prediction|"
-                    r"predictive|end.to.end|simulator|lidar|retrieval|embodied|physical ai", re.I)
+                    r"predictive|end.to.end|simulator|lidar|retrieval|embodied|physical ai|"
+                    r"physics.informed|dynamics|friction|state estimation|adaptation|benchmark|dataset", re.I)
 
 
 def arxiv_from(*values):

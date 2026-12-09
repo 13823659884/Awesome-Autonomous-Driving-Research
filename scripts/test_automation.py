@@ -1,8 +1,10 @@
 from datetime import date
+import json
 import unittest
 from unittest.mock import patch
 
-from auto_update import plan_update
+from auto_update import plan_update, primary_for
+from catalog_topic import contextual_tags
 from library import PAPERS, read_json, taxonomy
 from render_readme import README, CARD, sync_readme
 from rule_screen import RuleScreen
@@ -26,7 +28,7 @@ class ScreeningTests(unittest.TestCase):
         abstract = ("Video world models can support interactive environments (e.g., autonomous driving or robotics). "
                     "We propose a world model to predict future video frames with explicit action conditioning. "
                     "We evaluate the approach on Rocket Science and ViZDoom with game-specific physics metrics.")
-        result = RuleScreen().assess(abstract, {"world-model", "knowledge-driven"})
+        result = RuleScreen().assess(abstract, {"world-model", "driving-paradigms"})
         self.assertEqual(result["status"], "driving_context_uncertain")
 
     def test_title_is_insufficient(self):
@@ -38,6 +40,32 @@ class ScreeningTests(unittest.TestCase):
         self.assertEqual(queue[0]["reason"], "insufficient_abstract")
         self.assertEqual(counts["new_pending"], 1)
         fetch.assert_not_called()
+
+    def test_physics_informed_learning_needs_an_explicit_learned_mechanism(self):
+        abstract = ("Variation in vehicle dynamics limits the predictive accuracy of a fixed model. "
+                    "We introduce a physics-informed neural network for vehicle dynamics prediction. "
+                    "The architecture embeds nonlinear equations of motion within the trainable model. "
+                    "We assess the resulting dynamics predictions across multiple road conditions.")
+        active = {category["id"] for category in taxonomy()}
+        self.assertEqual(RuleScreen().assess(abstract, active)["category"], "physics-informed")
+        tag = "Physics-Aware World Models"
+        self.assertIn(tag, contextual_tags("Kinematics-Aware World Models for Driving", "", []))
+        self.assertNotIn(tag, contextual_tags("Survey of Kinematics-Aware World Models", "", []))
+
+    def test_crossref_primary_checks_doi_and_registered_formal_version(self):
+        queried = {"source": "Crossref", "doi": "10.1234/drive"}
+        draft = {"title": "A Driving Study"}
+        item = {"title": [draft["title"]], "DOI": queried["doi"], "type": "journal-article",
+                "container-title": ["Test Journal"], "abstract": ABSTRACT,
+                "author": [{"given": "A", "family": "Reader"}], "published": {"date-parts": [[2026, 10]]}}
+        with patch("auto_update.http_read", return_value=json.dumps({"message": item}).encode()):
+            accepted, reason = primary_for(draft, [queried])
+        self.assertIsNone(reason)
+        self.assertTrue(accepted["primary"])
+        self.assertEqual(accepted["authors"], ["A Reader"])
+        item["DOI"] = "10.1234/wrong"
+        with patch("auto_update.http_read", return_value=json.dumps({"message": item}).encode()):
+            self.assertEqual(primary_for(draft, [queried]), (None, "primary_source_unverified"))
 
     def test_high_confidence_record_preserves_author_and_never_invents_links(self):
         row = fixture()
@@ -125,7 +153,7 @@ class MarkdownTests(unittest.TestCase):
         papers = read_json(PAPERS)
         known = papers[0]
         original = README.read_text(encoding="utf-8").replace(
-            f'<!-- /paper:{known["id"]} -->', f'  人工维护的补充说明\n<!-- /paper:{known["id"]} -->', 1)
+            f'  <!-- /paper:{known["id"]} -->', f'  人工维护的补充说明\n  <!-- /paper:{known["id"]} -->', 1)
         draft = {**known, "id":"synthetic-markdown-test", "title":"A separate research catalog example",
                  "year":date.today().year, "doi":None, "arxiv_id":None, "title_aliases":[],
                  "arxiv_aliases":[]}

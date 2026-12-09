@@ -1,16 +1,19 @@
 """Collect, screen and incrementally update the GitHub paper catalog."""
 import argparse
+import json
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 import re
 from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from xml.etree import ElementTree
 
 from classify_papers import Model
+from catalog_topic import PHYSICAL_DOMAIN, contextual_tags
 from deduplicate import identities, normalized
-from fetch_papers import http_read
-from library import (DATA, PAPERS, ROOT, catalog_lock, json_text, read_json,
+from fetch_papers import CROSSREF, http_read, parse_crossref
+from library import (DATA, DOI, PAPERS, ROOT, catalog_lock, json_text, read_json,
                      save_files, taxonomy, validate_paper, write_json)
 from parse_papers import candidate, group_records
 from render_readme import README, sync_readme
@@ -92,6 +95,21 @@ def primary_for(draft, source_records):
     )
     if formal:
         return formal[0], None
+    for row in source_records:
+        doi = row.get("doi") or ""
+        if row["source"] != "Crossref" or not DOI.fullmatch(doi) or doi.lower().startswith("10.48550/"):
+            continue
+        try:
+            work = json.loads(http_read(f"{CROSSREF}/{quote(doi, safe='/')}", interval=.5))["message"]
+            trusted = parse_crossref(json.dumps({"message": {"items": [work]}}))[0]
+        except SOURCE_ERRORS:
+            continue
+        valid_titles = {normalized(draft["title"]), *(normalized(t) for t in draft.get("title_aliases", []))}
+        if (trusted["doi"].casefold() == doi.casefold() and normalized(trusted["title"]) in valid_titles
+                and trusted.get("venue") and trusted.get("abstract")
+                and work.get("type") in {"journal-article", "proceedings-article"}
+                and not work.get("update-to")):
+            return {**trusted, "primary": True, "preprint": False}, None
     return get_arxiv({**draft, "_records": source_records})
 
 
@@ -109,6 +127,8 @@ def potential(item):
         return True
     abstract = item["abstract"] or ""
     title = item["paper"]["title"]
+    if PHYSICAL_DOMAIN.search(title):
+        return True
     return bool((PROCEEDINGS_DRIVING.search(abstract) or PROCEEDINGS_DRIVING.search(title)) and
                 (METHOD.search(abstract) or METHOD.search(title)))
 
@@ -156,7 +176,8 @@ def finalize(item, primary, assessment, proposal, today):
     draft.update({
         "id": slug, "title": primary["title"], "authors": primary["authors"],
         "year": int(year_string) if year_string.isdigit() else None, "venue": primary["venue"],
-        "category": (proposal or assessment)["category"], "tags": (proposal or assessment)["tags"],
+        "category": (proposal or assessment)["category"],
+        "tags": contextual_tags(primary["title"], primary.get("abstract") or "", (proposal or assessment)["tags"]),
         "summary_zh": (proposal or assessment)["summary_zh"], "summary_origin": "model" if proposal else "rules",
         "summary_source": primary["paper_url"], "arxiv_id": a_id, "arxiv_aliases": ids,
         "title_aliases": aliases, "doi": added_doi, "added_at": today, "verified_at": today,

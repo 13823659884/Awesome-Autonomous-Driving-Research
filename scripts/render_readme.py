@@ -5,10 +5,11 @@ import html
 import re
 from urllib.parse import quote
 
-from library import PAPERS, ROOT, catalog_lock, read_json, taxonomy, validate_library, write_text
+from library import DATA, PAPERS, ROOT, catalog_lock, read_json, taxonomy, validate_library, write_text
 
 README = ROOT / "README.md"
-CARD = re.compile(r"^<!-- paper:([a-z0-9-]+) -->\n.*?^<!-- /paper:\1 -->\n(?:\n)?", re.M | re.S)
+CARD_START = re.compile(r"^- [^\n]*<!-- paper:([a-z0-9-]+) -->\n", re.M)
+CARD = re.compile(CARD_START.pattern + r".*?^  <!-- /paper:\1 -->\n", re.M | re.S)
 YEAR = re.compile(r"^<!-- year:(\d{4}) -->\n", re.M)
 
 
@@ -38,17 +39,12 @@ def place(text, name, body):
 
 def paper_markdown(paper):
     links = [link(label, paper["links"][key]) for key, label in
-             (("paper", "Paper"), ("code", "Code"), ("project", "Project")) if paper["links"].get(key)]
-    venue = field(paper.get("venue") or "来源待核实")
-    tags = " · ".join(f"`{tag.replace(chr(96), '')}`" for tag in paper["tags"])
-    authors = " · ".join(field(author) for author in paper["authors"])
+             (("paper", "Paper"), ("code", "Code"), ("project", "Project"), ("dataset", "Data")) if paper["links"].get(key)]
+    venue = field(paper.get("venue") or "Venue unconfirmed")
     return (
-        f'<!-- paper:{paper["id"]} -->\n'
-        f'- **{field(paper["title"])}** · **{venue} {paper["year"]}** · {" · ".join(links)}  \n'
-        f'  {authors}  \n'
-        f'  {field(paper["summary_zh"])}  \n'
-        f'  {tags}\n'
-        f'<!-- /paper:{paper["id"]} -->\n\n'
+        f'- **{field(paper["title"])}** · *{venue}, {paper["year"]}* · {" · ".join(links)}'
+        f' <!-- paper:{paper["id"]} -->\n'
+        f'  <!-- /paper:{paper["id"]} -->\n'
     )
 
 
@@ -58,14 +54,16 @@ def insert(body, paper):
         year = int(marker[1])
         if year == paper["year"]:
             end = years[i + 1].start() if i + 1 < len(years) else len(body)
-            return body[:end] + paper_markdown(paper) + body[end:]
+            prefix = body[:end].rstrip("\n") + "\n"
+            return prefix + paper_markdown(paper) + body[len(prefix):]
         if year < paper["year"]:
             break
     else:
         marker = None
     position = marker.start() if marker else len(body)
-    header = f'<!-- year:{paper["year"]} -->\n\n### {paper["year"]}\n\n'
-    return body[:position] + header + paper_markdown(paper) + body[position:]
+    header = (f'<!-- year:{paper["year"]} -->\n\n'
+              f'<a name="{paper["category"]}-{paper["year"]}"></a>\n\n### {paper["year"]}\n\n')
+    return body[:position] + ("\n" if position else "") + header + paper_markdown(paper) + body[position:]
 
 
 def sync_readme(text, papers, categories, *, refresh=()):
@@ -81,7 +79,8 @@ def sync_readme(text, papers, categories, *, refresh=()):
     for category in active:
         name = f'category-{category["id"]}'
         info = f'category-info-{category["id"]}'
-        intro = (f'\n<a name="{name}"></a>\n\n## {field(category["name"])}\n\n'
+        legacy = '<a name="category-knowledge-driven"></a>\n' if category["id"] == "driving-paradigms" else ""
+        intro = (f'\n<a name="{name}"></a>\n{legacy}\n## {field(category["name"])}\n\n'
                  f'{field(category.get("description", ""))}\n\n')
         if f"<!-- {name}:start -->" not in catalog:
             catalog += (
@@ -98,7 +97,7 @@ def sync_readme(text, papers, categories, *, refresh=()):
                 raise ValueError(f"README contains duplicate paper: {pid}")
             previous_years = list(YEAR.finditer(body, 0, match.start()))
             existing[pid] = (category["id"], int(previous_years[-1][1]) if previous_years else None)
-    markers = re.findall(r"^<!-- paper:([a-z0-9-]+) -->$", catalog, re.M)
+    markers = [match[1] for match in CARD_START.finditer(catalog)]
     if Counter(markers) != Counter(existing.keys()):
         raise ValueError("A paper marker pair is damaged or is outside an active category")
     if existing.keys() - by_id.keys():
@@ -126,10 +125,19 @@ def sync_readme(text, papers, categories, *, refresh=()):
         catalog = place(catalog, dest, insert(catalog[pos:stop], paper))
 
     counts = Counter(p["category"] for p in papers)
-    totals = " · ".join(f'{field(cat.get("short", cat["name"]))} {counts[cat["id"]]} 篇' for cat in active)
-    updated = max((max(p["verified_at"], p["added_at"]) for p in papers), default="—")
-    stats = f"**收录 {len(papers)} 篇** · {totals} · 最近更新 {updated}\n"
-    toc = "".join(f'- [{field(cat["name"])}](#category-{cat["id"]})\n' for cat in active)
+    updated = max((max(p["verified_at"], p["added_at"]) for p in papers), default="unknown")
+    repository = read_json(DATA / "catalog.json")["repository"]
+    github = f"https://github.com/{repository}"
+    shields = "https://img.shields.io"
+    actions = f"{github}/actions/workflows/collect-papers.yml"
+    date_badge = updated.replace("-", "--")
+    stats = (
+        f"[![GitHub stars]({shields}/github/stars/{repository}?style=flat)]({github}/stargazers) "
+        f"[![Papers and resources: {len(papers)}]({shields}/badge/Records-{len(papers)}-blue)](data/papers.json) "
+        f"![Last updated: {updated}]({shields}/badge/Updated-{date_badge}-informational) "
+        f"[![GitHub Actions status]({actions}/badge.svg)]({actions})\n"
+    )
+    toc = "".join(f'- [{field(cat["name"])}](#category-{cat["id"]}) ({counts[cat["id"]]})\n' for cat in active)
     return place(place(place(text, "catalog", catalog), "stats", stats), "toc", toc)
 
 
