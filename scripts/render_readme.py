@@ -1,24 +1,31 @@
-"""Insert missing records into bounded Markdown sections without rewriting existing entries."""
+"""Synchronize the README navigation, recent additions and paper tables."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import html
 import re
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
-from library import DATA, PAPERS, ROOT, catalog_lock, read_json, taxonomy, validate_library, write_text
+from library import DATA, PAPERS, ROOT, SLUG, catalog_lock, read_json, taxonomy, validate_library, write_text
 
 README = ROOT / "README.md"
-CARD_START = re.compile(r"^- [^\n]*<!-- paper:([a-z0-9-]+) -->\n", re.M)
-CARD = re.compile(CARD_START.pattern + r".*?^  <!-- /paper:\1 -->\n", re.M | re.S)
-YEAR = re.compile(r"^<!-- year:(\d{4}) -->\n", re.M)
+SHIELDS = "https://img.shields.io"
+TABLE = "| Title | Pub. & Date | Code / Project |\n| :--- | :--- | :--- |\n"
+CARD = re.compile(r"^\| [^\n]*<!-- paper:([a-z0-9-]+) -->[^\n]*\|\n", re.M)
+PAPER_MARKER = re.compile(r"<!-- paper:([a-z0-9-]+) -->")
+TOPIC_START = re.compile(r"^<!-- (topic-[a-z0-9-]+):start -->$", re.M)
+RECENT_LIMIT = 5
 
 
 def field(value):
-    return re.sub(r"([\\`*\[\]_~])", r"\\\1", html.escape(" ".join(value.split()), quote=False))
+    return re.sub(r"([\\`*\[\]_~|])", r"\\\1", html.escape(" ".join(value.split()), quote=False))
 
 
-def link(text, url):
-    return f"[{text}]({quote(url, safe=':/%?=&#@+;,~!$*')})"
+def link(label, url):
+    return f"[{label}]({quote(url, safe=':/%?=&#@+;,~!$*')})"
+
+
+def badge(label, image, destination):
+    return link(f"![{label}]({image})", destination)
 
 
 def block(text, name):
@@ -37,108 +44,241 @@ def place(text, name, body):
     return text[:start] + body + text[end:]
 
 
-def paper_markdown(paper):
-    links = [link(label, paper["links"][key]) for key, label in
-             (("paper", "Paper"), ("code", "Code"), ("project", "Project"), ("dataset", "Data")) if paper["links"].get(key)]
-    venue = field(paper.get("venue") or "Venue unconfirmed")
-    return (
-        f'- **{field(paper["title"])}** · *{venue}, {paper["year"]}* · {" · ".join(links)}'
-        f' <!-- paper:{paper["id"]} -->\n'
-        f'  <!-- /paper:{paper["id"]} -->\n'
-    )
+def labeled_section(name, body):
+    return f"<!-- {name}:start -->\n{body}<!-- {name}:end -->\n\n"
 
 
-def insert(body, paper):
-    years = list(YEAR.finditer(body))
-    for i, marker in enumerate(years):
-        year = int(marker[1])
-        if year == paper["year"]:
-            end = years[i + 1].start() if i + 1 < len(years) else len(body)
-            prefix = body[:end].rstrip("\n") + "\n"
-            return prefix + paper_markdown(paper) + body[len(prefix):]
-        if year < paper["year"]:
-            break
+def sync_sections(text, sections):
+    """Update named sections and insert new ones in the configured order."""
+    names = list(sections)
+    for index, (name, body) in enumerate(sections.items()):
+        if f"<!-- {name}:start -->" in text:
+            text = place(text, name, body)
+            continue
+        following = [text.find(f"<!-- {other}:start -->") for other in names[index + 1:]]
+        position = min((offset for offset in following if offset >= 0), default=len(text))
+        text = text[:position] + labeled_section(name, body) + text[position:]
+    return text
+
+
+def remove_section(text, name):
+    start, end = block(text, name)
+    first = start - len(f"<!-- {name}:start -->\n")
+    last = end + len(f"<!-- {name}:end -->")
+    return text[:first] + text[last:].removeprefix("\n").removeprefix("\n")
+
+
+def topics_for(category, layout):
+    default = {"id": "selected-research", "name": "Selected Research"}
+    topics = layout["categories"].get(category["id"], {}).get("topics", [default])
+    if not topics or any(not SLUG.fullmatch(topic["id"]) for topic in topics):
+        raise ValueError(f'{category["id"]}: invalid README topic IDs')
+    if len({topic["id"] for topic in topics}) != len(topics):
+        raise ValueError(f'{category["id"]}: repeated README topic IDs')
+    selectors = [bool(topic.get("ids") or topic.get("tags") or topic.get("title")) for topic in topics]
+    if selectors != [True] * (len(topics) - 1) + [False]:
+        raise ValueError(f'{category["id"]}: provide selectors and a final fallback topic')
+    return topics
+
+
+def group_topics(papers, topics):
+    explicit = {identifier: topic["id"] for topic in topics for identifier in topic.get("ids", [])}
+    rules = [(topic["id"], {tag.casefold() for tag in topic.get("tags", [])},
+              re.compile(topic["title"], re.I) if topic.get("title") else None) for topic in topics[:-1]]
+    grouped = defaultdict(list)
+    for paper in sorted(papers, key=lambda p: (-p["year"], p["title"].casefold(), p["id"])):
+        key = explicit.get(paper["id"])
+        if not key:
+            tags = {tag.casefold() for tag in paper["tags"]}
+            key = next((slug for slug, expected, title in rules
+                        if tags & expected or (title and title.search(paper["title"]))), topics[-1]["id"])
+        grouped[key].append(paper)
+    return grouped
+
+
+def paper_link(paper):
+    url = paper["links"]["paper"]
+    doi = paper.get("doi") or ""
+    registered = "https://doi.org/" + doi
+    if (urlsplit(url).hostname in {"arxiv.org", "www.arxiv.org"}
+            and (paper.get("venue") or "").casefold() not in {"", "arxiv"}
+            and doi and not doi.lower().startswith("10.48550/")
+            and any(source["url"].casefold() == registered.casefold() for source in paper["sources"])):
+        return registered
+    return url
+
+
+def paper_title(paper, methods):
+    title = paper["title"]
+    method = methods.get(paper["id"])
+    if method:
+        existing = re.search(r"\b" + re.escape(method) + r"\b", title, re.I)
+        if existing:
+            return field(title[:existing.start()]) + (
+                " " if existing.start() and title[existing.start()-1].isspace() else ""
+            ) + f"**{field(existing[0])}**" + (
+                " " if title[existing.end():].startswith(" ") else ""
+            ) + field(title[existing.end():])
+        return f"{field(title)} (**{field(method)}**)"
+    prefix = title.partition(":")[0]
+    if ":" in title and len(prefix) <= 24 and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9+._–-]*", prefix):
+        if sum(c.isupper() for c in prefix) >= 2:
+            return f"**{field(prefix)}**: {field(title.split(':', 1)[1])}"
+    return field(title)
+
+
+def paper_markdown(paper, layout):
+    if english := layout["english_titles"].get(paper["id"]):
+        title = link(field(english), paper_link(paper)) + "<br>" + field(paper["title"])
     else:
-        marker = None
-    position = marker.start() if marker else len(body)
-    header = (f'<!-- year:{paper["year"]} -->\n\n'
-              f'<a name="{paper["category"]}-{paper["year"]}"></a>\n\n### {paper["year"]}\n\n')
-    return body[:position] + ("\n" if position else "") + header + paper_markdown(paper) + body[position:]
+        title = link(paper_title(paper, layout["methods"]), paper_link(paper))
+    venue = paper.get("venue") or ""
+    venue = layout["venue_names"].get(venue, venue)
+    year = str(paper["year"])
+    publication = field(venue) if re.search(rf"\b{year}\b", venue) else field(f"{venue} {year}")
+    resources = []
+    urls = set()
+    for key, label, color in (("code", "GitHub stars", ""), ("project", "Website", "28759b"),
+                              ("dataset", "Data", "4b7663")):
+        url = paper["links"].get(key)
+        if not url or url.rstrip("/") in urls:
+            continue
+        urls.add(url.rstrip("/"))
+        if key == "code":
+            owner, repository, *_ = urlsplit(url).path.strip("/").split("/")
+            image = f"{SHIELDS}/github/stars/{quote(owner)}/{quote(repository.removesuffix('.git'))}?style=flat-square&logo=github&label=Stars"
+        else:
+            image = f"{SHIELDS}/badge/{label}-{color}?style=flat-square"
+        resources.append(badge(label, image, url))
+    label = " ".join(resources) or "—"
+    return f'| {title} <!-- paper:{paper["id"]} --> | {publication} | {label} |\n'
+
+
+def stored_rows(catalog):
+    rows = {}
+    for marker in TOPIC_START.finditer(catalog):
+        name = marker[1]
+        start, stop = block(catalog, name)
+        _, separator, body = catalog[start:stop].partition(TABLE)
+        matches = list(CARD.finditer(body))
+        if not separator or body != "".join(match[0] for match in matches):
+            raise ValueError(f"{name}: keep manual prose outside the managed table")
+        for match in matches:
+            if match[1] in rows:
+                raise ValueError(f"README contains a repeated table row for {match[1]}")
+            rows[match[1]] = match[0]
+    if Counter(PAPER_MARKER.findall(catalog)) != Counter(rows.keys()):
+        raise ValueError("A README paper row is outside a managed table or its marker is damaged")
+    return rows
+
+
+def render_catalog(catalog, papers, active, layout, refresh):
+    rows = stored_rows(catalog)
+    if missing := rows.keys() - {paper["id"] for paper in papers}:
+        raise ValueError(f"Remove the README rows for deleted records: {', '.join(sorted(missing))}")
+    by_category = defaultdict(list)
+    for paper in papers:
+        by_category[paper["category"]].append(paper)
+    sections = {}
+    toc = []
+    for category in active:
+        slug = category["id"]
+        category_name = f"category-{slug}"
+        layout_category = layout["categories"].get(slug, {})
+        label = " ".join(filter(None, [layout_category.get("emoji"), field(category["name"])]))
+        topics = topics_for(category, layout)
+        grouped = group_topics(by_category[slug], topics)
+
+        if f"<!-- {category_name}:start -->" in catalog:
+            start, end = block(catalog, category_name)
+            body = catalog[start:end]
+        else:
+            body = ""
+
+        tables = {}
+        links = []
+        for topic in topics:
+            key = topic["id"]
+            if not grouped[key]:
+                continue
+            name = f"topic-{slug}-{key}"
+            caption = field(topic["name"])
+            papers_in_topic = grouped[key]
+            content = "".join(rows[p["id"]] if p["id"] in rows and p["id"] not in refresh
+                              else paper_markdown(p, layout) for p in papers_in_topic)
+            tables[name] = f'\n<a name="{name}"></a>\n\n### {caption}\n\n{TABLE}{content}'
+            links.append(link(caption, "#" + name))
+
+        for name in TOPIC_START.findall(body):
+            if name not in tables:
+                body = remove_section(body, name)
+        if not tables and not body.strip():
+            continue
+        count = len(by_category[slug])
+        description = field(category.get("description", ""))
+        legacy = '<a name="category-knowledge-driven"></a>\n' if slug == "driving-paradigms" else ""
+        heading = f'\n<a name="{category_name}"></a>\n{legacy}\n## {label} · {count}\n\n{description}\n\n'
+        if f"<!-- intro-{slug}:start -->" in body:
+            body = place(body, f"intro-{slug}", heading)
+        else:
+            body = "\n" + labeled_section(f"intro-{slug}", heading) + body
+        sections[category_name] = sync_sections(body, tables)
+        if count:
+            toc.append(f"- {link(label, '#' + category_name)} ({count})\n")
+            toc.extend(f"  - {entry}\n" for entry in links)
+    result = sync_sections(catalog, sections)
+    if stored_rows(result).keys() != {paper["id"] for paper in papers}:
+        raise ValueError("README tables must contain every catalog record exactly once")
+    return result, "".join(toc)
+
+
+def latest_additions(papers, active):
+    if not papers:
+        return "Recent additions will appear here.\n"
+    latest = max(p["added_at"] for p in papers)
+    batch = [paper for paper in reversed(papers) if paper["added_at"] == latest]
+    by_id = {category["id"]: category for category in active}
+    selected = []
+    seen = set()
+    for paper in batch:
+        if paper["category"] not in seen:
+            seen.add(paper["category"])
+            selected.append(paper)
+    if len(selected) < RECENT_LIMIT:
+        featured = {paper["id"] for paper in selected}
+        selected.extend(paper for paper in batch if paper["id"] not in featured)
+    lines = [f"**{latest}** · {len(batch)} {'entry' if len(batch) == 1 else 'entries'} added.\n\n"]
+    for paper in selected[:RECENT_LIMIT]:
+        category = paper["category"]
+        direction = link(field(by_id[category]["name"]), f"#category-{category}")
+        lines.append(f'- {link(field(paper["title"]), paper_link(paper))} · {direction}\n')
+    return "".join(lines)
 
 
 def sync_readme(text, papers, categories, *, refresh=()):
     validate_library(papers, categories)
     active = [c for c in categories if c["status"] == "active"]
-    by_id = {p["id"]: p for p in papers}
     refresh = set(refresh)
-    if unknown := refresh - by_id.keys():
+    if unknown := refresh - {p["id"] for p in papers}:
         raise ValueError(f"Unknown paper IDs: {', '.join(sorted(unknown))}")
+    layout = read_json(DATA / "readme_layout.json")
     start, end = block(text, "catalog")
-    catalog = text[start:end]
-    existing = {}
-    for category in active:
-        name = f'category-{category["id"]}'
-        info = f'category-info-{category["id"]}'
-        legacy = '<a name="category-knowledge-driven"></a>\n' if category["id"] == "driving-paradigms" else ""
-        intro = (f'\n<a name="{name}"></a>\n{legacy}\n## {field(category["name"])}\n\n'
-                 f'{field(category.get("description", ""))}\n\n')
-        if f"<!-- {name}:start -->" not in catalog:
-            catalog += (
-                f'\n<!-- {info}:start -->\n{intro}<!-- {info}:end -->\n\n'
-                f'<!-- {name}:start -->\n<!-- {name}:end -->\n\n'
-            )
-        elif f"<!-- {info}:start -->" in catalog:
-            catalog = place(catalog, info, intro)
-        pos, stop = block(catalog, name)
-        body = catalog[pos:stop]
-        for match in CARD.finditer(body):
-            pid = match[1]
-            if pid in existing:
-                raise ValueError(f"README contains duplicate paper: {pid}")
-            previous_years = list(YEAR.finditer(body, 0, match.start()))
-            existing[pid] = (category["id"], int(previous_years[-1][1]) if previous_years else None)
-    markers = [match[1] for match in CARD_START.finditer(catalog)]
-    if Counter(markers) != Counter(existing.keys()):
-        raise ValueError("A paper marker pair is damaged or is outside an active category")
-    if existing.keys() - by_id.keys():
-        raise ValueError("A README paper is absent from the database. Remove its Markdown and record together.")
-    for pid, location in existing.items():
-        paper = by_id[pid]
-        if pid not in refresh and location != (paper["category"], paper["year"]):
-            raise ValueError(f"{pid}: use --refresh to change its README category or year")
-    ordered = sorted(papers, key=lambda p: (-p["year"], p["title"].casefold(), p["id"]))
-    for paper in ordered:
-        pid = paper["id"]
-        if pid in existing and pid not in refresh:
-            continue
-        dest = f'category-{paper["category"]}'
-        if pid in existing:
-            previous = f"category-{existing[pid][0]}"
-            pos, stop = block(catalog, previous)
-            old = catalog[pos:stop]
-            match = next(m for m in CARD.finditer(old) if m[1] == pid)
-            replacement = paper_markdown(paper) if existing[pid] == (paper["category"], paper["year"]) else ""
-            catalog = place(catalog, previous, old[:match.start()] + replacement + old[match.end():])
-            if replacement:
-                continue
-        pos, stop = block(catalog, dest)
-        catalog = place(catalog, dest, insert(catalog[pos:stop], paper))
+    catalog, toc = render_catalog(text[start:end], papers, active, layout, refresh)
 
-    counts = Counter(p["category"] for p in papers)
     updated = max((max(p["verified_at"], p["added_at"]) for p in papers), default="unknown")
     repository = read_json(DATA / "catalog.json")["repository"]
     github = f"https://github.com/{repository}"
-    shields = "https://img.shields.io"
     actions = f"{github}/actions/workflows/collect-papers.yml"
     date_badge = updated.replace("-", "--")
-    stats = (
-        f"[![GitHub stars]({shields}/github/stars/{repository}?style=flat)]({github}/stargazers) "
-        f"[![Papers and resources: {len(papers)}]({shields}/badge/Records-{len(papers)}-blue)](data/papers.json) "
-        f"![Last updated: {updated}]({shields}/badge/Updated-{date_badge}-informational) "
-        f"[![GitHub Actions status]({actions}/badge.svg)]({actions})\n"
-    )
-    toc = "".join(f'- [{field(cat["name"])}](#category-{cat["id"]}) ({counts[cat["id"]]})\n' for cat in active)
-    return place(place(place(text, "catalog", catalog), "stats", stats), "toc", toc)
+    stats = " ".join([
+        badge("GitHub stars", f"{SHIELDS}/github/stars/{repository}?style=flat-square&logo=github", f"{github}/stargazers"),
+        badge(f"Papers and resources: {len(papers)}", f"{SHIELDS}/badge/Records-{len(papers)}-blue?style=flat-square", "data/papers.json"),
+        f"![Last updated: {updated}]({SHIELDS}/badge/Updated-{date_badge}-informational?style=flat-square)",
+        badge("GitHub Actions status", f"{actions}/badge.svg", actions),
+    ]) + "\n"
+    for name, body in (("stats", stats), ("latest", latest_additions(papers, active)), ("toc", toc), ("catalog", catalog)):
+        text = place(text, name, body)
+    return text
 
 
 def main():
@@ -159,4 +299,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

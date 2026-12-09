@@ -1,12 +1,12 @@
-from datetime import date
+from datetime import date, timedelta
 import json
 import unittest
 from unittest.mock import patch
 
 from auto_update import plan_update, primary_for
 from catalog_topic import contextual_tags
-from library import PAPERS, read_json, taxonomy
-from render_readme import README, CARD, sync_readme
+from library import DATA, PAPERS, read_json, taxonomy
+from render_readme import README, CARD, block, paper_markdown, sync_readme
 from rule_screen import RuleScreen
 from source_adapters import from_catalog, parse_openalex, parse_openreview, parse_semantic, raw_record
 
@@ -172,19 +172,41 @@ class ProvidersTests(unittest.TestCase):
 
 
 class MarkdownTests(unittest.TestCase):
-    def test_new_insert_preserves_existing_cards_and_human_text(self):
+    def test_new_insert_preserves_existing_rows_and_human_text(self):
         papers = read_json(PAPERS)
         known = papers[0]
-        original = README.read_text(encoding="utf-8").replace(
-            f'  <!-- /paper:{known["id"]} -->', f'  人工维护的补充说明\n  <!-- /paper:{known["id"]} -->', 1)
+        note = "See the maintainer's note on related work."
+        marker = f'<!-- paper:{known["id"]} -->'
+        original = (README.read_text(encoding="utf-8")
+                    .replace(marker, marker + " <!-- Hand-edited row -->", 1)
+                    .replace("<!-- catalog:end -->", f"{note}\n\n<!-- catalog:end -->", 1))
+        latest = date.fromisoformat(max(p["added_at"] for p in papers)) + timedelta(days=1)
         draft = {**known, "id":"synthetic-markdown-test", "title":"A separate research catalog example",
                  "year":date.today().year, "doi":None, "arxiv_id":None, "title_aliases":[],
-                 "arxiv_aliases":[]}
+                 "arxiv_aliases":[], "tags":["Example"], "added_at":latest.isoformat()}
         result = sync_readme(original, papers + [draft], taxonomy())
-        before_cards = {m[1]: m[0] for m in CARD.finditer(original)}
-        after_cards = {m[1]: m[0] for m in CARD.finditer(result)}
-        self.assertEqual(before_cards, {k:v for k,v in after_cards.items() if k in before_cards})
+        before_rows = {m[1]: m[0] for m in CARD.finditer(original)}
+        after_rows = {m[1]: m[0] for m in CARD.finditer(result)}
+        self.assertEqual(before_rows, {k:v for k,v in after_rows.items() if k in before_rows})
+        self.assertIn(note, result)
+        self.assertIn("**" + latest.isoformat() + "** · 1 entry added.", result)
+        start, end = block(result, "topic-world-model-scene-prediction-and-generation")
+        self.assertIn(after_rows[draft["id"]], result[start:end])
         self.assertEqual(result, sync_readme(result, papers + [draft], taxonomy()))
+
+    def test_table_escapes_pipes_and_has_one_badge_per_destination(self):
+        sample = read_json(PAPERS)[0]
+        official = "https://github.com/example/driving"
+        example = {**sample, "id":"test-driving-model", "title":"Example: Driving | Planning",
+                   "venue":"CVPR", "year":2026, "links":{**sample["links"], "code":official, "project":official + "/"}}
+        layout = read_json(DATA / "readme_layout.json")
+        row = paper_markdown(example, layout)
+        self.assertIn(r"Driving \| Planning", row)
+        self.assertIn("CVPR 2026", row)
+        self.assertIn("/github/stars/example/driving?", row)
+        self.assertNotIn("![Website]", row)
+        blank = paper_markdown({**example, "links":{"paper":sample["links"]["paper"]}}, layout)
+        self.assertTrue(blank.endswith("| — |\n"))
 
 
 if __name__ == "__main__":

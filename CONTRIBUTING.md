@@ -5,7 +5,7 @@
 ## 手动新增
 
 1. 在 `data/papers.json` 加入记录。提供原文、核验日期、一个主方向和帮助检索的标签。中文简介基于论文摘要或正文。代码、项目与数据链接以作者或正式页面为依据，缺少证据时留空。
-2. 运行 `python scripts/render_readme.py` 增量插入新记录。更改已有记录的展示内容时，运行 `python scripts/render_readme.py --refresh PAPER_ID`。
+2. 运行 `python scripts/render_readme.py` 将新记录插入对应的子方向表格。更改已有记录的展示内容时，运行 `python scripts/render_readme.py --refresh PAPER_ID`。请将维护备注放在表格区块之外。
 3. 运行 `python scripts/render_readme.py --check` 与 `python -m unittest discover -s scripts -p "test_*.py"`。检查数据和 README 的差异后提交 PR。
 
 ## 审核自动发现的候选

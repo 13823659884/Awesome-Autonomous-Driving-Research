@@ -21,5 +21,7 @@
 
 `data/catalog.json` 的 `repository` 用于生成 GitHub 徽章链接。迁移仓库后编辑该字段并运行 `python scripts/render_readme.py`。
 
-README 的分类和论文条目以 HTML 注释标记边界。新增论文只插入缺失的论文块，统计、目录和分类介绍在相应区块更新。请在分类介绍标记外写维护备注。已有论文块及其他手写内容由自动更新原样保留。手动改稿可直接编辑 Markdown，或修改 JSON 后执行 `python scripts/render_readme.py --refresh PAPER_ID` 显式重绘该条目并在需要时移动年份或分类。删除论文时同步删除完整条目块和数据记录。
+README 使用 HTML 注释标记分类、子方向表格和数据行。自动更新会插入新行，并同步徽章、目录和近期收录。现有数据行和表格之外的维护备注会保留。修改已收录论文的显示字段后，运行 `python scripts/render_readme.py --refresh PAPER_ID` 更新该行。删除论文时同步删除带 ID 注释的完整 Markdown 表格行及数据记录。
+
+`data/readme_layout.json` 管理首页的章节图标、子方向、简称和刊会显示名。可用 `ids` 指定论文归属，其他论文按配置顺序匹配标签或标题模式，最后一项接收该主分类内的其余论文。没有条目的子方向不会生成表格或目录项。
 

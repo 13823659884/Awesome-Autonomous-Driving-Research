@@ -1,0 +1,281 @@
+{
+  "categories": {
+    "surveys-foundations": {
+      "emoji": "📚",
+      "topics": [
+        {
+          "id": "world-models-and-physical-ai",
+          "name": "World Models, Physical AI and Embodied AI",
+          "tags": [
+            "World Models",
+            "Physical AI",
+            "Embodied Intelligence",
+            "Embodied AI"
+          ],
+          "title": "world model|physical ai|embodied ai|embodied intelligence|physics-informed machine learning"
+        },
+        {
+          "id": "driving-surveys-and-foundations",
+          "name": "Driving Surveys and Foundations"
+        }
+      ]
+    },
+    "driving-paradigms": {
+      "emoji": "🚗",
+      "topics": [
+        {
+          "id": "vision-language-action",
+          "name": "Vision–Language–Action Models",
+          "tags": [
+            "VLA",
+            "Vision-Language-Action"
+          ],
+          "title": "vision[-– ]language[-– ]action|\\bVLA\\b"
+        },
+        {
+          "id": "language-and-knowledge",
+          "name": "Language, Knowledge and Reasoning",
+          "tags": [
+            "LLM",
+            "VLM",
+            "Knowledge Representation",
+            "Knowledge Graph",
+            "Neuro-Symbolic",
+            "Explainability",
+            "Visual Grounding",
+            "VQA"
+          ],
+          "title": "knowledge|visual question answering|language model|language[- ]guided|\\bVLM\\b|\\bLLM\\b"
+        },
+        {
+          "id": "modular-and-end-to-end",
+          "name": "Modular, End-to-End and Hybrid Systems"
+        }
+      ]
+    },
+    "vehicle-dynamics": {
+      "emoji": "⚙️",
+      "topics": [
+        {
+          "id": "tire-road-interaction",
+          "name": "Tire–Road Interaction and Friction",
+          "tags": [
+            "Road Friction Estimation",
+            "Friction Estimation"
+          ],
+          "title": "(?:friction|adhesion) coefficient|附着系数"
+        },
+        {
+          "id": "states-and-dynamics",
+          "name": "Vehicle State Estimation and Dynamics Models"
+        }
+      ]
+    },
+    "physics-informed": {
+      "emoji": "🧠",
+      "topics": [
+        {
+          "id": "physics-informed-models",
+          "name": "Physics-Informed Networks and Neural Dynamics",
+          "tags": [
+            "Physics-Informed Learning",
+            "PINN",
+            "Neural Differential Equations",
+            "Koopman Operators",
+            "Koopman"
+          ],
+          "title": "physics[-– ](?:informed|constrained) neural|neural differential equation|koopman"
+        },
+        {
+          "id": "hybrid-and-residual",
+          "name": "Physics–Data Hybrid and Residual Learning"
+        }
+      ]
+    },
+    "world-model": {
+      "emoji": "🌍",
+      "topics": [
+        {
+          "id": "physics-aware",
+          "name": "Physics-Aware World Models",
+          "tags": [
+            "Physics-Aware World Models"
+          ]
+        },
+        {
+          "id": "model-based-rl",
+          "name": "Model-Based Reinforcement Learning",
+          "ids": [
+            "world-models",
+            "think2drive"
+          ],
+          "tags": [
+            "Reinforcement Learning"
+          ],
+          "title": "model[-– ]based (?:RL|reinforcement learning)|reinforcement learning|policy evolution"
+        },
+        {
+          "id": "planning-with-world-models",
+          "name": "World Models for Planning",
+          "title": "driving into the future|plan(?:ner|ning) with|world models? for [^:]{0,25}plann|world4drive|imagination[- ](?:based|augmented) plann|world[- ]model[- ]based plann|plann[^:]{0,30}world model|latent chain[- ]of[- ]thought"
+        },
+        {
+          "id": "action-conditioned",
+          "name": "Action-Conditioned World Models",
+          "tags": [
+            "Action-Conditioned",
+            "Controllable Generation"
+          ],
+          "title": "action[-– ]condition(?:ed|ing)|action[-– ]controll(?:ed|able)|action[-– ]guided|steerable|versatile controllability|closed[- ]loop driving simulator"
+        },
+        {
+          "id": "bev-and-occupancy",
+          "name": "BEV and Occupancy World Models",
+          "tags": [
+            "Occupancy",
+            "BEV"
+          ],
+          "title": "\\bBEV\\b|occupanc"
+        },
+        {
+          "id": "three-and-four-dimensional",
+          "name": "3D and 4D World Models",
+          "tags": [
+            "4D Reconstruction"
+          ],
+          "title": "\\b(?:3D|4D)\\b|\\b4D(?=[:\\s])|point[- ]cloud|gaussian splat|neural rendering|LiDAR (?:generation|forecast|simulation)"
+        },
+        {
+          "id": "video-generation",
+          "name": "Video Generation World Models",
+          "tags": [
+            "Video Generation"
+          ],
+          "title": "video|future frames|video diffusion"
+        },
+        {
+          "id": "latent-world-models",
+          "name": "Latent World Models",
+          "tags": [
+            "Latent Dynamics",
+            "Latent World Models"
+          ],
+          "title": "latent|tokeniz|latent[- ]space"
+        },
+        {
+          "id": "scene-prediction-and-generation",
+          "name": "Other Scene Prediction and Generation Methods"
+        }
+      ]
+    },
+    "planning-control": {
+      "emoji": "🎯",
+      "topics": [
+        {
+          "id": "safety-and-reachability",
+          "name": "Safety, Reachability and Risk",
+          "tags": [
+            "Reachability",
+            "Risk-Aware Planning",
+            "Safety-Critical Control"
+          ],
+          "title": "risk[- ]aware|safety[- ]critical|reachable sets?|reachability"
+        },
+        {
+          "id": "mpc-and-motion-control",
+          "name": "Model Predictive Control and Motion Control",
+          "tags": [
+            "MPC",
+            "NMPC",
+            "Stochastic MPC",
+            "Autonomous Drifting",
+            "Yaw Stability"
+          ],
+          "title": "predictive control|motion control|differentiable control|trajectory tracking|漂移|横摆"
+        },
+        {
+          "id": "driving-planners-and-policies",
+          "name": "Planning, Trajectories and Driving Policies"
+        }
+      ]
+    },
+    "adaptation": {
+      "emoji": "🔄",
+      "topics": [
+        {
+          "id": "transfer-and-data",
+          "name": "Sim-to-Real, Transfer and Data-Centric Learning",
+          "tags": [
+            "Cross-Vehicle Generalization",
+            "Data-Centric Learning",
+            "Sim-to-Real"
+          ],
+          "title": "sim[-– ]to[-– ]real|cross[- ]vehicle"
+        },
+        {
+          "id": "online-and-continual",
+          "name": "Online and Continual Learning"
+        }
+      ]
+    },
+    "datasets-simulation": {
+      "emoji": "📊",
+      "topics": [
+        {
+          "id": "simulators-and-scenarios",
+          "name": "Simulators and Scenario Generation",
+          "tags": [
+            "Simulator",
+            "Traffic Simulation",
+            "Distributed Simulation",
+            "Vehicle-in-the-Loop",
+            "Testing Platforms"
+          ],
+          "title": "traffic simulation|simulation platform|\\bsimulator\\b|vehicle[- ]in[- ]the[- ]loop|scenario generation"
+        },
+        {
+          "id": "closed-loop-and-safety",
+          "name": "Closed-Loop Evaluation and Safety",
+          "tags": [
+            "Closed-Loop Evaluation",
+            "Safety Evaluation",
+            "Crash Benchmark",
+            "Verification",
+            "Evaluation Platforms",
+            "Virtual-Real Testing"
+          ],
+          "title": "closed[- ]loop benchmark|crash data|safety evaluation|log replay|non[- ]reactive"
+        },
+        {
+          "id": "datasets-and-perception",
+          "name": "Datasets and Perception Benchmarks"
+        }
+      ]
+    }
+  },
+  "methods": {
+    "world-models": "RWM",
+    "arxiv-2212-10156": "UniAD",
+    "drive-wm": "Drive-WM",
+    "world4drive": "World4Drive"
+  },
+  "english_titles": {
+    "doi-10-3969-j-issn-1004-132x-2022-22-004": "Nonlinear Robust Fusion Estimation of Centroid Sideslip Angle and Tire Lateral Forces for Four-wheel-drive Electric Vehicles",
+    "doi-10-19562-j-chinasae-qcgc-2024-12-018": "Adaptive Control Strategy for Vehicle Yaw Stability Considering Dynamic Multi-objective Requirements",
+    "doi-10-19562-j-chinasae-qcgc-2024-10-011": "Research on the Estimation Method of Road Friction Coefficient Ahead Based on Point Cloud Reflection Properties",
+    "doi-10-19721-j-cnki-1001-7372-2025-10-030": "Dual-layer Path Planning for Intelligent Vehicles Informing Tire-road Friction Limits",
+    "doi-10-19562-j-chinasae-qcgc-2024-10-006": "Trajectory Planning and Control of Autonomous Vehicle Under Extreme Conditions Based on Autonomous Drift",
+    "doi-10-19818-j-cnki-1671-1637-2023-06-001": "Construction and Rethinking on Public Service Platform for Autonomous Driving Test"
+  },
+  "venue_names": {
+    "IEEE Transactions on Intelligent Vehicles": "IEEE T-IV",
+    "IEEE Transactions on Intelligent Transportation Systems": "IEEE T-ITS",
+    "IEEE Transactions on Pattern Analysis and Machine Intelligence": "IEEE TPAMI",
+    "IEEE Transactions on Vehicular Technology": "IEEE TVT",
+    "IEEE Robotics and Automation Letters": "IEEE RA-L",
+    "IEEE Open Journal of Intelligent Transportation Systems": "IEEE OJ-ITS",
+    "IEEE/ASME Transactions on Mechatronics": "IEEE/ASME T-Mech",
+    "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering": "Proc. IMechE Part D",
+    "International Conference on Machine Learning": "ICML"
+  }
+}
