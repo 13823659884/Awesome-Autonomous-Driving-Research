@@ -41,6 +41,29 @@ class ScreeningTests(unittest.TestCase):
         self.assertEqual(counts["new_pending"], 1)
         fetch.assert_not_called()
 
+    def test_general_vision_and_aerial_benchmarks_stay_in_review(self):
+        examples = (
+            ("Spatial reasoning is important for applications like autonomous driving and embodied AI. "
+             "We introduce a dataset and benchmark for general spatial reasoning from still images. "
+             "The tests compare metric perception across indoor and outdoor images."),
+            ("We study semantic occupancy in aerial environments with onboard sensors. "
+             "Existing occupancy generation methods target autonomous driving. "
+             "We introduce a benchmark of aerial occupancy, with 400 flight episodes and several simulated environments."),
+        )
+        for abstract in examples:
+            with self.subTest(abstract=abstract):
+                assessment = RuleScreen().assess(abstract, {"datasets-simulation"})
+                self.assertEqual(assessment["status"], "driving_context_uncertain")
+
+    def test_use_of_a_dataset_is_not_a_dataset_contribution(self):
+        abstract = ("Autonomous driving requires robust trajectory predictions in challenging situations. "
+                    "We introduce an end-to-end planning method trained on a driving dataset. "
+                    "The approach optimizes trajectories and is evaluated on a public benchmark in closed-loop simulation.")
+        self.assertEqual(RuleScreen().assess(abstract, {"datasets-simulation"})["status"],
+                         "method_or_contribution_uncertain")
+        self.assertEqual(RuleScreen().assess(abstract, {"datasets-simulation", "planning-control"})["category"],
+                         "planning-control")
+
     def test_physics_informed_learning_needs_an_explicit_learned_mechanism(self):
         abstract = ("Variation in vehicle dynamics limits the predictive accuracy of a fixed model. "
                     "We introduce a physics-informed neural network for vehicle dynamics prediction. "

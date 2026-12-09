@@ -61,7 +61,7 @@
         "Planning",
         "Decision Making"
       ],
-      "method_pattern": "motion plan(?:ning|ner)|model predictive control|trajectory (?:planning|optimiz)|path planner|reinforcement learning policy|safety[- ]critical control",
+      "method_pattern": "motion plan(?:ning|ner)|model predictive control|trajectory (?:planning|optimiz)|(?:end[- ]to[- ]end|e2e) planning|path planner|decision[- ]making (?:system|framework|policy)|reinforcement learning policy|safety[- ]critical control",
       "task_pattern": "trajector|collision|control|decision|driv",
       "problem_zh": "驾驶决策、轨迹规划或车辆控制",
       "method_zh": "利用学习或基于模型的方法生成和评估驾驶动作",
@@ -85,7 +85,7 @@
         "Dataset",
         "Benchmark"
       ],
-      "method_pattern": "benchmark|dataset|simulation platform|sensor simulator|testing protocol",
+      "method_pattern": "\\b(?:benchmarks?|datasets?|simulators?|simulation platform|testbed|testing protocol)\\b",
       "task_pattern": "evaluation|benchmark|dataset|closed[- ]loop|testing",
       "problem_zh": "驾驶数据、仿真或评测条件",
       "method_zh": "构建数据资源、仿真环境或评测协议",

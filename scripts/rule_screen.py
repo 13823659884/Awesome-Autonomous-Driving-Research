@@ -6,6 +6,9 @@ from library import DATA, read_json
 SENTENCES = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
 RETRACTED = re.compile(r"\b(?:withdrawn by|(?:paper|submission) (?:has been |was )?withdrawn|retracted)\b", re.I)
 EXAMPLE = re.compile(r"\([^()]{0,120}(?:e\.g\.|for example|such as)[^()]{0,140}\)", re.I)
+APPLICATION_EXAMPLE = re.compile(r"\b(?:potential |possible )?applications? (?:like|such as|including|include)\b", re.I)
+PRIOR_WORK = re.compile(r"^(?:existing|prior|previous)\s+.{0,80}\b(?:methods|approaches|work|studies|models)\b", re.I)
+RESOURCE_USAGE = re.compile(r"\b(?:using|based on|built on|trained on|evaluated on|tested on|for the|on the)\b", re.I)
 TECHNIQUES = (
     (r"\bprivileged self[- ]distillation\b", "利用训练阶段的特权信息进行自蒸馏"),
     (r"\bspeculative (?:trajectory )?decoding\b", "用投机解码加速候选轨迹生成"),
@@ -30,10 +33,12 @@ class RuleScreen:
     def assess(self, abstract, active):
         if not abstract or len(abstract) < 230:
             return {"status": "insufficient_abstract"}
-        driving = self.domain.search(EXAMPLE.sub("", abstract))
+        sentences = SENTENCES.split(abstract)
+        driving = next((match for sentence in sentences
+                        if not APPLICATION_EXAMPLE.search(sentence) and not PRIOR_WORK.search(sentence)
+                        if (match := self.domain.search(EXAMPLE.sub("", sentence)))), None)
         if not driving:
             return {"status": "driving_context_uncertain"}
-        sentences = SENTENCES.split(abstract)
         # Require the method near a self-described contribution, not solely in related work.
         claims = [(sentence, index) for index, sentence in enumerate(sentences)
                   if self.contribution.search(sentence)]
@@ -43,8 +48,12 @@ class RuleScreen:
                 continue
             for sentence, index in claims:
                 own_claim = self.contribution.search(sentence)
-                evidence = method.search(sentence[own_claim.start():])
+                contribution = sentence[own_claim.start():]
+                evidence = method.search(contribution)
                 follow_up = method.search(sentences[index + 1]) if index + 1 < len(sentences) else None
+                if rule["category"] == "datasets-simulation":
+                    if not evidence or RESOURCE_USAGE.search(contribution[:evidence.start()]):
+                        continue
                 if evidence or (follow_up and task.search(sentence)):
                     priority = (int(bool(evidence)) * 2) + int(bool(task.search(sentence)))
                     scored.append((priority, rule, (evidence or follow_up)[0], task_evidence[0]))
