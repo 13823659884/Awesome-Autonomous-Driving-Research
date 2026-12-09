@@ -108,9 +108,9 @@ def paper_link(paper):
     return url
 
 
-def paper_title(paper, methods):
-    title = paper["title"]
-    method = methods.get(paper["id"])
+def paper_title(paper, layout):
+    title = layout["display_titles"].get(paper["id"], paper["title"])
+    method = layout["methods"].get(paper["id"])
     if method:
         existing = re.search(r"\b" + re.escape(method) + r"\b", title, re.I)
         if existing:
@@ -131,7 +131,7 @@ def paper_markdown(paper, layout):
     if english := layout["english_titles"].get(paper["id"]):
         title = link(field(english), paper_link(paper)) + "<br>" + field(paper["title"])
     else:
-        title = link(paper_title(paper, layout["methods"]), paper_link(paper))
+        title = link(paper_title(paper, layout), paper_link(paper))
     venue = paper.get("venue") or ""
     venue = layout["venue_names"].get(venue, venue)
     year = str(paper["year"])
@@ -232,7 +232,7 @@ def render_catalog(catalog, papers, active, layout, refresh):
     return result, "".join(toc)
 
 
-def latest_additions(papers, active):
+def latest_additions(papers, active, layout):
     if not papers:
         return "Recent additions will appear here.\n"
     latest = max(p["added_at"] for p in papers)
@@ -251,7 +251,8 @@ def latest_additions(papers, active):
     for paper in selected[:RECENT_LIMIT]:
         category = paper["category"]
         direction = link(field(by_id[category]["name"]), f"#category-{category}")
-        lines.append(f'- {link(field(paper["title"]), paper_link(paper))} · {direction}\n')
+        title = layout["display_titles"].get(paper["id"], paper["title"])
+        lines.append(f'- {link(field(title), paper_link(paper))} · {direction}\n')
     return "".join(lines)
 
 
@@ -276,7 +277,7 @@ def sync_readme(text, papers, categories, *, refresh=()):
         f"![Last updated: {updated}]({SHIELDS}/badge/Updated-{date_badge}-informational?style=flat-square)",
         badge("GitHub Actions status", f"{actions}/badge.svg", actions),
     ]) + "\n"
-    for name, body in (("stats", stats), ("latest", latest_additions(papers, active)), ("toc", toc), ("catalog", catalog)):
+    for name, body in (("stats", stats), ("latest", latest_additions(papers, active, layout)), ("toc", toc), ("catalog", catalog)):
         text = place(text, name, body)
     return text
 

@@ -207,6 +207,8 @@ class MarkdownTests(unittest.TestCase):
         self.assertNotIn("![Website]", row)
         blank = paper_markdown({**example, "links":{"paper":sample["links"]["paper"]}}, layout)
         self.assertTrue(blank.endswith("| — |\n"))
+        math_title = next(paper for paper in read_json(PAPERS) if paper["id"] == "arxiv-2507-09144")
+        self.assertIn("**I²-World**", paper_markdown(math_title, layout))
 
 
 if __name__ == "__main__":

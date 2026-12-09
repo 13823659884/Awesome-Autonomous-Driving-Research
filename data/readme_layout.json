@@ -257,7 +257,13 @@
     "world-models": "RWM",
     "arxiv-2212-10156": "UniAD",
     "drive-wm": "Drive-WM",
-    "world4drive": "World4Drive"
+    "world4drive": "World4Drive",
+    "arxiv-2607-14005": "M⁴World",
+    "arxiv-2507-09144": "I²-World"
+  },
+  "display_titles": {
+    "arxiv-2607-14005": "M⁴World: A Multi-view Multimodal Driving World Model for Interactive Object Manipulation and Minute-long Streaming",
+    "arxiv-2507-09144": "I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting"
   },
   "english_titles": {
     "doi-10-3969-j-issn-1004-132x-2022-22-004": "Nonlinear Robust Fusion Estimation of Centroid Sideslip Angle and Tire Lateral Forces for Four-wheel-drive Electric Vehicles",
