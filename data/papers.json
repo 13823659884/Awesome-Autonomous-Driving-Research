@@ -25188,5 +25188,396 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2612-17126",
+    "title": "Boosting Driving World Models with LiDAR Supervision",
+    "authors": [
+      "Way, Stéphane Eilles-Chan",
+      "Sereyjol-Garros, Nicolas",
+      "Marlet, Renaud",
+      "Samet, Nermin",
+      "Besnier, Victor"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2612.17126",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17126",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.17126"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.17126",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/stephecw/JoLI"
+      ],
+      "possible_project_links": []
+    }
+  },
+  {
+    "id": "arxiv-2512-12799",
+    "title": "DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning",
+    "authors": [
+      "Liu, Zhe",
+      "Huang, Runhui",
+      "Yang, Rui",
+      "Yan, Siming",
+      "Wang, Zining",
+      "Hou, Lu",
+      "Lin, Di",
+      "Bai, Xiang",
+      "Zhao, Hengshuang"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "world-model",
+    "tags": [
+      "Occupancy",
+      "Predictive World Model",
+      "End-to-End",
+      "Planning",
+      "VLA",
+      "LLM",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶场景的未来空间状态建模，主要方法是基于时变占据的预测或生成模型。其主要工作是把道路环境的空间结构和动态变化纳入统一表示。",
+    "arxiv_id": "2512.12799",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DrivePI_Spatial-aware_4D_MLLM_for_Unified_Autonomous_Driving_Understanding_Perception_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DrivePI_Spatial-aware_4D_MLLM_for_Unified_Autonomous_Driving_Understanding_Perception_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DrivePI_Spatial-aware_4D_MLLM_for_Unified_Autonomous_Driving_Understanding_Perception_CVPR_2026_paper.html",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/happinesslz/DrivePI"
+      ],
+      "possible_project_links": []
+    }
+  },
+  {
+    "id": "paper-9fe7b63aba97",
+    "title": "EventDrive: Event Cameras for Vision-Language Driving Intelligence",
+    "authors": [
+      "Lu, Dongyue",
+      "Li, Rong",
+      "Liang, Ao",
+      "Kong, Lingdong",
+      "Yin, Wei",
+      "Ng, Lai Xing",
+      "Cottereau, Benoit R.",
+      "Chane, Camille Simon",
+      "Ooi, Wei Tsang"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Planning",
+      "Decision Making",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-bd9464a77644",
+    "title": "Reasoning-VLA: An Efficient and Spatial-Guided General Vision-Language-Action Reasoning Model for Autonomous Driving",
+    "authors": [
+      "Dapeng Zhang",
+      "Zhenlong Yuan",
+      "Zhangquan Chen",
+      "Chih-Ting Liao",
+      "Yinda Chen",
+      "Fei Shen",
+      "Qingguo Zhou",
+      "Tat-Seng Chua"
+    ],
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "Decision Making"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v306/zhang26ib.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "Proceedings 元数据",
+        "url": "https://proceedings.mlr.press/v306/zhang26ib.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://proceedings.mlr.press/v306/zhang26ib.html"
+  },
+  {
+    "id": "arxiv-2503-21505",
+    "title": "Fine-Grained Evaluation of Large Vision-Language Models in Autonomous Driving",
+    "authors": [
+      "Li, Yue",
+      "Tian, Meng",
+      "Lin, Zhenyu",
+      "Zhu, Jiangtong",
+      "Zhu, Dechang",
+      "Liu, Haiqiang",
+      "Zhang, Yueyi",
+      "Xiong, Zhiwei",
+      "Zhao, Xinhai"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Planning",
+      "Decision Making",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2503.21505",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Fine-Grained_Evaluation_of_Large_Vision-Language_Models_in_Autonomous_Driving_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Fine-Grained_Evaluation_of_Large_Vision-Language_Models_in_Autonomous_Driving_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Fine-Grained_Evaluation_of_Large_Vision-Language_Models_in_Autonomous_Driving_ICCV_2025_paper.html",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/Depth2World/VLADBench"
+      ],
+      "possible_project_links": []
+    }
+  },
+  {
+    "id": "paper-44aa3a8d6a07",
+    "title": "TAD-E2E: A Large-scale End-to-end Autonomous Driving Dataset",
+    "authors": [
+      "Liu, Chang",
+      "Zhu, Mingxu",
+      "Zhang, Zheyuan",
+      "Song, Linna",
+      "Zhao, Xiao",
+      "Luo, Qingliang",
+      "Wang, Qi",
+      "Guo, Chufan",
+      "Su, Kuifeng"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_TAD-E2E_A_Large-scale_End-to-end_Autonomous_Driving_Dataset_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_TAD-E2E_A_Large-scale_End-to-end_Autonomous_Driving_Dataset_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_TAD-E2E_A_Large-scale_End-to-end_Autonomous_Driving_Dataset_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2505-19239",
+    "title": "DriveX: Omni Scene Modeling for Learning Generalizable World Knowledge in Autonomous Driving",
+    "authors": [
+      "Shi, Chen",
+      "Shi, Shaoshuai",
+      "Sheng, Kehua",
+      "Zhang, Bo",
+      "Jiang, Li"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "End-to-End"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2505.19239",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Shi_DriveX_Omni_Scene_Modeling_for_Learning_Generalizable_World_Knowledge_in_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Shi_DriveX_Omni_Scene_Modeling_for_Learning_Generalizable_World_Knowledge_in_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Shi_DriveX_Omni_Scene_Modeling_for_Learning_Generalizable_World_Knowledge_in_ICCV_2025_paper.html"
+  },
+  {
+    "id": "paper-49906ab05f4b",
+    "title": "HiP-AD: Hierarchical and Multi-Granularity Planning with Deformable Attention for Autonomous Driving in a Single Decoder",
+    "authors": [
+      "Tang, Yingqi",
+      "Xu, Zhuoran",
+      "Meng, Zhaotie",
+      "Cheng, Erkang"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "driving-paradigms",
+    "tags": [
+      "Driving Architecture",
+      "End-to-End",
+      "Planning"
+    ],
+    "summary_zh": "论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。其主要工作是在同一驾驶系统中组织并评估多个任务。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-11",
+    "verified_at": "2026-12-11",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html"
   }
 ]

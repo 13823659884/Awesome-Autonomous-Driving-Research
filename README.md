@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 505](https://img.shields.io/badge/Records-505-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-09](https://img.shields.io/badge/Updated-2026--12--09-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 513](https://img.shields.io/badge/Records-513-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-11](https://img.shields.io/badge/Updated-2026--12--11-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,13 +25,13 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-09** · 79 entries added.
+**2026-12-11** · 8 entries added.
 
-- [Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
-- [ORION: A Holistic End-to-End Autonomous Driving Framework by Vision-Language Instructed Action Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Fu_ORION_A_Holistic_End-to-End_Autonomous_Driving_Framework_by_Vision-Language_Instructed_ICCV_2025_paper.html) · [Autonomous Driving Paradigms](#category-driving-paradigms)
-- [AXE: AlpaSim E2E Closed Loop Challenge Technical Report](https://arxiv.org/abs/2611.30511) · [Planning, Decision-Making and Control](#category-planning-control)
-- [Contingency Planning for Safety-Critical Autonomous Vehicles: A Review and Perspectives](https://arxiv.org/abs/2601.14880) · [Surveys and Foundations](#category-surveys-foundations)
-- [Human-Guided Continual Learning for Personalized Decision-Making of Autonomous Driving](https://doi.org/10.1109/tits.2024.3524609) · [Closed-Loop Learning and Adaptation](#category-adaptation)
+- [HiP-AD: Hierarchical and Multi-Granularity Planning with Deformable Attention for Autonomous Driving in a Single Decoder](https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [DriveX: Omni Scene Modeling for Learning Generalizable World Knowledge in Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Shi_DriveX_Omni_Scene_Modeling_for_Learning_Generalizable_World_Knowledge_in_ICCV_2025_paper.html) · [World Models for Autonomous Driving](#category-world-model)
+- [TAD-E2E: A Large-scale End-to-end Autonomous Driving Dataset](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_TAD-E2E_A_Large-scale_End-to-end_Autonomous_Driving_Dataset_ICCV_2025_paper.html) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
+- [Fine-Grained Evaluation of Large Vision-Language Models in Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Fine-Grained_Evaluation_of_Large_Vision-Language_Models_in_Autonomous_Driving_ICCV_2025_paper.html) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
+- [Reasoning-VLA: An Efficient and Spatial-Guided General Vision-Language-Action Reasoning Model for Autonomous Driving](https://proceedings.mlr.press/v306/zhang26ib.html) · [Autonomous Driving Paradigms](#category-driving-paradigms)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -46,7 +46,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [📚 Surveys and Foundations](#category-surveys-foundations) (30)
   - [World Models, Physical AI and Embodied AI](#topic-surveys-foundations-world-models-and-physical-ai)
   - [Driving Surveys and Foundations](#topic-surveys-foundations-driving-surveys-and-foundations)
-- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (103)
+- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (105)
   - [Vision–Language–Action Models](#topic-driving-paradigms-vision-language-action)
   - [Language, Knowledge and Reasoning](#topic-driving-paradigms-language-and-knowledge)
   - [Modular, End-to-End and Hybrid Systems](#topic-driving-paradigms-modular-and-end-to-end)
@@ -56,7 +56,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [🧠 Physics-Informed and Hybrid Learning](#category-physics-informed) (8)
   - [Physics-Informed Networks and Neural Dynamics](#topic-physics-informed-physics-informed-models)
   - [Physics–Data Hybrid and Residual Learning](#topic-physics-informed-hybrid-and-residual)
-- [🌍 World Models for Autonomous Driving](#category-world-model) (269)
+- [🌍 World Models for Autonomous Driving](#category-world-model) (272)
   - [Physics-Aware World Models](#topic-world-model-physics-aware)
   - [Model-Based Reinforcement Learning](#topic-world-model-model-based-rl)
   - [World Models for Planning](#topic-world-model-planning-with-world-models)
@@ -73,7 +73,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [🔄 Closed-Loop Learning and Adaptation](#category-adaptation) (6)
   - [Sim-to-Real, Transfer and Data-Centric Learning](#topic-adaptation-transfer-and-data)
   - [Online and Continual Learning](#topic-adaptation-online-and-continual)
-- [📊 Datasets, Simulation and Benchmarks](#category-datasets-simulation) (57)
+- [📊 Datasets, Simulation and Benchmarks](#category-datasets-simulation) (60)
   - [Simulators and Scenario Generation](#topic-datasets-simulation-simulators-and-scenarios)
   - [Closed-Loop Evaluation and Safety](#topic-datasets-simulation-closed-loop-and-safety)
   - [Datasets and Perception Benchmarks](#topic-datasets-simulation-datasets-and-perception)
@@ -152,7 +152,7 @@ Driving systems, embodied and physical AI, world-model surveys and foundational 
 <a name="category-driving-paradigms"></a>
 <a name="category-knowledge-driven"></a>
 
-## 🚗 Autonomous Driving Paradigms · 103
+## 🚗 Autonomous Driving Paradigms · 105
 
 Modular and end-to-end systems, knowledge-driven driving, vision–language–action and hybrid architectures.
 
@@ -174,6 +174,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) <!-- paper:arxiv-2612-02720 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**OpenDriveVLA**: Towards End-to-end Autonomous Driving with Large Vision Language Action Model](https://arxiv.org/abs/2503.23463) <!-- paper:opendrivevla --> | AAAI 2026 | [![GitHub stars](https://img.shields.io/github/stars/DriveVLA/OpenDriveVLA?style=flat-square&logo=github&label=Stars)](https://github.com/DriveVLA/OpenDriveVLA) [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://drivevla.github.io/) | 将 2D 与 3D 实例表示、自车状态和语言指令对齐，建模交通参与者、场景与自车的空间交互。 |
 | [**Percept-WAM**: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2511-19221 --> | CVPR 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
+| [**Reasoning-VLA**: An Efficient and Spatial-Guided General Vision-Language-Action Reasoning Model for Autonomous Driving](https://proceedings.mlr.press/v306/zhang26ib.html) <!-- paper:paper-bd9464a77644 --> | ICML 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**SAMoE-VLA**: A Scene Adaptive Mixture-of-Experts Vision-Language-Action Model for Autonomous Driving](https://arxiv.org/abs/2603.08113) <!-- paper:arxiv-2603-08113 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及视觉语言动作建模、大语言模型、注意力或 Transformer。 |
 | [Think Densely, Act Sparsely: Latent Expert Cognitive Chains for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2610.25734) <!-- paper:arxiv-2610-25734 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://wj-cv.github.io/LECDrive/) | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及视觉语言动作建模。 |
 | [Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs](https://arxiv.org/abs/2612.01806) <!-- paper:arxiv-2612-01806 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
@@ -272,6 +273,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [**V2X-WAM**: A Cooperative World Action Model for End-to-End Autonomous Driving](https://arxiv.org/abs/2609.37098) <!-- paper:arxiv-2609-37098 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成。 |
 | [**CorrectAD**: A Self-Correcting Agentic System to Improve End-to-end Planning in Autonomous Driving](https://arxiv.org/abs/2511.13297) <!-- paper:arxiv-2511-13297 --> | arXiv 2025 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及扩散模型。 |
 | [Drive&amp;Gen: Co-Evaluating End-to-End Driving and Video Generation Models](https://arxiv.org/abs/2510.06209) <!-- paper:arxiv-2510-06209 --> | arXiv 2025 | — | 论文对道路场景的视觉演化进行生成或预测。 |
+| [**HiP-AD**: Hierarchical and Multi-Granularity Planning with Deformable Attention for Autonomous Driving in a Single Decoder](https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html) <!-- paper:paper-49906ab05f4b --> | ICCV 2025 | — | 论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。 |
 | [**LORD**: Large Models based Opposite Reward Design for Autonomous Driving](https://openaccess.thecvf.com/content/WACV2025/html/Ye_LORD_Large_Models_Based_Opposite_Reward_Design_for_Autonomous_Driving_WACV_2025_paper.html) <!-- paper:arxiv-2403-18965 --> | WACV 2025 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及强化学习、模仿学习。 |
 | [Navigation-Guided Sparse Scene Representation for End-to-End Autonomous Driving](https://proceedings.iclr.cc/paper_files/paper/2025/hash/47cf6de08432fb54ffd6b44fc1260413-Abstract-Conference.html) <!-- paper:arxiv-2409-18341 --> | ICLR 2025 | [![GitHub stars](https://img.shields.io/github/stars/PeidongLi/SSR?style=flat-square&logo=github&label=Stars)](https://github.com/PeidongLi/SSR) | 论文学习驾驶环境的状态及其演化规律。 |
 | [**TeraSim-World**: Worldwide Safety-Critical Data Synthesis for End-to-End Autonomous Driving](https://arxiv.org/abs/2509.13164) <!-- paper:arxiv-2509-13164 --> | arXiv 2025 | — | 论文对道路场景的视觉演化进行生成或预测。 |
@@ -379,7 +381,7 @@ Physics-informed learning, differentiable dynamics, neural differential equation
 
 <a name="category-world-model"></a>
 
-## 🌍 World Models for Autonomous Driving · 269
+## 🌍 World Models for Autonomous Driving · 272
 
 Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry and learned latent states.
 
@@ -467,6 +469,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | :--- | :--- | :--- | :--- |
 | [**CascadeOcc**: Rethinking 3D Occupancy World Models with Cascaded VQ Representations](https://arxiv.org/abs/2606.27644) <!-- paper:arxiv-2606-27644 --> | arXiv 2026 | — | 论文建模道路环境的三维占据及其时序变化，摘要涉及大语言模型、自回归预测、时空占据表示。 |
 | [Do Occupancy World Models Really Follow Actions?](https://arxiv.org/abs/2611.32029) <!-- paper:arxiv-2611-32029 --> | arXiv 2026 | — | 论文建模道路环境的三维占据及其时序变化，摘要涉及注意力或 Transformer。 |
+| [**DrivePI**: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DrivePI_Spatial-aware_4D_MLLM_for_Unified_Autonomous_Driving_Understanding_Perception_CVPR_2026_paper.html) <!-- paper:arxiv-2512-12799 --> | CVPR 2026 | — | 论文研究驾驶场景的未来空间状态建模，主要方法是基于时变占据的预测或生成模型。 |
 | [**GeoTex**: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting](https://arxiv.org/abs/2611.33693) <!-- paper:arxiv-2611-33693 --> | arXiv 2026 | — | 论文建模道路环境的三维占据及其时序变化，摘要涉及时空占据表示。 |
 | [**InfraWorld**: Motion-Aware World Modeling for Roadside 4D Occupancy Forecasting](https://arxiv.org/abs/2610.14544) <!-- paper:arxiv-2610-14544 --> | arXiv 2026 | — | 论文建模道路环境的三维占据及其时序变化，摘要涉及鸟瞰图表征、时空占据表示。 |
 | [**MemAnchorWorld**: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving](https://arxiv.org/abs/2611.32745) <!-- paper:arxiv-2611-32745 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://memanchorworld.github.io/) | MemAnchorWorld 针对长时 4D 占据预测中历史线索容易丢失的问题，按预测时刻分层检索查询与点级记忆锚。 |
@@ -565,6 +568,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | :--- | :--- | :--- | :--- |
 | [**Adaptive-WAM**: Quality-Guided Early-Exit Planning from Intermediate Video-Diffusion Features](https://arxiv.org/abs/2608.06008) <!-- paper:arxiv-2608-06008 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及扩散 Transformer、扩散模型、注意力或 Transformer。 |
 | [**BadDreamer**: Transferable Backdoor Attacks against Video World Models for Autonomous Driving](https://arxiv.org/abs/2606.21172) <!-- paper:arxiv-2606-21172 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及时空建模。 |
+| [Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126) <!-- paper:arxiv-2612-17126 --> | arXiv 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [**BoschDreams-7V**: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) <!-- paper:arxiv-2611-36334 --> | arXiv 2026 | — | BoschDreams-7V 将交通状态演化与图像合成分开，先用显式 3D 仿真推进交通并向各相机投影地图与目标框，再由因果扩散 Transformer 合成七路视频。 |
 | [Breaking survivorship bias in driving world models](https://arxiv.org/abs/2611.11516) <!-- paper:arxiv-2611-11516 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://zihaosheng.github.io/NWM/) | 论文对道路场景的视觉演化进行生成或预测。 |
 | [**CausalDrive**: Real-time Causal World Models for Autonomous Driving](https://eccv.ecva.net/virtual/2026/poster/3753) <!-- paper:arxiv-2606-15341 --> | ECCV 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及自回归预测。 |
@@ -595,6 +599,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [**X-World**: Controllable Ego-Centric Multi-Camera World Models for Scalable End-to-End Driving](https://arxiv.org/abs/2603.19979) <!-- paper:arxiv-2603-19979 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及自车动作或轨迹条件。 |
 | [**AVD2**: Accident Video Diffusion for Accident Video Description](https://arxiv.org/abs/2502.14801) <!-- paper:arxiv-2502-14801 --> | arXiv 2025 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://an-answer-tree.github.io/) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及扩散模型、自然语言指令。 |
 | [**CVD-STORM**: Cross-View Video Diffusion with Spatial-Temporal Reconstruction Model for Autonomous Driving](https://arxiv.org/abs/2510.07944) <!-- paper:arxiv-2510-07944 --> | arXiv 2025 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://sensetime-fvg.github.io/CVD-STORM) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及扩散模型、跨视角一致性建模、时空建模。 |
+| [**DriveX**: Omni Scene Modeling for Learning Generalizable World Knowledge in Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Shi_DriveX_Omni_Scene_Modeling_for_Learning_Generalizable_World_Knowledge_in_ICCV_2025_paper.html) <!-- paper:arxiv-2505-19239 --> | ICCV 2025 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [**FutureSightDrive**: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving](https://proceedings.neurips.cc/paper_files/paper/2025/hash/61466f2c7a87edfa5898665c70af0e90-Abstract-Conference.html) <!-- paper:arxiv-2505-17685 --> | NeurIPS 2025 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及时空建模。 |
 | [**MagicDrive-V2**: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control](https://openaccess.thecvf.com/content/ICCV2025/html/Gao_MagicDrive-V2_High-Resolution_Long_Video_Generation_for_Autonomous_Driving_with_Adaptive_ICCV_2025_paper.html) <!-- paper:arxiv-2411-13807 --> | ICCV 2025 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://gaoruiyuan.com/magicdrive-v2/) | MagicDrive-V2 采用多视角扩散 Transformer 和时空条件编码生成长视频，可用三维布局与文字控制几何和场景内容。 |
 | [**MaskGWM**: A Generalizable Driving World Model with Video Mask Reconstruction](https://openaccess.thecvf.com/content/CVPR2025/html/Ni_MaskGWM_A_Generalizable_Driving_World_Model_with_Video_Mask_Reconstruction_CVPR_2025_paper.html) <!-- paper:arxiv-2502-11663 --> | CVPR 2025 | [![GitHub stars](https://img.shields.io/github/stars/SenseTime-FVG/OpenDWM?style=flat-square&logo=github&label=Stars)](https://github.com/SenseTime-FVG/OpenDWM) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及扩散 Transformer、扩散模型、跨视角一致性建模。 |
@@ -864,7 +869,7 @@ Online and continual learning, cross-vehicle generalization, sim-to-real transfe
 
 <a name="category-datasets-simulation"></a>
 
-## 📊 Datasets, Simulation and Benchmarks · 57
+## 📊 Datasets, Simulation and Benchmarks · 60
 
 Datasets, simulators, evaluation protocols and benchmarks for safety, physical consistency and closed-loop driving.
 
@@ -922,6 +927,7 @@ Datasets, simulators, evaluation protocols and benchmarks for safety, physical c
 | :--- | :--- | :--- | :--- |
 | [**CaRS**: A Causal Intervention Segmentation Framework and Benchmark Dataset for Autonomous Driving under Transitional Weather Conditions](https://openaccess.thecvf.com/content/WACV2026/html/Madhavi_CaRS_A_Causal_Intervention_Segmentation_Framework_and_Benchmark_Dataset_for_WACV_2026_paper.html) <!-- paper:paper-dd07408959ed --> | WACV 2026 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [**DrivingGen**: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a940e52cc37f63cd067c52265d1701cd-Abstract-Conference.html) <!-- paper:arxiv-2601-01528 --> | ICLR 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://drivinggen-bench.github.io/) | 论文构建面向驾驶研究的数据集或评测基准。 |
+| [**EventDrive**: Event Cameras for Vision-Language Driving Intelligence](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html) <!-- paper:paper-9fe7b63aba97 --> | CVPR 2026 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [**GWMDriveVLA**: A Comprehensive Benchmark for Driving Vision-Language-Action Models](https://arxiv.org/abs/2611.40897) <!-- paper:arxiv-2611-40897 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**HABIT**: Human Action Benchmark for Interactive Traffic in CARLA](https://openaccess.thecvf.com/content/WACV2026/html/Ramesh_HABIT_Human_Action_Benchmark_for_Interactive_Traffic_in_CARLA_WACV_2026_paper.html) <!-- paper:arxiv-2511-19109 --> | WACV 2026 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [**PanoBench**: A Panoptic Occupancy Prediction Benchmark for Autonomous Driving](https://arxiv.org/abs/2610.23537) <!-- paper:arxiv-2610-23537 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/fengyi233/PanoBench?style=flat-square&logo=github&label=Stars)](https://github.com/fengyi233/PanoBench) [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://mias.group/PanoBench/) | 论文构建面向驾驶研究的数据集或评测基准，摘要涉及时空占据表示。 |
@@ -931,11 +937,13 @@ Datasets, simulators, evaluation protocols and benchmarks for safety, physical c
 | [**VehDyn**: A Driving World Model Benchmark for Vehicle Dynamics](https://arxiv.org/abs/2609.33264) <!-- paper:arxiv-2609-33264 --> | arXiv 2026 | — | 论文构建面向驾驶研究的数据集或评测基准，摘要涉及层级或多尺度建模。 |
 | [**WorkZone3D**: A Multimodal Dataset for 3D Work Zone Perception in Autonomous Driving](https://openaccess.thecvf.com/content/WACV2026/html/Sural_WorkZone3D_A_Multimodal_Dataset_for_3D_Work_Zone_Perception_in_WACV_2026_paper.html) <!-- paper:paper-cf8295217b40 --> | WACV 2026 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [Advancing Off-Road Autonomous Driving: The Large-Scale ORAD-3D Dataset and Comprehensive Benchmarks](https://arxiv.org/abs/2510.16500) <!-- paper:arxiv-2510-16500 --> | arXiv 2025 | [![GitHub stars](https://img.shields.io/github/stars/chaytonmin/ORAD-3D-Dataset-For-Off-Road-AD?style=flat-square&logo=github&label=Stars)](https://github.com/chaytonmin/ORAD-3D-Dataset-For-Off-Road-AD) | 论文构建面向驾驶研究的数据集或评测基准，摘要涉及视觉语言建模。 |
+| [Fine-Grained Evaluation of Large Vision-Language Models in Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Fine-Grained_Evaluation_of_Large_Vision-Language_Models_in_Autonomous_Driving_ICCV_2025_paper.html) <!-- paper:arxiv-2503-21505 --> | ICCV 2025 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [**MIPD**: A Multi-Sensory Interactive Perception Dataset for Embodied Intelligent Driving](https://doi.org/10.1109/tits.2025.3593298) <!-- paper:doi-10-1109-tits-2025-3593298 --> | IEEE T-ITS 2025 | [![Data](https://img.shields.io/badge/Data-4b7663?style=flat-square)](https://github.com/BUCT-IUSRC/Dataset__MIPD) | 建立面向具身智能驾驶的多感官交互感知数据集，为研究车辆与真实环境的交互提供观测。 |
 | [**MUSES**: The Multi-sensor Semantic Perception Dataset for Driving Under Uncertainty](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7626_ECCV_2024_paper.php) <!-- paper:arxiv-2401-12761 --> | ECCV 2025 | [![GitHub stars](https://img.shields.io/github/stars/timbroed/MUSES?style=flat-square&logo=github&label=Stars)](https://github.com/timbroed/MUSES) [![Data](https://img.shields.io/badge/Data-4b7663?style=flat-square)](https://muses.ethz.ch/) | 提供带语义标注的多传感器数据集，用于评测恶劣天气及传感器不确定性下的驾驶感知。 |
 | [**OmniDrive**: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_OmniDrive_A_Holistic_Vision-Language_Dataset_for_Autonomous_Driving_with_Counterfactual_CVPR_2025_paper.html) <!-- paper:omnidrive --> | CVPR 2025 | [![GitHub stars](https://img.shields.io/github/stars/NVlabs/OmniDrive?style=flat-square&logo=github&label=Stars)](https://github.com/NVlabs/OmniDrive) | 为 3D 驾驶任务构建带反事实推理的视觉语言数据集，将感知、空间定位、场景推理与规划放进同一评估框架。 |
 | [**OpenLKA**: An Open Dataset of Lane Keeping Assist from Production Vehicles Under Real-World Driving Conditions](https://doi.org/10.1109/itsc60802.2025.11423194) <!-- paper:doi-10-1109-itsc60802-2025-11423194 --> | ITSC 2025 | [![GitHub stars](https://img.shields.io/github/stars/OpenLKA/OpenLKA?style=flat-square&logo=github&label=Stars)](https://github.com/OpenLKA/OpenLKA) [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://wangyuhang-cmd.github.io/openlka/) [![Data](https://img.shields.io/badge/Data-4b7663?style=flat-square)](https://openlka.github.io/) | 从量产车真实道路运行中采集车道保持辅助数据，支持对车道保持行为和系统性能的分析。 |
 | [Scaling Up Occupancy-centric Driving Scene Generation: Dataset and Method](https://arxiv.org/abs/2510.22973) <!-- paper:arxiv-2510-22973 --> | arXiv 2025 | — | 论文构建面向驾驶研究的数据集或评测基准，摘要涉及点云表示、时空建模。 |
+| [**TAD-E2E**: A Large-scale End-to-end Autonomous Driving Dataset](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_TAD-E2E_A_Large-scale_End-to-end_Autonomous_Driving_Dataset_ICCV_2025_paper.html) <!-- paper:paper-44aa3a8d6a07 --> | ICCV 2025 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [**UniOcc**: A Unified Benchmark for Occupancy Forecasting and Prediction in Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_UniOcc_A_Unified_Benchmark_for_Occupancy_Forecasting_and_Prediction_in_ICCV_2025_paper.html) <!-- paper:arxiv-2503-24381 --> | ICCV 2025 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://uniocc.github.io/) | 论文构建面向驾驶研究的数据集或评测基准。 |
 | [Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/ICCV2025/html/Ge_Unraveling_the_Effects_of_Synthetic_Data_on_End-to-End_Autonomous_Driving_ICCV_2025_paper.html) <!-- paper:arxiv-2503-18108 --> | ICCV 2025 | — | 论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。 |
 | [A road surface reconstruction dataset for autonomous driving](https://www.nature.com/articles/s41597-024-03261-9) <!-- paper:doi-10-1038-s41597-024-03261-9 --> | Scientific Data 2024 | [![GitHub stars](https://img.shields.io/github/stars/ztsrxh/RSRD_dev_toolkit?style=flat-square&logo=github&label=Stars)](https://github.com/ztsrxh/RSRD_dev_toolkit) [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://thu-rsxd.com/rsrd/) [![Data](https://img.shields.io/badge/Data-4b7663?style=flat-square)](https://thu-rsxd.com/dxhdiefb/) | 提供面向道路表面重建的多模态、高精度数据，支持基于视觉或点云的路面几何研究。 |
